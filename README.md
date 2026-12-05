@@ -1,172 +1,72 @@
-# lakeshore5 Professional Minecraft Builder Website
+# Mythos Creations website
 
-A professional portfolio website for lakeshore5, showcasing a decade of Minecraft building expertise, marketplace collaborations, and community contributions.
+The static portfolio website for **Mythos Creations**, also known as **Mythos Builds**. The production domain is `https://mythosbuilds.com`, configured in `CNAME`. lakeshore5 is the owner; creeper5777 is the Architectural Lead and a published, award-winning Architectural Designer.
 
-## About lakeshore5
+## Local preview
 
-lakeshore5 is a professional Minecraft builder with 10+ years of experience in the community. Key highlights include:
-
-- **Professional Experience**: Collaborated with renowned Minecraft Marketplace teams including Razzleberries, Ayres, and Nitric Concepts
-- **Team Leadership**: Co-owner of Xenos Builds, creating content for Minecraft Marketplace and NFT Worlds
-- **Community Education**: Staff member at Athion server (play.athion.net) since 2017, conducting hundreds of build reviews and live tutorials
-- **Innovation**: Early contributor to NFT Worlds projects and blockchain-based virtual environments
-
-## Website Features
-
-### Design Philosophy
-- **Clean & Playful**: Professional appearance with Minecraft-inspired color schemes
-- **Responsive**: Fully responsive design works on all devices
-- **Performance**: Optimized loading times and smooth animations
-- **Accessibility**: Semantic HTML and keyboard navigation support
-
-### Page Structure
-- **Portfolio (index.html)**: Showcases featured builds with filtering by project type
-- **About (about.html)**: Detailed professional timeline and achievements
-- **Contact (contact.html)**: Professional contact form and service information
-
-### Interactive Features
-- Mobile-responsive navigation
-- Portfolio filtering system
-- Contact form validation
-- Smooth scrolling and animations
-- Scroll-to-top functionality
-
-## Technical Stack
-
-- **HTML5**: Semantic markup and accessibility features
-- **CSS3**: Modern styling with CSS Grid, Flexbox, and custom animations
-- **JavaScript**: Vanilla JS for interactivity and form handling
-- **Fonts**: Google Fonts (Poppins) for clean, modern typography
-- **Icons**: Emoji icons for playful, universal design
-
-## File Structure
-
-```
-lakeshore5-Website/
-├── index.html              # Portfolio/Homepage
-├── about.html              # About page
-├── contact.html            # Contact page
-├── README.md              # This file
-├── assets/                # Static assets
-│   ├── css/
-│   │   └── styles.css     # Main stylesheet
-│   ├── js/
-│   │   └── script.js      # Interactive functionality
-│   └── images/            # Website images and assets
-└── builds/                # Build project organization
-    ├── marketplace-projects/  # Marketplace collaborations
-    ├── xenos-builds/          # Xenos Builds team projects
-    ├── athion-builds/         # Athion server builds
-    ├── nft-worlds/            # NFT Worlds projects
-    └── personal-projects/     # Personal and experimental builds
+```sh
+python3 -m http.server 8765
 ```
 
-## Build Organization
+Open `http://localhost:8765/`. No framework, application server, or runtime package installation is required. Generated HTML and optimized assets are checked into the repository; nothing in the generation scripts deploys the site.
 
-The `builds/` folder is organized by project type to make it easy to manage and showcase different types of work:
+## Pages and shared components
 
-### Marketplace Projects (`/builds/marketplace-projects/`)
-- Collaborations with Razzleberries, Ayres, Nitric Concepts
-- Commercial-quality builds for the Minecraft Marketplace
-- Adventure maps, survival worlds, mini-games
+- `index.html`: homepage, static Kolanii hero, showcase carousel, and team preview.
+- `portfolio.html`: all existing portfolio categories and interactive galleries.
+- `builders.html`: ten-member directory.
+- `builders/*.html`: distinct, crawlable builder portfolios with server-delivered metadata and image links.
+- `projects/*.html`: complete galleries for the 18 multi-image projects. Portfolio cards still open the existing lightbox; their links also support direct navigation, new tabs, and JavaScript-disabled browsers.
+- `builder.html?builder=USERNAME`: compatibility route that redirects in the browser to the corresponding static profile. This helper route is not indexed.
+- `about.html` and `contact.html`: studio background and commission inquiries.
+- `shared/navbar.js` and `shared/footer.js`: HTML sources and progressive enhancement for the shared navigation/footer.
+- `shared/project-gallery.js`: expanded image viewer, keyboard controls, touch navigation, and focus handling.
+- `assets/js/portfolio-page.js`: attaches gallery behavior to ordinary HTML links.
 
-### Xenos Builds (`/builds/xenos-builds/`)
-- Projects from the professional build team
-- Both Minecraft Marketplace and NFT Worlds content
-- Team collaborative builds
+## Editing content
 
-### Athion Builds (`/builds/athion-builds/`)
-- Educational and tutorial content
-- Build review examples
-- Server infrastructure projects
+- Edit usernames, leadership roles, descriptions, covers, and external links in `shared/builders.js`.
+- Edit official team social profiles in `data/social-profiles.json`; generation keeps the footer and organization `sameAs` links aligned. Individual builder identities remain separate.
+- Lixjum and cashewnoot123 intentionally use the same `LiejumCas` image collection. Jetblade3000 has no external link until one is supplied.
+- Edit project names, categories, and image collections in `data/projects.json`. Preserve verified credits; the Kolanii project has no individual creator attribution.
+- Edit the reusable builder/project layout in `scripts/templates/builder.html.template`, rather than changing generated detail pages individually.
+- Main page copy can be edited in its HTML file. Blocks marked `generated:*`, metadata, and JSON-LD are regenerated by `scripts/build-seo.cjs`.
+- Edit page titles, descriptions, profile summaries and search intent in `data/seo-strategy.json`. Profile summaries also populate Person descriptions; keep these consistent with leadership details in `shared/builders.js`.
+- Edit the visually verified project descriptions/topics in `data/project-semantics.json` and image alt text in `data/image-descriptions.json`. Every active image needs an authored description before generation. Keep client names, cultural periods and tool claims out unless verified.
+- `data/seo-keyword-candidates.json` stores the brief's planning phrases. These are report inputs, never a hidden keyword list in public pages. `scripts/build-seo-reports.py` adds page, project and visual-discovery topics, marks exact phrase placements separately from opportunities and verification requirements, and leaves unavailable metrics blank.
+- `scripts/build-seo.cjs` generates the HTML and structured data from these sources. Add a strategy record when creating a new indexable page and a semantics record for each new portfolio project.
+- Every main page keeps the static `KolaniiRender15` hero. Builder previews retain a 280px height limit and link to the full original renders.
 
-### NFT Worlds (`/builds/nft-worlds/`)
-- Blockchain-based virtual environments
-- Innovative world designs for the NFT space
-- High-value digital real estate
+## Regeneration and validation
 
-### Personal Projects (`/builds/personal-projects/`)
-- Experimental and artistic builds
-- Skill development projects
-- Creative challenges and themes
+After adding WebP images to the published `builds/` folders:
 
-## Getting Started
+```sh
+python3 scripts/update-portfolio-assets.py
+node scripts/build-seo.cjs
+python3 scripts/build-seo-reports.py
+python3 scripts/validate-seo.py
+```
 
-### Viewing the Website
-1. Open `index.html` in a web browser to view the portfolio
-2. Navigate between pages using the top navigation menu
-3. Use the portfolio filters to view different project types
+The asset manifest includes each original image and its dimensions. The SEO generator produces static navigation, team cards, galleries, canonical URLs, Open Graph/X metadata, JSON-LD, `sitemap.xml`, and `robots.txt`. It uses only Node's standard library. New images without responsive variants safely fall back to their original files.
 
-### Adding New Builds
-1. Place build images in the appropriate subfolder under `/builds/`
-2. Update the portfolio section in `index.html` to include new projects
-3. Add project details and descriptions as needed
+To prepare additional responsive copies and social previews, the optional image tool uses Sharp as a development utility installed outside this repository:
 
-### Customization
-- Modify colors and styling in `/assets/css/styles.css`
-- Update content in the HTML files
-- Add new functionality in `/assets/js/script.js`
+```sh
+npm install --prefix /tmp/mythos-image-tools sharp
+NODE_PATH=/tmp/mythos-image-tools/node_modules node scripts/optimize-images.cjs
+node scripts/build-seo.cjs
+python3 scripts/validate-seo.py
+```
 
-## Browser Compatibility
+Original image assets are never overwritten. `assets/images/responsive/` contains smaller WebP copies; `assets/images/social/` contains 1200 × 630 JPEG previews. The existing Cinzel and Inter fonts are self-hosted in `assets/fonts/`, alongside their OFL licenses.
 
-- Chrome 90+
-- Firefox 88+
-- Safari 14+
-- Edge 90+
+## Legacy image helpers
 
-## Performance Optimization
+`images.html`, `embed-gallery.html`, `raw-cdn-gallery.html`, and `verified-working-gallery.html` remain available but use `noindex, follow` and are excluded from the sitemap. Their retired image paths have been repaired using available originals; restored archive copies are under `assets/images/archive/`. They are not new builder/project index pages. Existing archive license statements have been preserved.
 
-- Optimized CSS with efficient selectors
-- Lazy loading for images
-- Minification ready for production
-- Smooth animations with CSS transforms
-- Responsive images and media queries
+## SEO validation and deployment follow-up
 
-## Contact Form
+See `reports/SEO-REPORT.txt`, `reports/seo-keywords.csv`, `reports/SEO-KEYWORD-DATABASE.csv`, and the Lighthouse summaries for the implementation report, page-level targets, complete keyword planning database, measurements and remaining opportunities. The project/image inventory CSVs document visual evidence. `scripts/validate-seo.py` checks every public HTML page, local links, metadata, schema relationships, JavaScript syntax, sitemap coverage, distinct page targets and authored gallery descriptions.
 
-The contact form includes:
-- Client-side validation
-- Professional project inquiry fields
-- Budget and timeline selection
-- Detailed project description area
-- Success/error messaging
-
-**Note**: The form currently uses JavaScript validation only. For production, integrate with a backend service or email API.
-
-## Future Enhancements
-
-Potential additions for the website:
-- Image lightbox/modal for portfolio items
-- Blog section for tutorials and updates
-- Build process documentation
-- Video embed support
-- Social media integration
-- Search functionality
-- Multi-language support
-
-## Maintenance
-
-Regular maintenance tasks:
-- Update portfolio with new builds
-- Refresh project images and descriptions
-- Update contact information as needed
-- Monitor form submissions and inquiries
-- Optimize images for web performance
-
-## Domain Setup
-
-This website is designed for the domain `lakeshore5.com`. When deploying:
-1. Upload files to web hosting server
-2. Configure domain DNS settings
-3. Set up SSL certificate for HTTPS
-4. Test all functionality in production environment
-
-## Support
-
-For technical questions about this website or professional inquiries for Minecraft building services, use the contact form or reach out through:
-- Athion Server: play.athion.net
-- Professional website: lakeshore5.com
-
----
-
-*Built with passion for the Minecraft building community. Professional, clean, and ready to showcase a decade of building excellence.*
+The live host currently identifies as GitHub Pages. `.htaccess` and `_headers` do not configure GitHub Pages caching or redirects. After a separately authorized deployment, verify the `mythosbuilds.com` Domain property in Google Search Console and submit `https://mythosbuilds.com/sitemap.xml`. Use URL Inspection to check the homepage, profiles, and project URLs. No Search Console verification token or deployment configuration has been fabricated.

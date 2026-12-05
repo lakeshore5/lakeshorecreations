@@ -1,0 +1,1315 @@
+{
+  "date": "2026-12-04",
+  "method": "Lighthouse 13.7.0; Chrome; mobile simulated throttling; local Python HTTP servers. Final comparison alternates stage-one snapshot and current site sequentially with no concurrent browser tests.",
+  "historical_stage_one": "reports/lighthouse-summary.json",
+  "final_paired_runs": [
+    {
+      "name": "home",
+      "phase": "stage2-paired",
+      "port": 8771,
+      "url": "http://127.0.0.1:8771/",
+      "scores": {
+        "performance": 75,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "lcp_ms": 12682.856999999998,
+      "cls": 0,
+      "tbt_ms": 0,
+      "bytes": 4485210,
+      "failed": [
+        {
+          "id": "first-contentful-paint",
+          "title": "First Contentful Paint",
+          "display": "1.5\u00a0s"
+        },
+        {
+          "id": "largest-contentful-paint",
+          "title": "Largest Contentful Paint",
+          "display": "12.7\u00a0s"
+        },
+        {
+          "id": "interactive",
+          "title": "Time to Interactive",
+          "display": "13.5\u00a0s"
+        },
+        {
+          "id": "total-byte-weight",
+          "title": "Avoid enormous network payloads",
+          "display": "Total size was 4,380\u00a0KiB"
+        },
+        {
+          "id": "unminified-css",
+          "title": "Minify CSS",
+          "display": "Est savings of 19\u00a0KiB"
+        },
+        {
+          "id": "unminified-javascript",
+          "title": "Minify JavaScript",
+          "display": "Est savings of 4\u00a0KiB"
+        },
+        {
+          "id": "unused-css-rules",
+          "title": "Reduce unused CSS",
+          "display": "Est savings of 45\u00a0KiB"
+        },
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "display": "Est savings of 4,323\u00a0KiB"
+        },
+        {
+          "id": "document-latency-insight",
+          "title": "Document request latency",
+          "display": "Est savings of 37\u00a0KiB"
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "display": "Est savings of 3,439\u00a0KiB"
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree"
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "display": "Est savings of 590\u00a0ms"
+        }
+      ]
+    },
+    {
+      "name": "home",
+      "phase": "stage2-paired",
+      "port": 8765,
+      "url": "http://127.0.0.1:8765/",
+      "scores": {
+        "performance": 75,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "lcp_ms": 12756.178200000002,
+      "cls": 0,
+      "tbt_ms": 0,
+      "bytes": 4488091,
+      "failed": [
+        {
+          "id": "first-contentful-paint",
+          "title": "First Contentful Paint",
+          "display": "1.5\u00a0s"
+        },
+        {
+          "id": "largest-contentful-paint",
+          "title": "Largest Contentful Paint",
+          "display": "12.8\u00a0s"
+        },
+        {
+          "id": "interactive",
+          "title": "Time to Interactive",
+          "display": "13.5\u00a0s"
+        },
+        {
+          "id": "total-byte-weight",
+          "title": "Avoid enormous network payloads",
+          "display": "Total size was 4,383\u00a0KiB"
+        },
+        {
+          "id": "unminified-css",
+          "title": "Minify CSS",
+          "display": "Est savings of 19\u00a0KiB"
+        },
+        {
+          "id": "unminified-javascript",
+          "title": "Minify JavaScript",
+          "display": "Est savings of 4\u00a0KiB"
+        },
+        {
+          "id": "unused-css-rules",
+          "title": "Reduce unused CSS",
+          "display": "Est savings of 45\u00a0KiB"
+        },
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "display": "Est savings of 4,323\u00a0KiB"
+        },
+        {
+          "id": "document-latency-insight",
+          "title": "Document request latency",
+          "display": "Est savings of 38\u00a0KiB"
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "display": "Est savings of 3,439\u00a0KiB"
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree"
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "display": "Est savings of 590\u00a0ms"
+        }
+      ]
+    },
+    {
+      "name": "portfolio",
+      "phase": "stage2-paired",
+      "port": 8771,
+      "url": "http://127.0.0.1:8771/portfolio.html",
+      "scores": {
+        "performance": 75,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "lcp_ms": 12161.5448,
+      "cls": 0,
+      "tbt_ms": 0,
+      "bytes": 3369823,
+      "failed": [
+        {
+          "id": "first-contentful-paint",
+          "title": "First Contentful Paint",
+          "display": "1.5\u00a0s"
+        },
+        {
+          "id": "largest-contentful-paint",
+          "title": "Largest Contentful Paint",
+          "display": "12.2\u00a0s"
+        },
+        {
+          "id": "interactive",
+          "title": "Time to Interactive",
+          "display": "12.9\u00a0s"
+        },
+        {
+          "id": "total-byte-weight",
+          "title": "Avoid enormous network payloads",
+          "display": "Total size was 3,291\u00a0KiB"
+        },
+        {
+          "id": "unminified-css",
+          "title": "Minify CSS",
+          "display": "Est savings of 22\u00a0KiB"
+        },
+        {
+          "id": "unused-css-rules",
+          "title": "Reduce unused CSS",
+          "display": "Est savings of 52\u00a0KiB"
+        },
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "display": "Est savings of 3,220\u00a0KiB"
+        },
+        {
+          "id": "document-latency-insight",
+          "title": "Document request latency",
+          "display": "Est savings of 46\u00a0KiB"
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "display": "Est savings of 2,186\u00a0KiB"
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree"
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "display": "Est savings of 580\u00a0ms"
+        }
+      ]
+    },
+    {
+      "name": "portfolio",
+      "phase": "stage2-paired",
+      "port": 8765,
+      "url": "http://127.0.0.1:8765/portfolio.html",
+      "scores": {
+        "performance": 74,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "lcp_ms": 12339.172899999998,
+      "cls": 0,
+      "tbt_ms": 4.999999999999773,
+      "bytes": 3388900,
+      "failed": [
+        {
+          "id": "first-contentful-paint",
+          "title": "First Contentful Paint",
+          "display": "1.7\u00a0s"
+        },
+        {
+          "id": "largest-contentful-paint",
+          "title": "Largest Contentful Paint",
+          "display": "12.3\u00a0s"
+        },
+        {
+          "id": "max-potential-fid",
+          "title": "Max Potential First Input Delay",
+          "display": "160\u00a0ms"
+        },
+        {
+          "id": "interactive",
+          "title": "Time to Interactive",
+          "display": "13.0\u00a0s"
+        },
+        {
+          "id": "total-byte-weight",
+          "title": "Avoid enormous network payloads",
+          "display": "Total size was 3,309\u00a0KiB"
+        },
+        {
+          "id": "unminified-css",
+          "title": "Minify CSS",
+          "display": "Est savings of 22\u00a0KiB"
+        },
+        {
+          "id": "unused-css-rules",
+          "title": "Reduce unused CSS",
+          "display": "Est savings of 52\u00a0KiB"
+        },
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "display": "Est savings of 3,220\u00a0KiB"
+        },
+        {
+          "id": "document-latency-insight",
+          "title": "Document request latency",
+          "display": "Est savings of 58\u00a0KiB"
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "display": "Est savings of 2,186\u00a0KiB"
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree"
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "display": "Est savings of 580\u00a0ms"
+        }
+      ]
+    },
+    {
+      "name": "builder",
+      "phase": "stage2-paired",
+      "port": 8771,
+      "url": "http://127.0.0.1:8771/builders/lakeshore5.html",
+      "scores": {
+        "performance": 98,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "lcp_ms": 1897.6293999999998,
+      "cls": 0,
+      "tbt_ms": 55.5,
+      "bytes": 3687085,
+      "failed": [
+        {
+          "id": "first-contentful-paint",
+          "title": "First Contentful Paint",
+          "display": "1.9\u00a0s"
+        },
+        {
+          "id": "largest-contentful-paint",
+          "title": "Largest Contentful Paint",
+          "display": "1.9\u00a0s"
+        },
+        {
+          "id": "speed-index",
+          "title": "Speed Index",
+          "display": "2.2\u00a0s"
+        },
+        {
+          "id": "max-potential-fid",
+          "title": "Max Potential First Input Delay",
+          "display": "160\u00a0ms"
+        },
+        {
+          "id": "interactive",
+          "title": "Time to Interactive",
+          "display": "2.3\u00a0s"
+        },
+        {
+          "id": "mainthread-work-breakdown",
+          "title": "Minimize main-thread work",
+          "display": "2.6\u00a0s"
+        },
+        {
+          "id": "total-byte-weight",
+          "title": "Avoid enormous network payloads",
+          "display": "Total size was 3,601\u00a0KiB"
+        },
+        {
+          "id": "unminified-css",
+          "title": "Minify CSS",
+          "display": "Est savings of 19\u00a0KiB"
+        },
+        {
+          "id": "unused-css-rules",
+          "title": "Reduce unused CSS",
+          "display": "Est savings of 52\u00a0KiB"
+        },
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "display": "Est savings of 3,497\u00a0KiB"
+        },
+        {
+          "id": "document-latency-insight",
+          "title": "Document request latency",
+          "display": "Est savings of 68\u00a0KiB"
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "display": "Est savings of 2,685\u00a0KiB"
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree"
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "display": "Est savings of 750\u00a0ms"
+        }
+      ]
+    },
+    {
+      "name": "builder",
+      "phase": "stage2-paired",
+      "port": 8765,
+      "url": "http://127.0.0.1:8765/builders/lakeshore5.html",
+      "scores": {
+        "performance": 98,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "lcp_ms": 1962.8985000000002,
+      "cls": 0,
+      "tbt_ms": 0,
+      "bytes": 3708782,
+      "failed": [
+        {
+          "id": "first-contentful-paint",
+          "title": "First Contentful Paint",
+          "display": "2.0\u00a0s"
+        },
+        {
+          "id": "largest-contentful-paint",
+          "title": "Largest Contentful Paint",
+          "display": "2.0\u00a0s"
+        },
+        {
+          "id": "speed-index",
+          "title": "Speed Index",
+          "display": "2.0\u00a0s"
+        },
+        {
+          "id": "interactive",
+          "title": "Time to Interactive",
+          "display": "2.0\u00a0s"
+        },
+        {
+          "id": "total-byte-weight",
+          "title": "Avoid enormous network payloads",
+          "display": "Total size was 3,622\u00a0KiB"
+        },
+        {
+          "id": "unminified-css",
+          "title": "Minify CSS",
+          "display": "Est savings of 19\u00a0KiB"
+        },
+        {
+          "id": "unused-css-rules",
+          "title": "Reduce unused CSS",
+          "display": "Est savings of 52\u00a0KiB"
+        },
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "display": "Est savings of 3,497\u00a0KiB"
+        },
+        {
+          "id": "document-latency-insight",
+          "title": "Document request latency",
+          "display": "Est savings of 82\u00a0KiB"
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "display": "Est savings of 2,685\u00a0KiB"
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree"
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "display": "Est savings of 730\u00a0ms"
+        }
+      ]
+    }
+  ],
+  "earlier_diagnostic_runs": {
+    "stage2": [
+      {
+        "name": "home",
+        "phase": "stage2",
+        "url": "http://127.0.0.1:8765/",
+        "scores": {
+          "performance": 61,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "lcp_ms": 12704.068800000001,
+        "cls": 0,
+        "tbt_ms": 532,
+        "bytes": 4487363,
+        "failed": [
+          {
+            "id": "first-contentful-paint",
+            "title": "First Contentful Paint",
+            "display": "1.5\u00a0s"
+          },
+          {
+            "id": "largest-contentful-paint",
+            "title": "Largest Contentful Paint",
+            "display": "12.7\u00a0s"
+          },
+          {
+            "id": "speed-index",
+            "title": "Speed Index",
+            "display": "2.0\u00a0s"
+          },
+          {
+            "id": "total-blocking-time",
+            "title": "Total Blocking Time",
+            "display": "530\u00a0ms"
+          },
+          {
+            "id": "max-potential-fid",
+            "title": "Max Potential First Input Delay",
+            "display": "310\u00a0ms"
+          },
+          {
+            "id": "interactive",
+            "title": "Time to Interactive",
+            "display": "13.5\u00a0s"
+          },
+          {
+            "id": "mainthread-work-breakdown",
+            "title": "Minimize main-thread work",
+            "display": "3.8\u00a0s"
+          },
+          {
+            "id": "total-byte-weight",
+            "title": "Avoid enormous network payloads",
+            "display": "Total size was 4,382\u00a0KiB"
+          },
+          {
+            "id": "unminified-css",
+            "title": "Minify CSS",
+            "display": "Est savings of 19\u00a0KiB"
+          },
+          {
+            "id": "unminified-javascript",
+            "title": "Minify JavaScript",
+            "display": "Est savings of 4\u00a0KiB"
+          },
+          {
+            "id": "unused-css-rules",
+            "title": "Reduce unused CSS",
+            "display": "Est savings of 45\u00a0KiB"
+          },
+          {
+            "id": "cache-insight",
+            "title": "Use efficient cache lifetimes",
+            "display": "Est savings of 4,323\u00a0KiB"
+          },
+          {
+            "id": "document-latency-insight",
+            "title": "Document request latency",
+            "display": "Est savings of 38\u00a0KiB"
+          },
+          {
+            "id": "forced-reflow-insight",
+            "title": "Forced reflow"
+          },
+          {
+            "id": "image-delivery-insight",
+            "title": "Improve image delivery",
+            "display": "Est savings of 3,439\u00a0KiB"
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "title": "Network dependency tree"
+          },
+          {
+            "id": "render-blocking-insight",
+            "title": "Render-blocking requests",
+            "display": "Est savings of 530\u00a0ms"
+          }
+        ]
+      },
+      {
+        "name": "portfolio",
+        "phase": "stage2",
+        "url": "http://127.0.0.1:8765/portfolio.html",
+        "scores": {
+          "performance": 48,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "lcp_ms": 11727.099200000002,
+        "cls": 0,
+        "tbt_ms": 1622.4504000000002,
+        "bytes": 3190228,
+        "failed": [
+          {
+            "id": "first-contentful-paint",
+            "title": "First Contentful Paint",
+            "display": "1.7\u00a0s"
+          },
+          {
+            "id": "largest-contentful-paint",
+            "title": "Largest Contentful Paint",
+            "display": "11.7\u00a0s"
+          },
+          {
+            "id": "speed-index",
+            "title": "Speed Index",
+            "display": "2.5\u00a0s"
+          },
+          {
+            "id": "total-blocking-time",
+            "title": "Total Blocking Time",
+            "display": "1,620\u00a0ms"
+          },
+          {
+            "id": "max-potential-fid",
+            "title": "Max Potential First Input Delay",
+            "display": "440\u00a0ms"
+          },
+          {
+            "id": "interactive",
+            "title": "Time to Interactive",
+            "display": "12.4\u00a0s"
+          },
+          {
+            "id": "mainthread-work-breakdown",
+            "title": "Minimize main-thread work",
+            "display": "5.1\u00a0s"
+          },
+          {
+            "id": "total-byte-weight",
+            "title": "Avoid enormous network payloads",
+            "display": "Total size was 3,115\u00a0KiB"
+          },
+          {
+            "id": "unminified-css",
+            "title": "Minify CSS",
+            "display": "Est savings of 22\u00a0KiB"
+          },
+          {
+            "id": "unused-css-rules",
+            "title": "Reduce unused CSS",
+            "display": "Est savings of 52\u00a0KiB"
+          },
+          {
+            "id": "cache-insight",
+            "title": "Use efficient cache lifetimes",
+            "display": "Est savings of 3,027\u00a0KiB"
+          },
+          {
+            "id": "document-latency-insight",
+            "title": "Document request latency",
+            "display": "Est savings of 58\u00a0KiB"
+          },
+          {
+            "id": "image-delivery-insight",
+            "title": "Improve image delivery",
+            "display": "Est savings of 2,060\u00a0KiB"
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "title": "Network dependency tree"
+          },
+          {
+            "id": "render-blocking-insight",
+            "title": "Render-blocking requests",
+            "display": "Est savings of 430\u00a0ms"
+          }
+        ]
+      },
+      {
+        "name": "builder",
+        "phase": "stage2",
+        "url": "http://127.0.0.1:8765/builders/lakeshore5.html",
+        "scores": {
+          "performance": 86,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "lcp_ms": 1964.3639699277865,
+        "cls": 0,
+        "tbt_ms": 458.5,
+        "bytes": 3708054,
+        "failed": [
+          {
+            "id": "first-contentful-paint",
+            "title": "First Contentful Paint",
+            "display": "2.0\u00a0s"
+          },
+          {
+            "id": "largest-contentful-paint",
+            "title": "Largest Contentful Paint",
+            "display": "2.0\u00a0s"
+          },
+          {
+            "id": "speed-index",
+            "title": "Speed Index",
+            "display": "2.1\u00a0s"
+          },
+          {
+            "id": "total-blocking-time",
+            "title": "Total Blocking Time",
+            "display": "460\u00a0ms"
+          },
+          {
+            "id": "max-potential-fid",
+            "title": "Max Potential First Input Delay",
+            "display": "250\u00a0ms"
+          },
+          {
+            "id": "interactive",
+            "title": "Time to Interactive",
+            "display": "3.3\u00a0s"
+          },
+          {
+            "id": "mainthread-work-breakdown",
+            "title": "Minimize main-thread work",
+            "display": "4.5\u00a0s"
+          },
+          {
+            "id": "total-byte-weight",
+            "title": "Avoid enormous network payloads",
+            "display": "Total size was 3,621\u00a0KiB"
+          },
+          {
+            "id": "unminified-css",
+            "title": "Minify CSS",
+            "display": "Est savings of 19\u00a0KiB"
+          },
+          {
+            "id": "unused-css-rules",
+            "title": "Reduce unused CSS",
+            "display": "Est savings of 52\u00a0KiB"
+          },
+          {
+            "id": "cache-insight",
+            "title": "Use efficient cache lifetimes",
+            "display": "Est savings of 3,497\u00a0KiB"
+          },
+          {
+            "id": "document-latency-insight",
+            "title": "Document request latency",
+            "display": "Est savings of 81\u00a0KiB"
+          },
+          {
+            "id": "image-delivery-insight",
+            "title": "Improve image delivery",
+            "display": "Est savings of 2,685\u00a0KiB"
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "title": "Network dependency tree"
+          },
+          {
+            "id": "render-blocking-insight",
+            "title": "Render-blocking requests",
+            "display": "Est savings of 540\u00a0ms"
+          }
+        ]
+      }
+    ],
+    "stage1-now": [
+      {
+        "name": "home",
+        "phase": "stage1-now",
+        "url": "http://127.0.0.1:8771/",
+        "scores": {
+          "performance": 67,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "lcp_ms": 12703.605300000001,
+        "cls": 0,
+        "tbt_ms": 322.6973499999999,
+        "bytes": 4485210,
+        "failed": [
+          {
+            "id": "first-contentful-paint",
+            "title": "First Contentful Paint",
+            "display": "1.5\u00a0s"
+          },
+          {
+            "id": "largest-contentful-paint",
+            "title": "Largest Contentful Paint",
+            "display": "12.7\u00a0s"
+          },
+          {
+            "id": "total-blocking-time",
+            "title": "Total Blocking Time",
+            "display": "320\u00a0ms"
+          },
+          {
+            "id": "max-potential-fid",
+            "title": "Max Potential First Input Delay",
+            "display": "180\u00a0ms"
+          },
+          {
+            "id": "interactive",
+            "title": "Time to Interactive",
+            "display": "13.5\u00a0s"
+          },
+          {
+            "id": "mainthread-work-breakdown",
+            "title": "Minimize main-thread work",
+            "display": "3.9\u00a0s"
+          },
+          {
+            "id": "total-byte-weight",
+            "title": "Avoid enormous network payloads",
+            "display": "Total size was 4,380\u00a0KiB"
+          },
+          {
+            "id": "unminified-css",
+            "title": "Minify CSS",
+            "display": "Est savings of 19\u00a0KiB"
+          },
+          {
+            "id": "unminified-javascript",
+            "title": "Minify JavaScript",
+            "display": "Est savings of 4\u00a0KiB"
+          },
+          {
+            "id": "unused-css-rules",
+            "title": "Reduce unused CSS",
+            "display": "Est savings of 45\u00a0KiB"
+          },
+          {
+            "id": "cache-insight",
+            "title": "Use efficient cache lifetimes",
+            "display": "Est savings of 4,323\u00a0KiB"
+          },
+          {
+            "id": "document-latency-insight",
+            "title": "Document request latency",
+            "display": "Est savings of 37\u00a0KiB"
+          },
+          {
+            "id": "image-delivery-insight",
+            "title": "Improve image delivery",
+            "display": "Est savings of 3,439\u00a0KiB"
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "title": "Network dependency tree"
+          },
+          {
+            "id": "render-blocking-insight",
+            "title": "Render-blocking requests",
+            "display": "Est savings of 270\u00a0ms"
+          }
+        ]
+      },
+      {
+        "name": "portfolio",
+        "phase": "stage1-now",
+        "url": "http://127.0.0.1:8771/portfolio.html",
+        "scores": {
+          "performance": 46,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "lcp_ms": 11565.843259018275,
+        "cls": 0,
+        "tbt_ms": 2124.078370490862,
+        "bytes": 3171879,
+        "failed": [
+          {
+            "id": "first-contentful-paint",
+            "title": "First Contentful Paint",
+            "display": "1.5\u00a0s"
+          },
+          {
+            "id": "largest-contentful-paint",
+            "title": "Largest Contentful Paint",
+            "display": "11.6\u00a0s"
+          },
+          {
+            "id": "speed-index",
+            "title": "Speed Index",
+            "display": "2.9\u00a0s"
+          },
+          {
+            "id": "total-blocking-time",
+            "title": "Total Blocking Time",
+            "display": "2,120\u00a0ms"
+          },
+          {
+            "id": "max-potential-fid",
+            "title": "Max Potential First Input Delay",
+            "display": "490\u00a0ms"
+          },
+          {
+            "id": "interactive",
+            "title": "Time to Interactive",
+            "display": "12.2\u00a0s"
+          },
+          {
+            "id": "mainthread-work-breakdown",
+            "title": "Minimize main-thread work",
+            "display": "5.8\u00a0s"
+          },
+          {
+            "id": "total-byte-weight",
+            "title": "Avoid enormous network payloads",
+            "display": "Total size was 3,098\u00a0KiB"
+          },
+          {
+            "id": "unminified-css",
+            "title": "Minify CSS",
+            "display": "Est savings of 22\u00a0KiB"
+          },
+          {
+            "id": "unused-css-rules",
+            "title": "Reduce unused CSS",
+            "display": "Est savings of 52\u00a0KiB"
+          },
+          {
+            "id": "cache-insight",
+            "title": "Use efficient cache lifetimes",
+            "display": "Est savings of 3,027\u00a0KiB"
+          },
+          {
+            "id": "document-latency-insight",
+            "title": "Document request latency",
+            "display": "Est savings of 46\u00a0KiB"
+          },
+          {
+            "id": "image-delivery-insight",
+            "title": "Improve image delivery",
+            "display": "Est savings of 2,060\u00a0KiB"
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "title": "Network dependency tree"
+          },
+          {
+            "id": "render-blocking-insight",
+            "title": "Render-blocking requests",
+            "display": "Est savings of 90\u00a0ms"
+          }
+        ]
+      },
+      {
+        "name": "builder",
+        "phase": "stage1-now",
+        "url": "http://127.0.0.1:8771/builders/lakeshore5.html",
+        "scores": {
+          "performance": 87,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "lcp_ms": 1681.1895,
+        "cls": 0,
+        "tbt_ms": 483.4999999999998,
+        "bytes": 3687085,
+        "failed": [
+          {
+            "id": "first-contentful-paint",
+            "title": "First Contentful Paint",
+            "display": "1.7\u00a0s"
+          },
+          {
+            "id": "largest-contentful-paint",
+            "title": "Largest Contentful Paint",
+            "display": "1.7\u00a0s"
+          },
+          {
+            "id": "speed-index",
+            "title": "Speed Index",
+            "display": "2.0\u00a0s"
+          },
+          {
+            "id": "total-blocking-time",
+            "title": "Total Blocking Time",
+            "display": "480\u00a0ms"
+          },
+          {
+            "id": "max-potential-fid",
+            "title": "Max Potential First Input Delay",
+            "display": "270\u00a0ms"
+          },
+          {
+            "id": "interactive",
+            "title": "Time to Interactive",
+            "display": "3.1\u00a0s"
+          },
+          {
+            "id": "mainthread-work-breakdown",
+            "title": "Minimize main-thread work",
+            "display": "4.0\u00a0s"
+          },
+          {
+            "id": "total-byte-weight",
+            "title": "Avoid enormous network payloads",
+            "display": "Total size was 3,601\u00a0KiB"
+          },
+          {
+            "id": "unminified-css",
+            "title": "Minify CSS",
+            "display": "Est savings of 19\u00a0KiB"
+          },
+          {
+            "id": "unused-css-rules",
+            "title": "Reduce unused CSS",
+            "display": "Est savings of 52\u00a0KiB"
+          },
+          {
+            "id": "cache-insight",
+            "title": "Use efficient cache lifetimes",
+            "display": "Est savings of 3,497\u00a0KiB"
+          },
+          {
+            "id": "document-latency-insight",
+            "title": "Document request latency",
+            "display": "Est savings of 68\u00a0KiB"
+          },
+          {
+            "id": "image-delivery-insight",
+            "title": "Improve image delivery",
+            "display": "Est savings of 2,685\u00a0KiB"
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "title": "Network dependency tree"
+          },
+          {
+            "id": "render-blocking-insight",
+            "title": "Render-blocking requests",
+            "display": "Est savings of 350\u00a0ms"
+          }
+        ]
+      }
+    ],
+    "stage2-final": [
+      {
+        "name": "home",
+        "phase": "stage2-final",
+        "url": "http://127.0.0.1:8765/",
+        "scores": {
+          "performance": 65,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "lcp_ms": 12705.653699999999,
+        "cls": 0,
+        "tbt_ms": 392.67314999999985,
+        "bytes": 4488091,
+        "failed": [
+          {
+            "id": "first-contentful-paint",
+            "title": "First Contentful Paint",
+            "display": "1.5\u00a0s"
+          },
+          {
+            "id": "largest-contentful-paint",
+            "title": "Largest Contentful Paint",
+            "display": "12.7\u00a0s"
+          },
+          {
+            "id": "total-blocking-time",
+            "title": "Total Blocking Time",
+            "display": "390\u00a0ms"
+          },
+          {
+            "id": "max-potential-fid",
+            "title": "Max Potential First Input Delay",
+            "display": "270\u00a0ms"
+          },
+          {
+            "id": "interactive",
+            "title": "Time to Interactive",
+            "display": "13.5\u00a0s"
+          },
+          {
+            "id": "mainthread-work-breakdown",
+            "title": "Minimize main-thread work",
+            "display": "3.4\u00a0s"
+          },
+          {
+            "id": "total-byte-weight",
+            "title": "Avoid enormous network payloads",
+            "display": "Total size was 4,383\u00a0KiB"
+          },
+          {
+            "id": "unminified-css",
+            "title": "Minify CSS",
+            "display": "Est savings of 19\u00a0KiB"
+          },
+          {
+            "id": "unminified-javascript",
+            "title": "Minify JavaScript",
+            "display": "Est savings of 4\u00a0KiB"
+          },
+          {
+            "id": "unused-css-rules",
+            "title": "Reduce unused CSS",
+            "display": "Est savings of 45\u00a0KiB"
+          },
+          {
+            "id": "cache-insight",
+            "title": "Use efficient cache lifetimes",
+            "display": "Est savings of 4,323\u00a0KiB"
+          },
+          {
+            "id": "document-latency-insight",
+            "title": "Document request latency",
+            "display": "Est savings of 38\u00a0KiB"
+          },
+          {
+            "id": "forced-reflow-insight",
+            "title": "Forced reflow"
+          },
+          {
+            "id": "image-delivery-insight",
+            "title": "Improve image delivery",
+            "display": "Est savings of 3,439\u00a0KiB"
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "title": "Network dependency tree"
+          },
+          {
+            "id": "render-blocking-insight",
+            "title": "Render-blocking requests",
+            "display": "Est savings of 550\u00a0ms"
+          }
+        ]
+      },
+      {
+        "name": "portfolio",
+        "phase": "stage2-final",
+        "url": "http://127.0.0.1:8765/portfolio.html",
+        "scores": {
+          "performance": 53,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "lcp_ms": 12336.765099999999,
+        "cls": 0,
+        "tbt_ms": 934.6174499999997,
+        "bytes": 3388900,
+        "failed": [
+          {
+            "id": "first-contentful-paint",
+            "title": "First Contentful Paint",
+            "display": "1.7\u00a0s"
+          },
+          {
+            "id": "largest-contentful-paint",
+            "title": "Largest Contentful Paint",
+            "display": "12.3\u00a0s"
+          },
+          {
+            "id": "speed-index",
+            "title": "Speed Index",
+            "display": "2.0\u00a0s"
+          },
+          {
+            "id": "total-blocking-time",
+            "title": "Total Blocking Time",
+            "display": "930\u00a0ms"
+          },
+          {
+            "id": "max-potential-fid",
+            "title": "Max Potential First Input Delay",
+            "display": "490\u00a0ms"
+          },
+          {
+            "id": "interactive",
+            "title": "Time to Interactive",
+            "display": "13.0\u00a0s"
+          },
+          {
+            "id": "mainthread-work-breakdown",
+            "title": "Minimize main-thread work",
+            "display": "4.9\u00a0s"
+          },
+          {
+            "id": "total-byte-weight",
+            "title": "Avoid enormous network payloads",
+            "display": "Total size was 3,309\u00a0KiB"
+          },
+          {
+            "id": "unminified-css",
+            "title": "Minify CSS",
+            "display": "Est savings of 22\u00a0KiB"
+          },
+          {
+            "id": "unused-css-rules",
+            "title": "Reduce unused CSS",
+            "display": "Est savings of 52\u00a0KiB"
+          },
+          {
+            "id": "cache-insight",
+            "title": "Use efficient cache lifetimes",
+            "display": "Est savings of 3,220\u00a0KiB"
+          },
+          {
+            "id": "document-latency-insight",
+            "title": "Document request latency",
+            "display": "Est savings of 58\u00a0KiB"
+          },
+          {
+            "id": "image-delivery-insight",
+            "title": "Improve image delivery",
+            "display": "Est savings of 2,186\u00a0KiB"
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "title": "Network dependency tree"
+          },
+          {
+            "id": "render-blocking-insight",
+            "title": "Render-blocking requests",
+            "display": "Est savings of 390\u00a0ms"
+          }
+        ]
+      },
+      {
+        "name": "builder",
+        "phase": "stage2-final",
+        "url": "http://127.0.0.1:8765/builders/lakeshore5.html",
+        "scores": {
+          "performance": 71,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "lcp_ms": 1826.7085162943108,
+        "cls": 0,
+        "tbt_ms": 1685.4999999999998,
+        "bytes": 3708782,
+        "failed": [
+          {
+            "id": "first-contentful-paint",
+            "title": "First Contentful Paint",
+            "display": "1.8\u00a0s"
+          },
+          {
+            "id": "largest-contentful-paint",
+            "title": "Largest Contentful Paint",
+            "display": "1.8\u00a0s"
+          },
+          {
+            "id": "speed-index",
+            "title": "Speed Index",
+            "display": "2.8\u00a0s"
+          },
+          {
+            "id": "total-blocking-time",
+            "title": "Total Blocking Time",
+            "display": "1,690\u00a0ms"
+          },
+          {
+            "id": "max-potential-fid",
+            "title": "Max Potential First Input Delay",
+            "display": "630\u00a0ms"
+          },
+          {
+            "id": "interactive",
+            "title": "Time to Interactive",
+            "display": "4.3\u00a0s"
+          },
+          {
+            "id": "mainthread-work-breakdown",
+            "title": "Minimize main-thread work",
+            "display": "6.2\u00a0s"
+          },
+          {
+            "id": "total-byte-weight",
+            "title": "Avoid enormous network payloads",
+            "display": "Total size was 3,622\u00a0KiB"
+          },
+          {
+            "id": "unminified-css",
+            "title": "Minify CSS",
+            "display": "Est savings of 19\u00a0KiB"
+          },
+          {
+            "id": "unused-css-rules",
+            "title": "Reduce unused CSS",
+            "display": "Est savings of 52\u00a0KiB"
+          },
+          {
+            "id": "cache-insight",
+            "title": "Use efficient cache lifetimes",
+            "display": "Est savings of 3,497\u00a0KiB"
+          },
+          {
+            "id": "document-latency-insight",
+            "title": "Document request latency",
+            "display": "Est savings of 82\u00a0KiB"
+          },
+          {
+            "id": "image-delivery-insight",
+            "title": "Improve image delivery",
+            "display": "Est savings of 2,685\u00a0KiB"
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "title": "Network dependency tree"
+          },
+          {
+            "id": "render-blocking-insight",
+            "title": "Render-blocking requests",
+            "display": "Est savings of 510\u00a0ms"
+          }
+        ]
+      }
+    ]
+  },
+  "limitations": "Single runs, variable local CPU/timing conditions, no production compression/cache replication or field INP; earlier lower scores retained rather than discarded."
+}

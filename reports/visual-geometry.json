@@ -1,0 +1,106 @@
+{
+  "before-portfolio": [
+    {
+      "width": 485.46875,
+      "height": 280
+    },
+    {
+      "width": 496.21875,
+      "height": 280
+    },
+    {
+      "width": 280,
+      "height": 280
+    },
+    {
+      "width": 496.21875,
+      "height": 280
+    },
+    {
+      "width": 496.21875,
+      "height": 280
+    },
+    {
+      "width": 362.359375,
+      "height": 280
+    }
+  ],
+  "before-builder": [
+    {
+      "width": 497.765625,
+      "height": 279.984375
+    },
+    {
+      "width": 280,
+      "height": 280
+    },
+    {
+      "width": 280,
+      "height": 280
+    },
+    {
+      "width": 495.828125,
+      "height": 279.984375
+    },
+    {
+      "width": 495.828125,
+      "height": 279.984375
+    },
+    {
+      "width": 497.765625,
+      "height": 279.984375
+    }
+  ],
+  "after-portfolio": [
+    {
+      "width": 485.46875,
+      "height": 280
+    },
+    {
+      "width": 496.21875,
+      "height": 280
+    },
+    {
+      "width": 280,
+      "height": 280
+    },
+    {
+      "width": 496.21875,
+      "height": 280
+    },
+    {
+      "width": 496.21875,
+      "height": 280
+    },
+    {
+      "width": 362.15625,
+      "height": 280
+    }
+  ],
+  "after-builder": [
+    {
+      "width": 497.765625,
+      "height": 279.984375
+    },
+    {
+      "width": 280,
+      "height": 280
+    },
+    {
+      "width": 280,
+      "height": 280
+    },
+    {
+      "width": 495.828125,
+      "height": 279.671875
+    },
+    {
+      "width": 495.828125,
+      "height": 279.671875
+    },
+    {
+      "width": 497.765625,
+      "height": 279.984375
+    }
+  ]
+}

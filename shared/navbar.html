@@ -2,16 +2,19 @@
         <div class="nav-container">
             <div class="nav-logo">
                 <a href="./">
-                    <img decoding="async" loading="lazy" src="assets/images/Logo.png" alt="Mythos Creations logo" class="nav-logo-img">
+                    <img decoding="async" loading="lazy" src="assets/images/logo-96.webp" alt="Mythos Creations logo" class="nav-logo-img">
                     <span>Mythos Creations</span>
                 </a>
             </div>
-            <ul class="nav-menu">
+            <ul class="nav-menu" id="primary-navigation">
                 <li class="nav-item">
                     <a href="./" class="nav-link" data-page="home">Home</a>
                 </li>
                 <li class="nav-item">
                     <a href="portfolio.html" class="nav-link" data-page="portfolio">Portfolio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="builders.html" class="nav-link" data-page="builders">Builders</a>
                 </li>
                 <li class="nav-item">
                     <a href="about.html" class="nav-link" data-page="about">About</a>
@@ -20,10 +23,10 @@
                     <a href="contact.html" class="nav-link" data-page="contact">Contact</a>
                 </li>
             </ul>
-            <div class="nav-toggle" id="mobile-menu">
+            <button type="button" class="nav-toggle" id="mobile-menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-navigation">
                 <span class="bar"></span>
                 <span class="bar"></span>
                 <span class="bar"></span>
-            </div>
+            </button>
         </div>
     </nav>

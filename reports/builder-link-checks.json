@@ -1,0 +1,42 @@
+[
+  {
+    "url": "https://lakeshore5.com",
+    "status": 200,
+    "final_url": "https://www.lakeshore5.com/"
+  },
+  {
+    "url": "https://www.planetminecraft.com/member/creeper5777/",
+    "status": 403,
+    "note": "Automated request rejected; supplied URL preserved."
+  },
+  {
+    "url": "https://everfall-studios.com/",
+    "status": 200,
+    "final_url": "https://everfall-studios.com/"
+  },
+  {
+    "url": "https://www.infinitybuildsmc.com/",
+    "status": 200,
+    "final_url": "https://www.infinitybuildsmc.com/"
+  },
+  {
+    "url": "https://x.com/Magik_builds",
+    "status": 200,
+    "final_url": "https://x.com/Magik_builds"
+  },
+  {
+    "url": "https://x.com/AmsterDampu",
+    "status": 200,
+    "final_url": "https://x.com/AmsterDampu"
+  },
+  {
+    "url": "https://x.com/grzemilia",
+    "status": 200,
+    "final_url": "https://x.com/grzemilia"
+  },
+  {
+    "url": "https://x.com/donut_ish",
+    "status": 200,
+    "final_url": "https://x.com/donut_ish"
+  }
+]

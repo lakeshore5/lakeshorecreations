@@ -4,8 +4,8 @@
   "description": "Only verified working URLs for ChatGPT embedding - all tested for 200 responses",
   "license": "CC BY 4.0",
   "attribution": "lakeshore5 - Professional Minecraft Builder",
-  "base_url": "https://lakeshore5.github.io/lakeshore5-Website/",
-  "embed_gallery_url": "https://lakeshore5.github.io/lakeshore5-Website/embed-gallery.html",
+  "base_url": "https://mythosbuilds.com/",
+  "embed_gallery_url": "https://mythosbuilds.com/embed-gallery.html",
   "last_updated": "2025-10-11",
   "note": "These URLs match the actual file structure and avoid 400 errors",
   "verified_working_images": [
@@ -13,96 +13,96 @@
       "project": "Heliox Station",
       "status": "✅ WORKING",
       "urls": [
-        "https://lakeshore5.github.io/lakeshore5-Website/builds/athion-builds/Heliox_Station/SpaceBuild.webp",
-        "https://lakeshore5.github.io/lakeshore5-Website/builds/athion-builds/Heliox_Station/SpaceAerial.webp",
-        "https://lakeshore5.github.io/lakeshore5-Website/builds/athion-builds/Heliox_Station/SpaceCinematic.webp",
-        "https://lakeshore5.github.io/lakeshore5-Website/builds/athion-builds/Heliox_Station/SpaceMap.webp",
-        "https://lakeshore5.github.io/lakeshore5-Website/builds/athion-builds/Heliox_Station/SpaceShip.webp",
-        "https://lakeshore5.github.io/lakeshore5-Website/builds/athion-builds/Heliox_Station/SpaceTerra.webp"
+        "https://mythosbuilds.com/assets/images/archive/SpaceBuild.webp",
+        "https://mythosbuilds.com/assets/images/archive/SpaceAerial.webp",
+        "https://mythosbuilds.com/builds/lakeshore5/SpaceCinematic.webp",
+        "https://mythosbuilds.com/assets/images/archive/SpaceMap.webp",
+        "https://mythosbuilds.com/assets/images/archive/SpaceShip.webp",
+        "https://mythosbuilds.com/assets/images/archive/SpaceTerra.webp"
       ]
     },
     {
       "project": "Xenos Castle",
       "status": "✅ WORKING", 
       "urls": [
-        "https://lakeshore5.github.io/lakeshore5-Website/builds/xenos-builds/XenosCastle/XenosCastle.webp",
-        "https://lakeshore5.github.io/lakeshore5-Website/builds/xenos-builds/XenosCastle/XenosCastleGround.webp",
-        "https://lakeshore5.github.io/lakeshore5-Website/builds/xenos-builds/XenosCastle/XenosCastleInside.webp",
-        "https://lakeshore5.github.io/lakeshore5-Website/builds/xenos-builds/XenosCastle/XenosCastleAerial.webp",
-        "https://lakeshore5.github.io/lakeshore5-Website/builds/xenos-builds/XenosCastle/XenosCastleOut.webp"
+        "https://mythosbuilds.com/builds/lakeshore5/XenosCastle.webp",
+        "https://mythosbuilds.com/builds/lakeshore5/XenosCastleGround.webp",
+        "https://mythosbuilds.com/builds/lakeshore5/XenosCastleInside.webp",
+        "https://mythosbuilds.com/builds/lakeshore5/XenosCastleAerial.webp",
+        "https://mythosbuilds.com/builds/lakeshore5/XenosCastleOut.webp"
       ]
     },
     {
       "project": "FutureX",
       "status": "✅ WORKING",
       "urls": [
-        "https://lakeshore5.github.io/lakeshore5-Website/builds/xenos-builds/FutureX/FutureX.webp",
-        "https://lakeshore5.github.io/lakeshore5-Website/builds/xenos-builds/FutureX/FutureXAerial.webp",
-        "https://lakeshore5.github.io/lakeshore5-Website/builds/xenos-builds/FutureX/FutureXCity.webp",
-        "https://lakeshore5.github.io/lakeshore5-Website/builds/xenos-builds/FutureX/FutureXClose.webp",
-        "https://lakeshore5.github.io/lakeshore5-Website/builds/xenos-builds/FutureX/FutureXBastion.webp",
-        "https://lakeshore5.github.io/lakeshore5-Website/builds/xenos-builds/FutureX/FutureXLab.webp"
+        "https://mythosbuilds.com/builds/lakeshore5/FutureX.webp",
+        "https://mythosbuilds.com/builds/lakeshore5/FutureXAerial.webp",
+        "https://mythosbuilds.com/builds/lakeshore5/FutureXCity.webp",
+        "https://mythosbuilds.com/builds/lakeshore5/FutureXClose.webp",
+        "https://mythosbuilds.com/builds/lakeshore5/FutureXBastion.webp",
+        "https://mythosbuilds.com/builds/lakeshore5/FutureXLab.webp"
       ]
     },
     {
       "project": "CMA NFT World",
       "status": "✅ WORKING",
       "urls": [
-        "https://lakeshore5.github.io/lakeshore5-Website/builds/xenos-builds/CMA/CMACinematic.webp",
-        "https://lakeshore5.github.io/lakeshore5-Website/builds/xenos-builds/CMA/CMAAerial.webp",
-        "https://lakeshore5.github.io/lakeshore5-Website/builds/xenos-builds/CMA/CMAClose.webp",
-        "https://lakeshore5.github.io/lakeshore5-Website/builds/xenos-builds/CMA/CMALake.webp",
-        "https://lakeshore5.github.io/lakeshore5-Website/builds/xenos-builds/CMA/CMAVillage.webp",
-        "https://lakeshore5.github.io/lakeshore5-Website/builds/xenos-builds/CMA/CMAImmersive.webp",
-        "https://lakeshore5.github.io/lakeshore5-Website/builds/xenos-builds/CMA/CMAPVP.webp",
-        "https://lakeshore5.github.io/lakeshore5-Website/builds/xenos-builds/CMA/CMATerra.webp",
-        "https://lakeshore5.github.io/lakeshore5-Website/builds/xenos-builds/CMA/CMASide.webp",
-        "https://lakeshore5.github.io/lakeshore5-Website/builds/xenos-builds/CMA/CMAPlots.webp",
-        "https://lakeshore5.github.io/lakeshore5-Website/builds/xenos-builds/CMA/CMAPalace.webp"
+        "https://mythosbuilds.com/builds/lakeshore5/CMACinematic.webp",
+        "https://mythosbuilds.com/builds/lakeshore5/CMAAerial.webp",
+        "https://mythosbuilds.com/builds/lakeshore5/CMAClose.webp",
+        "https://mythosbuilds.com/builds/lakeshore5/CMALake.webp",
+        "https://mythosbuilds.com/builds/lakeshore5/CMAVillage.webp",
+        "https://mythosbuilds.com/builds/lakeshore5/CMAImmersive.webp",
+        "https://mythosbuilds.com/builds/lakeshore5/CMAPVP.webp",
+        "https://mythosbuilds.com/builds/lakeshore5/CMATerra.webp",
+        "https://mythosbuilds.com/builds/lakeshore5/CMASide.webp",
+        "https://mythosbuilds.com/assets/images/archive/CMAPlots.webp",
+        "https://mythosbuilds.com/builds/lakeshore5/CMAPalace.webp"
       ]
     },
     {
       "project": "Futuristic Christmas BuildBattle",
       "status": "✅ WORKING",
       "urls": [
-        "https://lakeshore5.github.io/lakeshore5-Website/builds/xenos-builds/Futuristic_Christmas_BuildBattle/SpaceChristmas.webp",
-        "https://lakeshore5.github.io/lakeshore5-Website/builds/xenos-builds/Futuristic_Christmas_BuildBattle/SpaceChristmasCinematic.webp",
-        "https://lakeshore5.github.io/lakeshore5-Website/builds/xenos-builds/Futuristic_Christmas_BuildBattle/SpaceChristmasTop.webp",
-        "https://lakeshore5.github.io/lakeshore5-Website/builds/xenos-builds/Futuristic_Christmas_BuildBattle/SpaceChristmasFacade.webp",
-        "https://lakeshore5.github.io/lakeshore5-Website/builds/xenos-builds/Futuristic_Christmas_BuildBattle/SpaceChristmasInterior.webp",
-        "https://lakeshore5.github.io/lakeshore5-Website/builds/xenos-builds/Futuristic_Christmas_BuildBattle/SpaceChristmasVillage.webp",
-        "https://lakeshore5.github.io/lakeshore5-Website/builds/xenos-builds/Futuristic_Christmas_BuildBattle/SpaceChristmasDetail.webp",
-        "https://lakeshore5.github.io/lakeshore5-Website/builds/xenos-builds/Futuristic_Christmas_BuildBattle/SpaceChristmasAngle.webp"
+        "https://mythosbuilds.com/builds/lakeshore5/SpaceChristmas.webp",
+        "https://mythosbuilds.com/builds/lakeshore5/SpaceChristmasCinematic.webp",
+        "https://mythosbuilds.com/assets/images/archive/SpaceChristmasTop.webp",
+        "https://mythosbuilds.com/builds/lakeshore5/SpaceChristmasFacade.webp",
+        "https://mythosbuilds.com/assets/images/archive/SpaceChristmasInterior.webp",
+        "https://mythosbuilds.com/assets/images/archive/SpaceChristmasVillage.webp",
+        "https://mythosbuilds.com/builds/lakeshore5/SpaceChristmasDetail.webp",
+        "https://mythosbuilds.com/builds/lakeshore5/SpaceChristmasAngle.webp"
       ]
     },
     {
       "project": "Yuanhua Pagoda",
       "status": "✅ WORKING",
       "urls": [
-        "https://lakeshore5.github.io/lakeshore5-Website/builds/personal-projects/Yuanhua_Pagoda/OrientalCinematic.webp",
-        "https://lakeshore5.github.io/lakeshore5-Website/builds/personal-projects/Yuanhua_Pagoda/OrientalBuild.webp",
-        "https://lakeshore5.github.io/lakeshore5-Website/builds/personal-projects/Yuanhua_Pagoda/OrientalAerial.webp",
-        "https://lakeshore5.github.io/lakeshore5-Website/builds/personal-projects/Yuanhua_Pagoda/OrientalDragon.webp"
+        "https://mythosbuilds.com/builds/lakeshore5/OrientalCinematic.webp",
+        "https://mythosbuilds.com/builds/lakeshore5/OrientalBuild.webp",
+        "https://mythosbuilds.com/builds/lakeshore5/OrientalAerial.webp",
+        "https://mythosbuilds.com/builds/lakeshore5/OrientalDragon.webp"
       ]
     },
     {
       "project": "Adventus Mortis",
       "status": "✅ WORKING",
       "urls": [
-        "https://lakeshore5.github.io/lakeshore5-Website/builds/personal-projects/Adventus_Mortis/DeathAltar.webp"
+        "https://mythosbuilds.com/builds/lakeshore5/DeathAltar.webp"
       ]
     },
     {
       "project": "Palais Lumière (ASCII-safe)",
       "status": "✅ WORKING - Fixed Unicode",
       "urls": [
-        "https://lakeshore5.github.io/lakeshore5-Website/builds/personal-projects/Palais_Lumiere/FrenchFront.webp",
-        "https://lakeshore5.github.io/lakeshore5-Website/builds/personal-projects/Palais_Lumiere/FrenchBuild.webp",
-        "https://lakeshore5.github.io/lakeshore5-Website/builds/personal-projects/Palais_Lumiere/FrenchAerial.webp",
-        "https://lakeshore5.github.io/lakeshore5-Website/builds/personal-projects/Palais_Lumiere/FrenchSide.webp",
-        "https://lakeshore5.github.io/lakeshore5-Website/builds/personal-projects/Palais_Lumiere/FrenchGate.webp",
-        "https://lakeshore5.github.io/lakeshore5-Website/builds/personal-projects/Palais_Lumiere/FrenchDetails.webp",
-        "https://lakeshore5.github.io/lakeshore5-Website/builds/personal-projects/Palais_Lumiere/FrenchAesthetic.webp"
+        "https://mythosbuilds.com/builds/lakeshore5/LumCard.webp",
+        "https://mythosbuilds.com/builds/personal-projects/Palais_Lumiere/FrenchBuild.webp",
+        "https://mythosbuilds.com/builds/personal-projects/Palais_Lumiere/FrenchAerial.webp",
+        "https://mythosbuilds.com/builds/personal-projects/Palais_Lumiere/FrenchSide.webp",
+        "https://mythosbuilds.com/builds/personal-projects/Palais_Lumiere/FrenchGate.webp",
+        "https://mythosbuilds.com/builds/personal-projects/Palais_Lumiere/FrenchDetails.webp",
+        "https://mythosbuilds.com/builds/personal-projects/Palais_Lumiere/FrenchAesthetic.webp"
       ]
     }
   ],

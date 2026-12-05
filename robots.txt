@@ -1,7 +1,7 @@
 User-agent: *
 Allow: /
-Allow: /builds/
-Allow: /assets/
-Allow: /images.html
+Disallow: /reports/
+Disallow: /scripts/
+Disallow: /data/
 
-Sitemap: https://lakeshore5.github.io/lakeshore5-Website/sitemap.xml
+Sitemap: https://mythosbuilds.com/sitemap.xml

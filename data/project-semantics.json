@@ -1,0 +1,1067 @@
+{
+  "kolanii-project": {
+    "theme": "Ornate Castle",
+    "description": "An ornate Minecraft castle with clustered towers, terraced facades and landscaped approaches, shown in daylight and illuminated dusk views.",
+    "keywords": [
+      "Minecraft fantasy castle",
+      "Minecraft ornate architecture",
+      "Minecraft cinematic castle renders"
+    ],
+    "builderAssociations": [],
+    "evidence": [
+      "builds/KolaniiProject/KolaniiRender15.webp",
+      "builds/KolaniiProject/2026-12-01_14.39.57.webp",
+      "builds/KolaniiProject/2026-12-01_14.40.28.webp",
+      "builds/KolaniiProject/2026-12-01_14.41.53.webp",
+      "builds/KolaniiProject/2026-12-01_14.42.13.webp",
+      "builds/KolaniiProject/2026-12-01_14.42.32.webp",
+      "builds/KolaniiProject/2026-12-01_14.43.52.webp",
+      "builds/KolaniiProject/2026-12-01_14.44.09.webp",
+      "builds/KolaniiProject/2026-12-01_14.46.24.webp",
+      "builds/KolaniiProject/2026-12-01_14.49.22.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "yuanhua-pagoda": {
+    "theme": "Pagoda & Mountain Village",
+    "description": "A Minecraft pagoda with layered red roofs, wooded cliffs, lantern lined village lanes and candlelit interiors.",
+    "keywords": [
+      "Minecraft pagoda build",
+      "Minecraft Asian inspired architecture",
+      "Minecraft mountain village"
+    ],
+    "builderAssociations": [
+      "lakeshore5"
+    ],
+    "evidence": [
+      "builds/lakeshore5/OrientalCinematic.webp",
+      "builds/lakeshore5/OrientalBuild.webp",
+      "builds/lakeshore5/OrientalDragon.webp",
+      "builds/lakeshore5/OrientalImmersive1.webp",
+      "builds/lakeshore5/OrientalImmersive2.webp",
+      "builds/lakeshore5/OrientalInterior.webp",
+      "builds/lakeshore5/OrientalInterior2.webp",
+      "builds/lakeshore5/OrientalInterior3.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "skull-castle": {
+    "theme": "Skull Fortress",
+    "description": "A Minecraft mountain fortress with skull motifs, dark stone towers, wooded slopes and winding garden paths.",
+    "keywords": [
+      "Minecraft mountain fortress",
+      "Minecraft skull castle",
+      "Minecraft fantasy terrain"
+    ],
+    "builderAssociations": [
+      "lakeshore5"
+    ],
+    "evidence": [
+      "builds/lakeshore5/SkullCastle.webp",
+      "builds/lakeshore5/SkullCastleBackSide.webp",
+      "builds/lakeshore5/SkullCastleFrontDetails.webp",
+      "builds/lakeshore5/SkullCastleSide.webp",
+      "builds/lakeshore5/SkullCastleImmersion.webp",
+      "builds/lakeshore5/SkullCastleImmersion2.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "le-duc-chateau": {
+    "theme": "Chateau & Lakeside Terrain",
+    "description": "A red roofed Minecraft chateau framed by forested cliffs, stone gateways and reflective lakes, with close and aerial views.",
+    "keywords": [
+      "Minecraft chateau build",
+      "Minecraft fantasy palace",
+      "Minecraft lake landscape"
+    ],
+    "builderAssociations": [
+      "creeper5777"
+    ],
+    "evidence": [
+      "builds/creeper5777/creepergcfinal.webp",
+      "builds/creeper5777/creepergcaerial.webp",
+      "builds/creeper5777/creepergcback.webp",
+      "builds/creeper5777/creepergccitadel.webp",
+      "builds/creeper5777/creepergccliffs.webp",
+      "builds/creeper5777/creepergcdistance.webp",
+      "builds/creeper5777/creepergcmood.webp",
+      "builds/creeper5777/creepergcnight.webp",
+      "builds/creeper5777/creepergcterra.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "christmas-2231": {
+    "theme": "Winter World in Space",
+    "description": "A snowy Minecraft city floating in space, with orbital rings, cathedral towers, candy canes and decorated village streets.",
+    "keywords": [
+      "Minecraft Christmas world",
+      "Minecraft floating islands",
+      "Minecraft science fiction environment"
+    ],
+    "builderAssociations": [
+      "lakeshore5"
+    ],
+    "evidence": [
+      "builds/lakeshore5/SpaceChristmas.webp",
+      "builds/lakeshore5/SpaceChristmasAngle.webp",
+      "builds/lakeshore5/SpaceChristmasBack.webp",
+      "builds/lakeshore5/SpaceChristmasCandy.webp",
+      "builds/lakeshore5/SpaceChristmasCinematic.webp",
+      "builds/lakeshore5/SpaceChristmasDetail.webp",
+      "builds/lakeshore5/SpaceChristmasFacade.webp",
+      "builds/lakeshore5/SpaceChristmasIslands.webp",
+      "builds/lakeshore5/SpaceChristmasShip.webp",
+      "builds/lakeshore5/SpaceChristmasImmersive.webp",
+      "builds/lakeshore5/SpaceChristmasImmersive2.webp",
+      "builds/lakeshore5/SpaceChristmasImmersive3.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "cma-palace": {
+    "theme": "Palace & Mountain Landscape",
+    "description": "Tiered Minecraft palace roofs overlook forested valleys, waterfalls, lakes and a village linked by bridges and stairways.",
+    "keywords": [
+      "Minecraft palace build",
+      "Minecraft mountain landscape",
+      "Minecraft village design"
+    ],
+    "builderAssociations": [
+      "lakeshore5"
+    ],
+    "evidence": [
+      "builds/lakeshore5/CMACinematic.webp",
+      "builds/lakeshore5/CMAAerial.webp",
+      "builds/lakeshore5/CMAClose.webp",
+      "builds/lakeshore5/CMAImmersive.webp",
+      "builds/lakeshore5/CMALake.webp",
+      "builds/lakeshore5/CMAPVP.webp",
+      "builds/lakeshore5/CMAPalace.webp",
+      "builds/lakeshore5/CMASide.webp",
+      "builds/lakeshore5/CMATerra.webp",
+      "builds/lakeshore5/CMAVillage.webp",
+      "builds/lakeshore5/CMAImmersive2.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "solitary-cathedral": {
+    "theme": "Gothic Cathedral",
+    "description": "An intricate Minecraft Gothic cathedral with clustered spires, pointed arches and a vaulted interior, presented in cavern and daylight views.",
+    "keywords": [
+      "Minecraft Gothic cathedral",
+      "Minecraft cathedral interior",
+      "Minecraft architectural renders"
+    ],
+    "builderAssociations": [
+      "creeper5777"
+    ],
+    "evidence": [
+      "builds/creeper5777/creepcathedralhighres.webp",
+      "builds/creeper5777/creepcathedralfarhighres.webp",
+      "builds/creeper5777/creepcathedralsidehighres.webp",
+      "builds/creeper5777/creepcathedralhighresimmersive.webp",
+      "builds/creeper5777/creepcathedralhighresimmersive2.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "loriostrond": {
+    "theme": "Palace & Custom Terrain",
+    "description": "A golden roofed Minecraft palace beside mountain lakes, with rocky gardens, pine forests and detailed stone archways.",
+    "keywords": [
+      "Minecraft fantasy palace",
+      "Minecraft custom terrain",
+      "Minecraft landscape design"
+    ],
+    "builderAssociations": [
+      "lakeshore5"
+    ],
+    "evidence": [
+      "builds/lakeshore5/LoriostrondNew.webp",
+      "builds/lakeshore5/LoriostrondNewAerial.webp",
+      "builds/lakeshore5/LoriostrondNewCliffs.webp",
+      "builds/lakeshore5/LoriostrondNewGarden.webp",
+      "builds/lakeshore5/LoriostrondNewTerra.webp",
+      "builds/lakeshore5/LoriostrondNewTerraSide.webp",
+      "builds/lakeshore5/LoriostrondImmersion.webp",
+      "builds/lakeshore5/LoriostrondImmersion2.webp",
+      "builds/lakeshore5/LoriostrondImmersion3.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "futurex-station": {
+    "theme": "Sci-Fi City & Space Islands",
+    "description": "A Minecraft science fiction environment of geometric towers, isolated bastions and rounded laboratories across rocky space islands.",
+    "keywords": [
+      "Minecraft futuristic city",
+      "Minecraft space station",
+      "Minecraft science fiction architecture"
+    ],
+    "builderAssociations": [
+      "lakeshore5"
+    ],
+    "evidence": [
+      "builds/lakeshore5/FutureX.webp",
+      "builds/lakeshore5/FutureXAerial.webp",
+      "builds/lakeshore5/FutureXBastion.webp",
+      "builds/lakeshore5/FutureXCity.webp",
+      "builds/lakeshore5/FutureXClose.webp",
+      "builds/lakeshore5/FutureXLab.webp",
+      "builds/lakeshore5/FutureXImmersive.webp",
+      "builds/lakeshore5/FutureXImmersive2.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "gothic-castle": {
+    "theme": "Gothic Castle & Town",
+    "description": "A Minecraft Gothic castle above timber houses, with elevated stone bridges, garden paths and a cobbled town square.",
+    "keywords": [
+      "Minecraft Gothic architecture",
+      "Minecraft castle build",
+      "Minecraft medieval fantasy town"
+    ],
+    "builderAssociations": [
+      "Lixjum",
+      "cashewnoot123"
+    ],
+    "evidence": [
+      "builds/LiejumCas/gothicclean.webp",
+      "builds/LiejumCas/gothiccleanimmersive.webp",
+      "builds/LiejumCas/gothiccleanimmersive2.webp",
+      "builds/LiejumCas/gothiccleanimmersive3.webp",
+      "builds/LiejumCas/gothiccleanimmersive4.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "aurelios-the-lost-city": {
+    "theme": "Underwater City",
+    "description": "A submerged Minecraft city with stone towers, ruined gateways, sea plants and illuminated interiors across rugged underwater terrain.",
+    "keywords": [
+      "Minecraft underwater city",
+      "Minecraft submerged ruins",
+      "Minecraft underwater environment"
+    ],
+    "builderAssociations": [
+      "lakeshore5"
+    ],
+    "evidence": [
+      "builds/lakeshore5/Atlantis.webp",
+      "builds/lakeshore5/AtlantisAerial.webp",
+      "builds/lakeshore5/AtlantisCity.webp",
+      "builds/lakeshore5/AtlantisInterior.webp",
+      "builds/lakeshore5/AtlantisTerra.webp",
+      "builds/lakeshore5/AtlantisImmersive.webp",
+      "builds/lakeshore5/AtlantisImmersive2.webp",
+      "builds/lakeshore5/AtlantisImmersive3.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "xenos-castle": {
+    "theme": "Fantasy Castle",
+    "description": "A Minecraft fantasy castle of layered towers and fortified walls, with terraced courtyards, garden paths and wooded slopes.",
+    "keywords": [
+      "Minecraft fantasy castle",
+      "Minecraft castle courtyard",
+      "Minecraft fortified castle"
+    ],
+    "builderAssociations": [
+      "lakeshore5"
+    ],
+    "evidence": [
+      "builds/lakeshore5/XenosCastle.webp",
+      "builds/lakeshore5/XenosCastleGround.webp",
+      "builds/lakeshore5/XenosCastleInside.webp",
+      "builds/lakeshore5/XenosCastleOut.webp",
+      "builds/lakeshore5/XenosCastleImmersive.webp",
+      "builds/lakeshore5/XenosCastleImmersive2.webp",
+      "builds/lakeshore5/XenosCastleImmersive3.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "palais-lumiere": {
+    "theme": "Palace & Formal Gardens",
+    "description": "A Minecraft palace with an ornate symmetrical facade, columned wings, geometric gardens, fountains and balustraded terraces.",
+    "keywords": [
+      "Minecraft classical palace",
+      "Minecraft formal gardens",
+      "Minecraft palace architecture"
+    ],
+    "builderAssociations": [
+      "lakeshore5"
+    ],
+    "evidence": [
+      "builds/lakeshore5/LumCard.webp",
+      "builds/lakeshore5/LumAerial.webp",
+      "builds/lakeshore5/LumAngle.webp",
+      "builds/lakeshore5/LumSide.webp",
+      "builds/lakeshore5/LumArch.webp",
+      "builds/lakeshore5/LumFount.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "skuxxverse": {
+    "theme": "Underwater Fantasy World",
+    "description": "An underwater Minecraft fantasy world with monumental palace facades, domes, colorful coral forms and an ornate gilded interior.",
+    "keywords": [
+      "Minecraft underwater world",
+      "Minecraft fantasy city",
+      "Minecraft palace interior"
+    ],
+    "builderAssociations": [
+      "lakeshore5"
+    ],
+    "evidence": [
+      "builds/lakeshore5/SkuxxVerse.webp",
+      "builds/lakeshore5/SkuxxverseAerial.webp",
+      "builds/lakeshore5/SkuxxVerse1.webp",
+      "builds/lakeshore5/SkuxxVerse2.webp",
+      "builds/lakeshore5/SkuxxVerse3.webp",
+      "builds/lakeshore5/SkuxxVerse4.webp",
+      "builds/lakeshore5/SkuxxVerse5.webp",
+      "builds/lakeshore5/SkuxxVerse6.webp",
+      "builds/lakeshore5/SkuxxVerse7.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "dragon-point": {
+    "theme": "Dragon & Snow Castle",
+    "description": "A winged Minecraft dragon clings to a castle above snowy hills, stone steps and a timber village.",
+    "keywords": [
+      "Minecraft dragon sculpture",
+      "Minecraft snow castle",
+      "Minecraft winter landscape"
+    ],
+    "builderAssociations": [
+      "lakeshore5"
+    ],
+    "evidence": [
+      "builds/lakeshore5/DragonPoint.webp",
+      "builds/lakeshore5/DragonPointBack.webp",
+      "builds/lakeshore5/DragonPointDragon.webp",
+      "builds/lakeshore5/DragonPointGround.webp",
+      "builds/lakeshore5/DragonPointVillage.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "gothic-cave-system": {
+    "theme": "Cavern City",
+    "description": "A Minecraft cavern city of pointed towers, domes and stone bridges, surrounded by glowing mineral walls and deep shadowed chambers.",
+    "keywords": [
+      "Minecraft cavern city",
+      "Minecraft Gothic fantasy architecture",
+      "Minecraft crystal caves"
+    ],
+    "builderAssociations": [
+      "donut_ish"
+    ],
+    "evidence": [
+      "builds/donut_ish/donutcavehero.webp",
+      "builds/donut_ish/donutcave0.webp",
+      "builds/donut_ish/donutcave1.webp",
+      "builds/donut_ish/donutcave.webp",
+      "builds/donut_ish/donutcave2.webp",
+      "builds/donut_ish/Donutfuturecave.webp",
+      "builds/donut_ish/donutcaveheroimmersive1.webp",
+      "builds/donut_ish/donutcaveheroimmersive2.webp",
+      "builds/donut_ish/donutcaveheroimmersive3.webp",
+      "builds/donut_ish/donutcaveheroimmersive4.webp",
+      "builds/donut_ish/donutcaveheroimmersive5.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "evergreen": {
+    "theme": "Forest Settlement",
+    "description": "A Minecraft forest settlement woven through tall evergreen trees, with stone arches and a flying vessel overhead.",
+    "keywords": [
+      "Minecraft forest settlement",
+      "Minecraft fantasy airship",
+      "Minecraft woodland architecture"
+    ],
+    "builderAssociations": [
+      "donut_ish"
+    ],
+    "evidence": [
+      "builds/donut_ish/donutevergreenhero.webp",
+      "builds/donut_ish/donutevergreen.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "sci-fi-island": {
+    "theme": "Sci-Fi Island",
+    "description": "Cylindrical futuristic towers intertwined with trees in Minecraft.",
+    "keywords": [
+      "Minecraft futuristic towers",
+      "Minecraft island build",
+      "Minecraft overgrown architecture"
+    ],
+    "builderAssociations": [
+      "donut_ish"
+    ],
+    "evidence": [
+      "builds/donut_ish/donutbighero.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "twilight-temple": {
+    "theme": "Twilight Temple",
+    "description": "Lantern lit fantasy temple and surrounding streets at night in Minecraft.",
+    "keywords": [
+      "Minecraft fantasy temple",
+      "Minecraft night render",
+      "Minecraft lantern lit architecture"
+    ],
+    "builderAssociations": [
+      "donut_ish"
+    ],
+    "evidence": [
+      "builds/donut_ish/Donutmood.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "sci-fi-spawn": {
+    "theme": "Sci-Fi Spawn",
+    "description": "Futuristic spires and red platforms on a wooded island in Minecraft.",
+    "keywords": [
+      "Minecraft spawn build",
+      "Minecraft science fiction island",
+      "Minecraft futuristic architecture"
+    ],
+    "builderAssociations": [
+      "donut_ish"
+    ],
+    "evidence": [
+      "builds/donut_ish/donutspawn.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "desert-palace": {
+    "theme": "Desert Palace & Oasis",
+    "description": "A Minecraft desert palace with turquoise domes, palm lined streets, reflective pools and towers set among dramatic rock formations.",
+    "keywords": [
+      "Minecraft desert palace",
+      "Minecraft oasis architecture",
+      "Minecraft domed towers"
+    ],
+    "builderAssociations": [
+      "Lixjum",
+      "cashewnoot123"
+    ],
+    "evidence": [
+      "builds/LiejumCas/desertpalacefinalreallyreal.webp",
+      "builds/LiejumCas/desertpalaceimmersive.webp",
+      "builds/LiejumCas/desertpalaceimmersive2.webp",
+      "builds/LiejumCas/desertpalaceimmersive3.webp",
+      "builds/LiejumCas/desertpalaceimmersive4.webp",
+      "builds/LiejumCas/desertpalaceimmersive5.webp",
+      "builds/LiejumCas/savanafinal.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "adventus-mortis": {
+    "theme": "Adventus Mortis",
+    "description": "Skeletal figure above an ornate circular stone pavilion in Minecraft.",
+    "keywords": [
+      "Minecraft skeletal sculpture",
+      "Minecraft stone pavilion",
+      "Minecraft dark fantasy art"
+    ],
+    "builderAssociations": [
+      "lakeshore5"
+    ],
+    "evidence": [
+      "builds/lakeshore5/DeathAltar.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "monkey": {
+    "theme": "Monkey",
+    "description": "Monkey sculpture perched on a leafy branch in Minecraft.",
+    "keywords": [
+      "Minecraft monkey sculpture",
+      "Minecraft animal organic",
+      "Minecraft voxel wildlife"
+    ],
+    "builderAssociations": [
+      "InfinityBuilds"
+    ],
+    "evidence": [
+      "builds/InfinityBuilds/Infinitymonkey.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "jungle-build": {
+    "theme": "Jungle Build",
+    "description": "Jungle animal sculptures surrounding a seated figure in Minecraft.",
+    "keywords": [
+      "Minecraft jungle sculpture",
+      "Minecraft animal sculptures",
+      "Minecraft organic builds"
+    ],
+    "builderAssociations": [
+      "InfinityBuilds"
+    ],
+    "evidence": [
+      "builds/InfinityBuilds/InfinityJungle.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "st-michael": {
+    "theme": "St. Michael",
+    "description": "Winged figure above a mountainous fantasy scene in Minecraft.",
+    "keywords": [
+      "Minecraft winged figure sculpture",
+      "Minecraft fantasy scene",
+      "Minecraft organic art"
+    ],
+    "builderAssociations": [
+      "creeper5777"
+    ],
+    "evidence": [
+      "builds/creeper5777/michaelreal.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "dragon-head": {
+    "theme": "Dragon Head",
+    "description": "Red and teal horned dragon head sculpture in Minecraft.",
+    "keywords": [
+      "Minecraft dragon head sculpture",
+      "Minecraft fantasy creature",
+      "Minecraft voxel sculpture"
+    ],
+    "builderAssociations": [
+      "magik"
+    ],
+    "evidence": [
+      "builds/magik/magikdragon.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "bird": {
+    "theme": "Bird",
+    "description": "Blue feathered bird head sculpture with an orange crest in Minecraft.",
+    "keywords": [
+      "Minecraft bird sculpture",
+      "Minecraft creature design",
+      "Minecraft voxel art"
+    ],
+    "builderAssociations": [
+      "magik"
+    ],
+    "evidence": [
+      "builds/magik/magikbird.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "sculpture": {
+    "theme": "Sculpture",
+    "description": "Blue and gold face sculpture beneath dark curled hair in Minecraft.",
+    "keywords": [
+      "Minecraft face sculpture",
+      "Minecraft voxel portrait",
+      "Minecraft organic sculpture"
+    ],
+    "builderAssociations": [
+      "magik"
+    ],
+    "evidence": [
+      "builds/magik/magiksculpture.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "side-profile": {
+    "theme": "Side Profile",
+    "description": "Sculpted face in profile with sweeping pale hair in Minecraft.",
+    "keywords": [
+      "Minecraft portrait sculpture",
+      "Minecraft flowing hair",
+      "Minecraft voxel face"
+    ],
+    "builderAssociations": [
+      "magik"
+    ],
+    "evidence": [
+      "builds/magik/magikface.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "stare": {
+    "theme": "Stare",
+    "description": "Close portrait of a red eye beneath an ornate headdress in Minecraft.",
+    "keywords": [
+      "Minecraft portrait detail",
+      "Minecraft character art",
+      "Minecraft voxel eye"
+    ],
+    "builderAssociations": [
+      "magik"
+    ],
+    "evidence": [
+      "builds/magik/magikface2.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "portrait": {
+    "theme": "Portrait",
+    "description": "Pale face sculpture looking upward with swept back hair in Minecraft.",
+    "keywords": [
+      "Minecraft face sculpture",
+      "Minecraft character portrait",
+      "Minecraft voxel art"
+    ],
+    "builderAssociations": [
+      "magik"
+    ],
+    "evidence": [
+      "builds/magik/magikface3.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "reaper-mouse": {
+    "theme": "Reaper Mouse",
+    "description": "Mouse character sculpture holding an oversized scythe in Minecraft.",
+    "keywords": [
+      "Minecraft mouse sculpture",
+      "Minecraft character design",
+      "Minecraft fantasy creature"
+    ],
+    "builderAssociations": [
+      "magik"
+    ],
+    "evidence": [
+      "builds/magik/magikmouse.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "anime-pose": {
+    "theme": "Anime Pose",
+    "description": "Anime styled figure with white hair and patterned clothing in Minecraft.",
+    "keywords": [
+      "Minecraft anime sculpture",
+      "Minecraft character pose",
+      "Minecraft voxel figure"
+    ],
+    "builderAssociations": [
+      "magik"
+    ],
+    "evidence": [
+      "builds/magik/magikanime.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "anime-pose-ii": {
+    "theme": "Anime Pose II",
+    "description": "Colorful character sculpture holding a curved weapon in Minecraft.",
+    "keywords": [
+      "Minecraft character sculpture",
+      "Minecraft anime art",
+      "Minecraft voxel costume"
+    ],
+    "builderAssociations": [
+      "magik"
+    ],
+    "evidence": [
+      "builds/magik/magikanime2.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "anime-pose-iii": {
+    "theme": "Anime Pose III",
+    "description": "White haired character wearing a long black coat in Minecraft.",
+    "keywords": [
+      "Minecraft anime character",
+      "Minecraft voxel clothing",
+      "Minecraft figure sculpture"
+    ],
+    "builderAssociations": [
+      "magik"
+    ],
+    "evidence": [
+      "builds/magik/magikanime4.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "woman-organic": {
+    "theme": "Woman Organic",
+    "description": "Woman sculpture seated beside a skull with flowing fabric in Minecraft.",
+    "keywords": [
+      "Minecraft woman sculpture",
+      "Minecraft figure art",
+      "Minecraft organic sculpture"
+    ],
+    "builderAssociations": [
+      "lakeshore5"
+    ],
+    "evidence": [
+      "builds/lakeshore5/WomanOrganic.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "gothic-cathedral": {
+    "theme": "Gothic Cathedral",
+    "description": "Gothic cathedral with flying buttresses and red roofs in Minecraft.",
+    "keywords": [
+      "Minecraft Gothic cathedral",
+      "Minecraft flying buttresses",
+      "Minecraft cathedral exterior"
+    ],
+    "builderAssociations": [
+      "creeper5777"
+    ],
+    "evidence": [
+      "builds/creeper5777/creepgccathedral.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "cathedral-interior": {
+    "theme": "Cathedral Interior",
+    "description": "Warmly lit cathedral nave with tall arched windows in Minecraft.",
+    "keywords": [
+      "Minecraft cathedral interior",
+      "Minecraft vaulted architecture",
+      "Minecraft interior render"
+    ],
+    "builderAssociations": [
+      "creeper5777"
+    ],
+    "evidence": [
+      "builds/creeper5777/creepinterior.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "garden-gate": {
+    "theme": "Garden Gate",
+    "description": "Timber garden gate above stone steps and dense greenery in Minecraft.",
+    "keywords": [
+      "Minecraft garden gate",
+      "Minecraft timber architecture",
+      "Minecraft landscape detail"
+    ],
+    "builderAssociations": [
+      "magik"
+    ],
+    "evidence": [
+      "builds/magik/magikgate.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "space-cinematic": {
+    "theme": "Space Cinematic",
+    "description": "White domed science fiction towers on a rocky asteroid in Minecraft.",
+    "keywords": [
+      "Minecraft space towers",
+      "Minecraft science fiction render",
+      "Minecraft asteroid environment"
+    ],
+    "builderAssociations": [
+      "lakeshore5"
+    ],
+    "evidence": [
+      "builds/lakeshore5/SpaceCinematic.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "front-ss": {
+    "theme": "Front SS",
+    "description": "Golden tower above a purple snowy landscape at sunset in Minecraft.",
+    "keywords": [
+      "Minecraft winter tower",
+      "Minecraft snowy landscape",
+      "Minecraft fantasy architecture"
+    ],
+    "builderAssociations": [
+      "lakeshore5"
+    ],
+    "evidence": [
+      "builds/lakeshore5/FrontSS.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "forgotten-shrine": {
+    "theme": "Forgotten Shrine",
+    "description": "Blue lit domes and dense foliage at night in Minecraft.",
+    "keywords": [
+      "Minecraft night architecture",
+      "Minecraft domed shrine",
+      "Minecraft forest atmosphere"
+    ],
+    "builderAssociations": [
+      "donut_ish"
+    ],
+    "evidence": [
+      "builds/donut_ish/donutbigmood.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "deserted-tropics": {
+    "theme": "Deserted Tropics",
+    "description": "Tropical settlement beneath broad tree canopies in twilight in Minecraft.",
+    "keywords": [
+      "Minecraft tropical settlement",
+      "Minecraft forest landscape",
+      "Minecraft twilight render"
+    ],
+    "builderAssociations": [
+      "donut_ish"
+    ],
+    "evidence": [
+      "builds/donut_ish/donutmood2.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "forgotten-city": {
+    "theme": "Forgotten City",
+    "description": "Dense fantasy city of domes and towers in mist in Minecraft.",
+    "keywords": [
+      "Minecraft fantasy city",
+      "Minecraft domed skyline",
+      "Minecraft misty cityscape"
+    ],
+    "builderAssociations": [
+      "donut_ish"
+    ],
+    "evidence": [
+      "builds/donut_ish/donutcollab.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "cyber-city": {
+    "theme": "Cyber City",
+    "description": "Futuristic city towers and an elevated approach in Minecraft.",
+    "keywords": [
+      "Minecraft futuristic city",
+      "Minecraft urban environment",
+      "Minecraft science fiction towers"
+    ],
+    "builderAssociations": [
+      "donut_ish"
+    ],
+    "evidence": [
+      "builds/donut_ish/donutcyber.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "sci-fi-citadel": {
+    "theme": "Sci-Fi Citadel",
+    "description": "Futuristic settlement beneath sweeping orange structures in Minecraft.",
+    "keywords": [
+      "Minecraft futuristic settlement",
+      "Minecraft science fiction architecture",
+      "Minecraft alien landscape"
+    ],
+    "builderAssociations": [
+      "donut_ish"
+    ],
+    "evidence": [
+      "builds/donut_ish/donutfuture.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "jungle-metropolis": {
+    "theme": "Jungle Metropolis",
+    "description": "Tall ruined buildings overgrown by jungle vegetation in Minecraft.",
+    "keywords": [
+      "Minecraft overgrown city",
+      "Minecraft jungle ruins",
+      "Minecraft urban environment"
+    ],
+    "builderAssociations": [
+      "donut_ish"
+    ],
+    "evidence": [
+      "builds/donut_ish/donutjunglecity.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "light-tower": {
+    "theme": "Light Tower",
+    "description": "Colorful waterfront towers with cylindrical rooftops in Minecraft.",
+    "keywords": [
+      "Minecraft waterfront towers",
+      "Minecraft colorful architecture",
+      "Minecraft coastal build"
+    ],
+    "builderAssociations": [
+      "donut_ish"
+    ],
+    "evidence": [
+      "builds/donut_ish/donutlighttower.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "sapphire-palace": {
+    "theme": "Sapphire Palace",
+    "description": "Layered colorful palace among trees beside dark water in Minecraft.",
+    "keywords": [
+      "Minecraft fantasy palace",
+      "Minecraft layered architecture",
+      "Minecraft waterfront environment"
+    ],
+    "builderAssociations": [
+      "donut_ish"
+    ],
+    "evidence": [
+      "builds/donut_ish/donutsaphire.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "space-collab": {
+    "theme": "Space Collab",
+    "description": "Long science fiction spacecraft against a starfield in Minecraft.",
+    "keywords": [
+      "Minecraft spacecraft build",
+      "Minecraft science fiction art",
+      "Minecraft starfield render"
+    ],
+    "builderAssociations": [
+      "donut_ish"
+    ],
+    "evidence": [
+      "builds/donut_ish/donutspacecollab.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "haunted-manor": {
+    "theme": "Haunted Manor",
+    "description": "Shadowed manor towers framed by cliffs at night in Minecraft.",
+    "keywords": [
+      "Minecraft haunted manor",
+      "Minecraft night architecture",
+      "Minecraft dark fantasy"
+    ],
+    "builderAssociations": [
+      "donut_ish"
+    ],
+    "evidence": [
+      "builds/donut_ish/donutspooky.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "star-destroyer": {
+    "theme": "Star Destroyer",
+    "description": "Triangular spacecraft with glowing blue engines in Minecraft.",
+    "keywords": [
+      "Minecraft spacecraft sculpture",
+      "Minecraft Star Destroyer build",
+      "Minecraft science fiction render"
+    ],
+    "builderAssociations": [
+      "donut_ish"
+    ],
+    "evidence": [
+      "builds/donut_ish/donutstardestroyer.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "tree-temple": {
+    "theme": "Tree Temple",
+    "description": "Temple buildings surrounded by tall conifers and rock spires in Minecraft.",
+    "keywords": [
+      "Minecraft forest temple",
+      "Minecraft conifer landscape",
+      "Minecraft rock spires"
+    ],
+    "builderAssociations": [
+      "donut_ish"
+    ],
+    "evidence": [
+      "builds/donut_ish/donuttreetemple.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "tropical-island": {
+    "theme": "Tropical Island",
+    "description": "Tiered wooden buildings beneath pale cliffs and pink trees in Minecraft.",
+    "keywords": [
+      "Minecraft island architecture",
+      "Minecraft tiered roofs",
+      "Minecraft cliff landscape"
+    ],
+    "builderAssociations": [
+      "donut_ish"
+    ],
+    "evidence": [
+      "builds/donut_ish/donutisland.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "island-paradise": {
+    "theme": "Island Paradise",
+    "description": "Lush rocky island with projecting futuristic platforms in Minecraft.",
+    "keywords": [
+      "Minecraft futuristic island",
+      "Minecraft vertical settlement",
+      "Minecraft lush terrain"
+    ],
+    "builderAssociations": [
+      "donut_ish"
+    ],
+    "evidence": [
+      "builds/donut_ish/donutisland2.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "island-scene": {
+    "theme": "Island Scene",
+    "description": "Vertical island settlement surrounded by trees in Minecraft.",
+    "keywords": [
+      "Minecraft tree covered island",
+      "Minecraft vertical architecture",
+      "Minecraft island environment"
+    ],
+    "builderAssociations": [
+      "donut_ish"
+    ],
+    "evidence": [
+      "builds/donut_ish/donutislandscene.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "cave-iii": {
+    "theme": "Cave III",
+    "description": "Red illuminated Gothic towers inside a cavern in Minecraft.",
+    "keywords": [
+      "Minecraft Gothic cave towers",
+      "Minecraft cavern architecture",
+      "Minecraft red lighting"
+    ],
+    "builderAssociations": [
+      "donut_ish"
+    ],
+    "evidence": [
+      "builds/donut_ish/donutcave3.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "world-city": {
+    "theme": "World City",
+    "description": "Circular towers beneath floating cubes and colored spheres in Minecraft.",
+    "keywords": [
+      "Minecraft futuristic city",
+      "Minecraft floating geometric forms",
+      "Minecraft voxel world art"
+    ],
+    "builderAssociations": [
+      "donut_ish"
+    ],
+    "evidence": [
+      "builds/donut_ish/WorldCity.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  },
+  "bone-immersive": {
+    "theme": "Bone Immersive",
+    "description": "Timber buildings framing a village street in Minecraft.",
+    "keywords": [
+      "Minecraft timber village",
+      "Minecraft fantasy street",
+      "Minecraft village environment"
+    ],
+    "builderAssociations": [
+      "Lixjum",
+      "cashewnoot123"
+    ],
+    "evidence": [
+      "builds/LiejumCas/CasBoneImmersive.webp"
+    ],
+    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery."
+  }
+}

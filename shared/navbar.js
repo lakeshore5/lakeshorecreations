@@ -5,11 +5,11 @@ function loadNavbar(activePage) {
         <div class="nav-container">
             <div class="nav-logo">
                 <a href="./">
-                    <img src="assets/images/Logo.png" alt="Mythos Creations logo" class="nav-logo-img">
+                    <img src="assets/images/logo-96.webp" alt="Mythos Creations logo" class="nav-logo-img">
                     <span>Mythos Creations</span>
                 </a>
             </div>
-            <ul class="nav-menu">
+            <ul class="nav-menu" id="primary-navigation">
                 <li class="nav-item">
                     <a href="./" class="nav-link" data-page="home">Home</a>
                 </li>
@@ -22,23 +22,26 @@ function loadNavbar(activePage) {
                     </ul>
                 </li>
                 <li class="nav-item">
+                    <a href="builders.html" class="nav-link" data-page="builders">Builders</a>
+                </li>
+                <li class="nav-item">
                     <a href="about.html" class="nav-link" data-page="about">About</a>
                 </li>
                 <li class="nav-item">
                     <a href="contact.html" class="nav-link" data-page="contact">Contact</a>
                 </li>
             </ul>
-            <div class="nav-toggle" id="mobile-menu">
+            <button type="button" class="nav-toggle" id="mobile-menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-navigation">
                 <span class="bar"></span>
                 <span class="bar"></span>
                 <span class="bar"></span>
-            </div>
+            </button>
         </div>
     </nav>`;
     
     const navbarContainer = document.getElementById('navbar-container');
     if (navbarContainer) {
-        navbarContainer.innerHTML = navbarHTML;
+        if (!navbarContainer.querySelector('nav')) navbarContainer.innerHTML = navbarHTML;
     } else {
         document.body.insertAdjacentHTML('afterbegin', navbarHTML);
     }
@@ -47,6 +50,7 @@ function loadNavbar(activePage) {
         const activeLink = document.querySelector(`[data-page="${activePage}"]`);
         if (activeLink) {
             activeLink.classList.add('active');
+            activeLink.setAttribute('aria-current', 'page');
         }
     }
     
@@ -62,12 +66,23 @@ function initMobileNavigation() {
     mobileMenu.addEventListener('click', function() {
         mobileMenu.classList.toggle('active');
         navMenu.classList.toggle('active');
+        mobileMenu.setAttribute('aria-expanded', String(navMenu.classList.contains('active')));
     });
     
+    document.addEventListener('keydown', event => {
+        if (event.key === 'Escape' && navMenu.classList.contains('active')) {
+            mobileMenu.classList.remove('active');
+            navMenu.classList.remove('active');
+            mobileMenu.setAttribute('aria-expanded', 'false');
+            mobileMenu.focus();
+        }
+    });
+
     document.querySelectorAll('.nav-link, .dropdown-link').forEach(link => {
         link.addEventListener('click', () => {
             mobileMenu.classList.remove('active');
             navMenu.classList.remove('active');
+            mobileMenu.setAttribute('aria-expanded', 'false');
         });
     });
 }

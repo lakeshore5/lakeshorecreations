@@ -1,0 +1,2866 @@
+{
+  "builds/Dampu/DampuAthion1.webp": [
+    {
+      "path": "assets/images/responsive/Dampu/DampuAthion1-640.webp",
+      "width": 640
+    },
+    {
+      "path": "builds/Dampu/DampuAthion1.webp",
+      "width": 720
+    }
+  ],
+  "builds/Dampu/DampuAthion2.webp": [
+    {
+      "path": "assets/images/responsive/Dampu/DampuAthion2-640.webp",
+      "width": 640
+    },
+    {
+      "path": "builds/Dampu/DampuAthion2.webp",
+      "width": 720
+    }
+  ],
+  "builds/Dampu/DampuAthion3.webp": [
+    {
+      "path": "assets/images/responsive/Dampu/DampuAthion3-640.webp",
+      "width": 640
+    },
+    {
+      "path": "builds/Dampu/DampuAthion3.webp",
+      "width": 720
+    }
+  ],
+  "builds/InfinityBuilds/InfinityJungle.webp": [
+    {
+      "path": "assets/images/responsive/InfinityBuilds/InfinityJungle-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/InfinityBuilds/InfinityJungle-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/InfinityBuilds/InfinityJungle.webp",
+      "width": 1411
+    }
+  ],
+  "builds/InfinityBuilds/Infinitymonkey.webp": [
+    {
+      "path": "assets/images/responsive/InfinityBuilds/Infinitymonkey-640.webp",
+      "width": 640
+    },
+    {
+      "path": "builds/InfinityBuilds/Infinitymonkey.webp",
+      "width": 901
+    }
+  ],
+  "builds/InfinityBuilds/Infinitystarwars.webp": [
+    {
+      "path": "assets/images/responsive/InfinityBuilds/Infinitystarwars-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/InfinityBuilds/Infinitystarwars-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/InfinityBuilds/Infinitystarwars.webp",
+      "width": 1411
+    }
+  ],
+  "builds/Jetblade3000/JetbladeMountain1.webp": [
+    {
+      "path": "assets/images/responsive/Jetblade3000/JetbladeMountain1-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/Jetblade3000/JetbladeMountain1-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/Jetblade3000/JetbladeMountain1.webp",
+      "width": 1344
+    }
+  ],
+  "builds/Jetblade3000/JetbladeMountain2.webp": [
+    {
+      "path": "assets/images/responsive/Jetblade3000/JetbladeMountain2-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/Jetblade3000/JetbladeMountain2-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/Jetblade3000/JetbladeMountain2.webp",
+      "width": 1344
+    }
+  ],
+  "builds/Jetblade3000/JetbladeMountain3.webp": [
+    {
+      "path": "assets/images/responsive/Jetblade3000/JetbladeMountain3-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/Jetblade3000/JetbladeMountain3-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/Jetblade3000/JetbladeMountain3.webp",
+      "width": 1344
+    }
+  ],
+  "builds/Jetblade3000/JetbladeSpace1.webp": [
+    {
+      "path": "assets/images/responsive/Jetblade3000/JetbladeSpace1-640.webp",
+      "width": 640
+    },
+    {
+      "path": "builds/Jetblade3000/JetbladeSpace1.webp",
+      "width": 1024
+    }
+  ],
+  "builds/KolaniiProject/2026-12-01_14.39.57.webp": [
+    {
+      "path": "assets/images/responsive/KolaniiProject/2026-12-01_14.39.57-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/KolaniiProject/2026-12-01_14.39.57-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/KolaniiProject/2026-12-01_14.39.57.webp",
+      "width": 1344
+    }
+  ],
+  "builds/KolaniiProject/2026-12-01_14.40.28.webp": [
+    {
+      "path": "assets/images/responsive/KolaniiProject/2026-12-01_14.40.28-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/KolaniiProject/2026-12-01_14.40.28-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/KolaniiProject/2026-12-01_14.40.28.webp",
+      "width": 1344
+    }
+  ],
+  "builds/KolaniiProject/2026-12-01_14.41.53.webp": [
+    {
+      "path": "assets/images/responsive/KolaniiProject/2026-12-01_14.41.53-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/KolaniiProject/2026-12-01_14.41.53-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/KolaniiProject/2026-12-01_14.41.53.webp",
+      "width": 1344
+    }
+  ],
+  "builds/KolaniiProject/2026-12-01_14.42.13.webp": [
+    {
+      "path": "assets/images/responsive/KolaniiProject/2026-12-01_14.42.13-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/KolaniiProject/2026-12-01_14.42.13-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/KolaniiProject/2026-12-01_14.42.13.webp",
+      "width": 1344
+    }
+  ],
+  "builds/KolaniiProject/2026-12-01_14.42.32.webp": [
+    {
+      "path": "assets/images/responsive/KolaniiProject/2026-12-01_14.42.32-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/KolaniiProject/2026-12-01_14.42.32-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/KolaniiProject/2026-12-01_14.42.32.webp",
+      "width": 1344
+    }
+  ],
+  "builds/KolaniiProject/2026-12-01_14.43.52.webp": [
+    {
+      "path": "assets/images/responsive/KolaniiProject/2026-12-01_14.43.52-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/KolaniiProject/2026-12-01_14.43.52-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/KolaniiProject/2026-12-01_14.43.52.webp",
+      "width": 1344
+    }
+  ],
+  "builds/KolaniiProject/2026-12-01_14.44.09.webp": [
+    {
+      "path": "assets/images/responsive/KolaniiProject/2026-12-01_14.44.09-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/KolaniiProject/2026-12-01_14.44.09-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/KolaniiProject/2026-12-01_14.44.09.webp",
+      "width": 1344
+    }
+  ],
+  "builds/KolaniiProject/2026-12-01_14.46.24.webp": [
+    {
+      "path": "assets/images/responsive/KolaniiProject/2026-12-01_14.46.24-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/KolaniiProject/2026-12-01_14.46.24-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/KolaniiProject/2026-12-01_14.46.24.webp",
+      "width": 1344
+    }
+  ],
+  "builds/KolaniiProject/2026-12-01_14.49.22.webp": [
+    {
+      "path": "assets/images/responsive/KolaniiProject/2026-12-01_14.49.22-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/KolaniiProject/2026-12-01_14.49.22-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/KolaniiProject/2026-12-01_14.49.22.webp",
+      "width": 1344
+    }
+  ],
+  "builds/KolaniiProject/KolaniiRender15.webp": [
+    {
+      "path": "assets/images/responsive/KolaniiProject/KolaniiRender15-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/KolaniiProject/KolaniiRender15-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "assets/images/responsive/KolaniiProject/KolaniiRender15-2560.webp",
+      "width": 2560
+    },
+    {
+      "path": "builds/KolaniiProject/KolaniiRender15.webp",
+      "width": 4000
+    }
+  ],
+  "builds/LiejumCas/CasBoneImmersive.webp": [
+    {
+      "path": "assets/images/responsive/LiejumCas/CasBoneImmersive-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/LiejumCas/CasBoneImmersive-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/LiejumCas/CasBoneImmersive.webp",
+      "width": 1920
+    }
+  ],
+  "builds/LiejumCas/CasBoneImmersive2.webp": [
+    {
+      "path": "assets/images/responsive/LiejumCas/CasBoneImmersive2-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/LiejumCas/CasBoneImmersive2-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/LiejumCas/CasBoneImmersive2.webp",
+      "width": 1920
+    }
+  ],
+  "builds/LiejumCas/bonestrucreal.webp": [
+    {
+      "path": "assets/images/responsive/LiejumCas/bonestrucreal-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/LiejumCas/bonestrucreal-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/LiejumCas/bonestrucreal.webp",
+      "width": 2160
+    }
+  ],
+  "builds/LiejumCas/desertpalacefinalreallyreal.webp": [
+    {
+      "path": "assets/images/responsive/LiejumCas/desertpalacefinalreallyreal-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/LiejumCas/desertpalacefinalreallyreal-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/LiejumCas/desertpalacefinalreallyreal.webp",
+      "width": 4096
+    }
+  ],
+  "builds/LiejumCas/desertpalaceimmersive.webp": [
+    {
+      "path": "assets/images/responsive/LiejumCas/desertpalaceimmersive-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/LiejumCas/desertpalaceimmersive-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/LiejumCas/desertpalaceimmersive.webp",
+      "width": 1920
+    }
+  ],
+  "builds/LiejumCas/desertpalaceimmersive2.webp": [
+    {
+      "path": "assets/images/responsive/LiejumCas/desertpalaceimmersive2-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/LiejumCas/desertpalaceimmersive2-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/LiejumCas/desertpalaceimmersive2.webp",
+      "width": 1920
+    }
+  ],
+  "builds/LiejumCas/desertpalaceimmersive3.webp": [
+    {
+      "path": "assets/images/responsive/LiejumCas/desertpalaceimmersive3-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/LiejumCas/desertpalaceimmersive3-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/LiejumCas/desertpalaceimmersive3.webp",
+      "width": 1920
+    }
+  ],
+  "builds/LiejumCas/desertpalaceimmersive4.webp": [
+    {
+      "path": "assets/images/responsive/LiejumCas/desertpalaceimmersive4-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/LiejumCas/desertpalaceimmersive4-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/LiejumCas/desertpalaceimmersive4.webp",
+      "width": 1920
+    }
+  ],
+  "builds/LiejumCas/desertpalaceimmersive5.webp": [
+    {
+      "path": "assets/images/responsive/LiejumCas/desertpalaceimmersive5-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/LiejumCas/desertpalaceimmersive5-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/LiejumCas/desertpalaceimmersive5.webp",
+      "width": 1391
+    }
+  ],
+  "builds/LiejumCas/gothicclean.webp": [
+    {
+      "path": "assets/images/responsive/LiejumCas/gothicclean-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/LiejumCas/gothicclean-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/LiejumCas/gothicclean.webp",
+      "width": 2500
+    }
+  ],
+  "builds/LiejumCas/gothiccleanimmersive.webp": [
+    {
+      "path": "assets/images/responsive/LiejumCas/gothiccleanimmersive-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/LiejumCas/gothiccleanimmersive-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/LiejumCas/gothiccleanimmersive.webp",
+      "width": 1920
+    }
+  ],
+  "builds/LiejumCas/gothiccleanimmersive2.webp": [
+    {
+      "path": "assets/images/responsive/LiejumCas/gothiccleanimmersive2-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/LiejumCas/gothiccleanimmersive2-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/LiejumCas/gothiccleanimmersive2.webp",
+      "width": 1920
+    }
+  ],
+  "builds/LiejumCas/gothiccleanimmersive3.webp": [
+    {
+      "path": "assets/images/responsive/LiejumCas/gothiccleanimmersive3-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/LiejumCas/gothiccleanimmersive3-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/LiejumCas/gothiccleanimmersive3.webp",
+      "width": 1920
+    }
+  ],
+  "builds/LiejumCas/gothiccleanimmersive4.webp": [
+    {
+      "path": "assets/images/responsive/LiejumCas/gothiccleanimmersive4-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/LiejumCas/gothiccleanimmersive4-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/LiejumCas/gothiccleanimmersive4.webp",
+      "width": 1920
+    }
+  ],
+  "builds/LiejumCas/medievalhodge.webp": [
+    {
+      "path": "assets/images/responsive/LiejumCas/medievalhodge-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/LiejumCas/medievalhodge-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/LiejumCas/medievalhodge.webp",
+      "width": 2160
+    }
+  ],
+  "builds/LiejumCas/medievalhodgeimmersive.webp": [
+    {
+      "path": "assets/images/responsive/LiejumCas/medievalhodgeimmersive-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/LiejumCas/medievalhodgeimmersive-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/LiejumCas/medievalhodgeimmersive.webp",
+      "width": 1920
+    }
+  ],
+  "builds/LiejumCas/savanafinal.webp": [
+    {
+      "path": "assets/images/responsive/LiejumCas/savanafinal-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/LiejumCas/savanafinal-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/LiejumCas/savanafinal.webp",
+      "width": 3840
+    }
+  ],
+  "builds/creeper5777/creepcathedralfarhighres.webp": [
+    {
+      "path": "assets/images/responsive/creeper5777/creepcathedralfarhighres-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/creeper5777/creepcathedralfarhighres-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/creeper5777/creepcathedralfarhighres.webp",
+      "width": 2160
+    }
+  ],
+  "builds/creeper5777/creepcathedralhighres.webp": [
+    {
+      "path": "assets/images/responsive/creeper5777/creepcathedralhighres-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/creeper5777/creepcathedralhighres-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/creeper5777/creepcathedralhighres.webp",
+      "width": 2160
+    }
+  ],
+  "builds/creeper5777/creepcathedralhighresimmersive.webp": [
+    {
+      "path": "assets/images/responsive/creeper5777/creepcathedralhighresimmersive-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/creeper5777/creepcathedralhighresimmersive-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/creeper5777/creepcathedralhighresimmersive.webp",
+      "width": 1360
+    }
+  ],
+  "builds/creeper5777/creepcathedralhighresimmersive2.webp": [
+    {
+      "path": "assets/images/responsive/creeper5777/creepcathedralhighresimmersive2-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/creeper5777/creepcathedralhighresimmersive2-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/creeper5777/creepcathedralhighresimmersive2.webp",
+      "width": 1360
+    }
+  ],
+  "builds/creeper5777/creepcathedralsidehighres.webp": [
+    {
+      "path": "assets/images/responsive/creeper5777/creepcathedralsidehighres-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/creeper5777/creepcathedralsidehighres-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/creeper5777/creepcathedralsidehighres.webp",
+      "width": 3840
+    }
+  ],
+  "builds/creeper5777/creepergcaerial.webp": [
+    {
+      "path": "assets/images/responsive/creeper5777/creepergcaerial-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/creeper5777/creepergcaerial-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/creeper5777/creepergcaerial.webp",
+      "width": 1800
+    }
+  ],
+  "builds/creeper5777/creepergcback.webp": [
+    {
+      "path": "assets/images/responsive/creeper5777/creepergcback-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/creeper5777/creepergcback-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/creeper5777/creepergcback.webp",
+      "width": 1360
+    }
+  ],
+  "builds/creeper5777/creepergccitadel.webp": [
+    {
+      "path": "assets/images/responsive/creeper5777/creepergccitadel-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/creeper5777/creepergccitadel-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/creeper5777/creepergccitadel.webp",
+      "width": 1360
+    }
+  ],
+  "builds/creeper5777/creepergccliffs.webp": [
+    {
+      "path": "assets/images/responsive/creeper5777/creepergccliffs-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/creeper5777/creepergccliffs-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/creeper5777/creepergccliffs.webp",
+      "width": 1360
+    }
+  ],
+  "builds/creeper5777/creepergcdistance.webp": [
+    {
+      "path": "assets/images/responsive/creeper5777/creepergcdistance-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/creeper5777/creepergcdistance-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/creeper5777/creepergcdistance.webp",
+      "width": 1360
+    }
+  ],
+  "builds/creeper5777/creepergcfinal.webp": [
+    {
+      "path": "assets/images/responsive/creeper5777/creepergcfinal-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/creeper5777/creepergcfinal-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/creeper5777/creepergcfinal.webp",
+      "width": 1920
+    }
+  ],
+  "builds/creeper5777/creepergcmood.webp": [
+    {
+      "path": "assets/images/responsive/creeper5777/creepergcmood-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/creeper5777/creepergcmood-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/creeper5777/creepergcmood.webp",
+      "width": 1360
+    }
+  ],
+  "builds/creeper5777/creepergcnight.webp": [
+    {
+      "path": "assets/images/responsive/creeper5777/creepergcnight-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/creeper5777/creepergcnight-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/creeper5777/creepergcnight.webp",
+      "width": 1360
+    }
+  ],
+  "builds/creeper5777/creepergcterra.webp": [
+    {
+      "path": "assets/images/responsive/creeper5777/creepergcterra-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/creeper5777/creepergcterra-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/creeper5777/creepergcterra.webp",
+      "width": 1360
+    }
+  ],
+  "builds/creeper5777/creepermartian.webp": [
+    {
+      "path": "assets/images/responsive/creeper5777/creepermartian-640.webp",
+      "width": 640
+    },
+    {
+      "path": "builds/creeper5777/creepermartian.webp",
+      "width": 720
+    }
+  ],
+  "builds/creeper5777/creepgccathedral.webp": [
+    {
+      "path": "assets/images/responsive/creeper5777/creepgccathedral-640.webp",
+      "width": 640
+    },
+    {
+      "path": "builds/creeper5777/creepgccathedral.webp",
+      "width": 1100
+    }
+  ],
+  "builds/creeper5777/creepinterior.webp": [
+    {
+      "path": "assets/images/responsive/creeper5777/creepinterior-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/creeper5777/creepinterior-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/creeper5777/creepinterior.webp",
+      "width": 1360
+    }
+  ],
+  "builds/creeper5777/michaelreal.webp": [
+    {
+      "path": "assets/images/responsive/creeper5777/michaelreal-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/creeper5777/michaelreal-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/creeper5777/michaelreal.webp",
+      "width": 2160
+    }
+  ],
+  "builds/donut_ish/Donutfuturecave.webp": [
+    {
+      "path": "assets/images/responsive/donut_ish/Donutfuturecave-640.webp",
+      "width": 640
+    },
+    {
+      "path": "builds/donut_ish/Donutfuturecave.webp",
+      "width": 986
+    }
+  ],
+  "builds/donut_ish/Donutmood.webp": [
+    {
+      "path": "assets/images/responsive/donut_ish/Donutmood-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/donut_ish/Donutmood-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/donut_ish/Donutmood.webp",
+      "width": 2520
+    }
+  ],
+  "builds/donut_ish/WorldCity.webp": [
+    {
+      "path": "assets/images/responsive/donut_ish/WorldCity-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/donut_ish/WorldCity-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/donut_ish/WorldCity.webp",
+      "width": 1448
+    }
+  ],
+  "builds/donut_ish/donutbighero.webp": [
+    {
+      "path": "assets/images/responsive/donut_ish/donutbighero-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/donut_ish/donutbighero-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/donut_ish/donutbighero.webp",
+      "width": 2560
+    }
+  ],
+  "builds/donut_ish/donutbigmood.webp": [
+    {
+      "path": "assets/images/responsive/donut_ish/donutbigmood-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/donut_ish/donutbigmood-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/donut_ish/donutbigmood.webp",
+      "width": 3200
+    }
+  ],
+  "builds/donut_ish/donutcave.webp": [
+    {
+      "path": "assets/images/responsive/donut_ish/donutcave-640.webp",
+      "width": 640
+    },
+    {
+      "path": "builds/donut_ish/donutcave.webp",
+      "width": 995
+    }
+  ],
+  "builds/donut_ish/donutcave0.webp": [
+    {
+      "path": "assets/images/responsive/donut_ish/donutcave0-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/donut_ish/donutcave0-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/donut_ish/donutcave0.webp",
+      "width": 1920
+    }
+  ],
+  "builds/donut_ish/donutcave1.webp": [
+    {
+      "path": "assets/images/responsive/donut_ish/donutcave1-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/donut_ish/donutcave1-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/donut_ish/donutcave1.webp",
+      "width": 1920
+    }
+  ],
+  "builds/donut_ish/donutcave2.webp": [
+    {
+      "path": "assets/images/responsive/donut_ish/donutcave2-640.webp",
+      "width": 640
+    },
+    {
+      "path": "builds/donut_ish/donutcave2.webp",
+      "width": 1015
+    }
+  ],
+  "builds/donut_ish/donutcave3.webp": [
+    {
+      "path": "assets/images/responsive/donut_ish/donutcave3-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/donut_ish/donutcave3-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/donut_ish/donutcave3.webp",
+      "width": 4000
+    }
+  ],
+  "builds/donut_ish/donutcavehero.webp": [
+    {
+      "path": "assets/images/responsive/donut_ish/donutcavehero-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/donut_ish/donutcavehero-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/donut_ish/donutcavehero.webp",
+      "width": 1920
+    }
+  ],
+  "builds/donut_ish/donutcaveheroimmersive1.webp": [
+    {
+      "path": "assets/images/responsive/donut_ish/donutcaveheroimmersive1-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/donut_ish/donutcaveheroimmersive1-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/donut_ish/donutcaveheroimmersive1.webp",
+      "width": 1360
+    }
+  ],
+  "builds/donut_ish/donutcaveheroimmersive2.webp": [
+    {
+      "path": "assets/images/responsive/donut_ish/donutcaveheroimmersive2-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/donut_ish/donutcaveheroimmersive2-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/donut_ish/donutcaveheroimmersive2.webp",
+      "width": 1360
+    }
+  ],
+  "builds/donut_ish/donutcaveheroimmersive3.webp": [
+    {
+      "path": "assets/images/responsive/donut_ish/donutcaveheroimmersive3-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/donut_ish/donutcaveheroimmersive3-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/donut_ish/donutcaveheroimmersive3.webp",
+      "width": 1360
+    }
+  ],
+  "builds/donut_ish/donutcaveheroimmersive4.webp": [
+    {
+      "path": "assets/images/responsive/donut_ish/donutcaveheroimmersive4-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/donut_ish/donutcaveheroimmersive4-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/donut_ish/donutcaveheroimmersive4.webp",
+      "width": 1360
+    }
+  ],
+  "builds/donut_ish/donutcaveheroimmersive5.webp": [
+    {
+      "path": "assets/images/responsive/donut_ish/donutcaveheroimmersive5-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/donut_ish/donutcaveheroimmersive5-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/donut_ish/donutcaveheroimmersive5.webp",
+      "width": 1360
+    }
+  ],
+  "builds/donut_ish/donutcollab.webp": [
+    {
+      "path": "assets/images/responsive/donut_ish/donutcollab-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/donut_ish/donutcollab-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/donut_ish/donutcollab.webp",
+      "width": 3000
+    }
+  ],
+  "builds/donut_ish/donutcontest.webp": [
+    {
+      "path": "assets/images/responsive/donut_ish/donutcontest-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/donut_ish/donutcontest-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/donut_ish/donutcontest.webp",
+      "width": 3500
+    }
+  ],
+  "builds/donut_ish/donutcool.webp": [
+    {
+      "path": "assets/images/responsive/donut_ish/donutcool-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/donut_ish/donutcool-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/donut_ish/donutcool.webp",
+      "width": 1852
+    }
+  ],
+  "builds/donut_ish/donutcyber.webp": [
+    {
+      "path": "assets/images/responsive/donut_ish/donutcyber-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/donut_ish/donutcyber-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/donut_ish/donutcyber.webp",
+      "width": 3500
+    }
+  ],
+  "builds/donut_ish/donutdesertcollab.webp": [
+    {
+      "path": "assets/images/responsive/donut_ish/donutdesertcollab-640.webp",
+      "width": 640
+    },
+    {
+      "path": "builds/donut_ish/donutdesertcollab.webp",
+      "width": 1202
+    }
+  ],
+  "builds/donut_ish/donutdesertcollab2.webp": [
+    {
+      "path": "assets/images/responsive/donut_ish/donutdesertcollab2-640.webp",
+      "width": 640
+    },
+    {
+      "path": "builds/donut_ish/donutdesertcollab2.webp",
+      "width": 1202
+    }
+  ],
+  "builds/donut_ish/donutdesertcollab3.webp": [
+    {
+      "path": "assets/images/responsive/donut_ish/donutdesertcollab3-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/donut_ish/donutdesertcollab3-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/donut_ish/donutdesertcollab3.webp",
+      "width": 1352
+    }
+  ],
+  "builds/donut_ish/donutdesertcollab4.webp": [
+    {
+      "path": "assets/images/responsive/donut_ish/donutdesertcollab4-640.webp",
+      "width": 640
+    },
+    {
+      "path": "builds/donut_ish/donutdesertcollab4.webp",
+      "width": 1202
+    }
+  ],
+  "builds/donut_ish/donutevergreen.webp": [
+    {
+      "path": "assets/images/responsive/donut_ish/donutevergreen-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/donut_ish/donutevergreen-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/donut_ish/donutevergreen.webp",
+      "width": 1920
+    }
+  ],
+  "builds/donut_ish/donutevergreenhero.webp": [
+    {
+      "path": "assets/images/responsive/donut_ish/donutevergreenhero-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/donut_ish/donutevergreenhero-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/donut_ish/donutevergreenhero.webp",
+      "width": 1920
+    }
+  ],
+  "builds/donut_ish/donutfuture.webp": [
+    {
+      "path": "assets/images/responsive/donut_ish/donutfuture-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/donut_ish/donutfuture-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/donut_ish/donutfuture.webp",
+      "width": 3121
+    }
+  ],
+  "builds/donut_ish/donutgear.webp": [
+    {
+      "path": "assets/images/responsive/donut_ish/donutgear-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/donut_ish/donutgear-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/donut_ish/donutgear.webp",
+      "width": 2800
+    }
+  ],
+  "builds/donut_ish/donuthalo.webp": [
+    {
+      "path": "assets/images/responsive/donut_ish/donuthalo-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/donut_ish/donuthalo-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/donut_ish/donuthalo.webp",
+      "width": 3264
+    }
+  ],
+  "builds/donut_ish/donutisland.webp": [
+    {
+      "path": "assets/images/responsive/donut_ish/donutisland-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/donut_ish/donutisland-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/donut_ish/donutisland.webp",
+      "width": 4000
+    }
+  ],
+  "builds/donut_ish/donutisland2.webp": [
+    {
+      "path": "assets/images/responsive/donut_ish/donutisland2-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/donut_ish/donutisland2-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/donut_ish/donutisland2.webp",
+      "width": 3200
+    }
+  ],
+  "builds/donut_ish/donutislandscene.webp": [
+    {
+      "path": "assets/images/responsive/donut_ish/donutislandscene-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/donut_ish/donutislandscene-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/donut_ish/donutislandscene.webp",
+      "width": 1594
+    }
+  ],
+  "builds/donut_ish/donutjunglecity.webp": [
+    {
+      "path": "assets/images/responsive/donut_ish/donutjunglecity-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/donut_ish/donutjunglecity-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/donut_ish/donutjunglecity.webp",
+      "width": 2400
+    }
+  ],
+  "builds/donut_ish/donutlighttower.webp": [
+    {
+      "path": "assets/images/responsive/donut_ish/donutlighttower-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/donut_ish/donutlighttower-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/donut_ish/donutlighttower.webp",
+      "width": 3200
+    }
+  ],
+  "builds/donut_ish/donutmood2.webp": [
+    {
+      "path": "assets/images/responsive/donut_ish/donutmood2-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/donut_ish/donutmood2-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/donut_ish/donutmood2.webp",
+      "width": 3173
+    }
+  ],
+  "builds/donut_ish/donutsaphire.webp": [
+    {
+      "path": "assets/images/responsive/donut_ish/donutsaphire-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/donut_ish/donutsaphire-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/donut_ish/donutsaphire.webp",
+      "width": 3480
+    }
+  ],
+  "builds/donut_ish/donutspacecollab.webp": [
+    {
+      "path": "assets/images/responsive/donut_ish/donutspacecollab-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/donut_ish/donutspacecollab-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/donut_ish/donutspacecollab.webp",
+      "width": 2997
+    }
+  ],
+  "builds/donut_ish/donutspawn.webp": [
+    {
+      "path": "assets/images/responsive/donut_ish/donutspawn-640.webp",
+      "width": 640
+    },
+    {
+      "path": "builds/donut_ish/donutspawn.webp",
+      "width": 1202
+    }
+  ],
+  "builds/donut_ish/donutspooky.webp": [
+    {
+      "path": "assets/images/responsive/donut_ish/donutspooky-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/donut_ish/donutspooky-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/donut_ish/donutspooky.webp",
+      "width": 2880
+    }
+  ],
+  "builds/donut_ish/donutstardestroyer.webp": [
+    {
+      "path": "assets/images/responsive/donut_ish/donutstardestroyer-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/donut_ish/donutstardestroyer-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/donut_ish/donutstardestroyer.webp",
+      "width": 1920
+    }
+  ],
+  "builds/donut_ish/donutsun.webp": [
+    {
+      "path": "assets/images/responsive/donut_ish/donutsun-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/donut_ish/donutsun-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/donut_ish/donutsun.webp",
+      "width": 1758
+    }
+  ],
+  "builds/donut_ish/donuttreetemple.webp": [
+    {
+      "path": "assets/images/responsive/donut_ish/donuttreetemple-640.webp",
+      "width": 640
+    },
+    {
+      "path": "builds/donut_ish/donuttreetemple.webp",
+      "width": 1170
+    }
+  ],
+  "builds/lakeshore5/Atlantis.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/Atlantis-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/Atlantis-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/Atlantis.webp",
+      "width": 4096
+    }
+  ],
+  "builds/lakeshore5/AtlantisAerial.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/AtlantisAerial-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/AtlantisAerial-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/AtlantisAerial.webp",
+      "width": 4096
+    }
+  ],
+  "builds/lakeshore5/AtlantisCity.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/AtlantisCity-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/AtlantisCity-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/AtlantisCity.webp",
+      "width": 4096
+    }
+  ],
+  "builds/lakeshore5/AtlantisImmersive.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/AtlantisImmersive-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/AtlantisImmersive-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/AtlantisImmersive.webp",
+      "width": 1360
+    }
+  ],
+  "builds/lakeshore5/AtlantisImmersive2.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/AtlantisImmersive2-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/AtlantisImmersive2-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/AtlantisImmersive2.webp",
+      "width": 1360
+    }
+  ],
+  "builds/lakeshore5/AtlantisImmersive3.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/AtlantisImmersive3-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/AtlantisImmersive3-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/AtlantisImmersive3.webp",
+      "width": 1360
+    }
+  ],
+  "builds/lakeshore5/AtlantisInterior.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/AtlantisInterior-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/AtlantisInterior-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/AtlantisInterior.webp",
+      "width": 4096
+    }
+  ],
+  "builds/lakeshore5/AtlantisTerra.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/AtlantisTerra-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/AtlantisTerra-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/AtlantisTerra.webp",
+      "width": 4096
+    }
+  ],
+  "builds/lakeshore5/CMAAerial.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/CMAAerial-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/CMAAerial-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/CMAAerial.webp",
+      "width": 2800
+    }
+  ],
+  "builds/lakeshore5/CMACinematic.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/CMACinematic-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/CMACinematic-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/CMACinematic.webp",
+      "width": 2800
+    }
+  ],
+  "builds/lakeshore5/CMAClose.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/CMAClose-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/CMAClose-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/CMAClose.webp",
+      "width": 2800
+    }
+  ],
+  "builds/lakeshore5/CMAImmersive.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/CMAImmersive-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/CMAImmersive-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/CMAImmersive.webp",
+      "width": 2800
+    }
+  ],
+  "builds/lakeshore5/CMAImmersive2.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/CMAImmersive2-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/CMAImmersive2-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/CMAImmersive2.webp",
+      "width": 1360
+    }
+  ],
+  "builds/lakeshore5/CMALake.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/CMALake-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/CMALake-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/CMALake.webp",
+      "width": 2800
+    }
+  ],
+  "builds/lakeshore5/CMAPVP.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/CMAPVP-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/CMAPVP-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/CMAPVP.webp",
+      "width": 2800
+    }
+  ],
+  "builds/lakeshore5/CMAPalace.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/CMAPalace-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/CMAPalace-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/CMAPalace.webp",
+      "width": 2800
+    }
+  ],
+  "builds/lakeshore5/CMASide.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/CMASide-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/CMASide-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/CMASide.webp",
+      "width": 2800
+    }
+  ],
+  "builds/lakeshore5/CMATerra.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/CMATerra-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/CMATerra-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/CMATerra.webp",
+      "width": 2800
+    }
+  ],
+  "builds/lakeshore5/CMAVillage.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/CMAVillage-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/CMAVillage-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/CMAVillage.webp",
+      "width": 2800
+    }
+  ],
+  "builds/lakeshore5/DeathAltar.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/DeathAltar-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/DeathAltar-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/DeathAltar.webp",
+      "width": 4000
+    }
+  ],
+  "builds/lakeshore5/DragonPoint.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/DragonPoint-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/DragonPoint-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/DragonPoint.webp",
+      "width": 4096
+    }
+  ],
+  "builds/lakeshore5/DragonPointBack.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/DragonPointBack-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/DragonPointBack-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/DragonPointBack.webp",
+      "width": 4096
+    }
+  ],
+  "builds/lakeshore5/DragonPointDragon.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/DragonPointDragon-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/DragonPointDragon-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/DragonPointDragon.webp",
+      "width": 4096
+    }
+  ],
+  "builds/lakeshore5/DragonPointGround.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/DragonPointGround-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/DragonPointGround-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/DragonPointGround.webp",
+      "width": 4096
+    }
+  ],
+  "builds/lakeshore5/DragonPointVillage.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/DragonPointVillage-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/DragonPointVillage-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/DragonPointVillage.webp",
+      "width": 4096
+    }
+  ],
+  "builds/lakeshore5/FrontSS.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/FrontSS-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/FrontSS-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/FrontSS.webp",
+      "width": 2160
+    }
+  ],
+  "builds/lakeshore5/FutureX.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/FutureX-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/FutureX-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/FutureX.webp",
+      "width": 4096
+    }
+  ],
+  "builds/lakeshore5/FutureXAerial.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/FutureXAerial-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/FutureXAerial-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/FutureXAerial.webp",
+      "width": 4096
+    }
+  ],
+  "builds/lakeshore5/FutureXBastion.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/FutureXBastion-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/FutureXBastion-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/FutureXBastion.webp",
+      "width": 4096
+    }
+  ],
+  "builds/lakeshore5/FutureXCity.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/FutureXCity-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/FutureXCity-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/FutureXCity.webp",
+      "width": 4096
+    }
+  ],
+  "builds/lakeshore5/FutureXClose.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/FutureXClose-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/FutureXClose-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/FutureXClose.webp",
+      "width": 4096
+    }
+  ],
+  "builds/lakeshore5/FutureXImmersive.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/FutureXImmersive-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/FutureXImmersive-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/FutureXImmersive.webp",
+      "width": 1360
+    }
+  ],
+  "builds/lakeshore5/FutureXImmersive2.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/FutureXImmersive2-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/FutureXImmersive2-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/FutureXImmersive2.webp",
+      "width": 1360
+    }
+  ],
+  "builds/lakeshore5/FutureXLab.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/FutureXLab-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/FutureXLab-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/FutureXLab.webp",
+      "width": 4096
+    }
+  ],
+  "builds/lakeshore5/LoriostrondImmersion.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/LoriostrondImmersion-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/LoriostrondImmersion-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/LoriostrondImmersion.webp",
+      "width": 1360
+    }
+  ],
+  "builds/lakeshore5/LoriostrondImmersion2.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/LoriostrondImmersion2-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/LoriostrondImmersion2-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/LoriostrondImmersion2.webp",
+      "width": 1360
+    }
+  ],
+  "builds/lakeshore5/LoriostrondImmersion3.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/LoriostrondImmersion3-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/LoriostrondImmersion3-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/LoriostrondImmersion3.webp",
+      "width": 1360
+    }
+  ],
+  "builds/lakeshore5/LoriostrondNew.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/LoriostrondNew-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/LoriostrondNew-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/LoriostrondNew.webp",
+      "width": 4096
+    }
+  ],
+  "builds/lakeshore5/LoriostrondNewAerial.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/LoriostrondNewAerial-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/LoriostrondNewAerial-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/LoriostrondNewAerial.webp",
+      "width": 4096
+    }
+  ],
+  "builds/lakeshore5/LoriostrondNewCliffs.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/LoriostrondNewCliffs-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/LoriostrondNewCliffs-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/LoriostrondNewCliffs.webp",
+      "width": 4096
+    }
+  ],
+  "builds/lakeshore5/LoriostrondNewGarden.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/LoriostrondNewGarden-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/LoriostrondNewGarden-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/LoriostrondNewGarden.webp",
+      "width": 4096
+    }
+  ],
+  "builds/lakeshore5/LoriostrondNewTerra.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/LoriostrondNewTerra-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/LoriostrondNewTerra-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/LoriostrondNewTerra.webp",
+      "width": 4096
+    }
+  ],
+  "builds/lakeshore5/LoriostrondNewTerraSide.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/LoriostrondNewTerraSide-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/LoriostrondNewTerraSide-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/LoriostrondNewTerraSide.webp",
+      "width": 4096
+    }
+  ],
+  "builds/lakeshore5/LumAerial.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/LumAerial-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/LumAerial-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/LumAerial.webp",
+      "width": 3000
+    }
+  ],
+  "builds/lakeshore5/LumAngle.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/LumAngle-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/LumAngle-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/LumAngle.webp",
+      "width": 3840
+    }
+  ],
+  "builds/lakeshore5/LumArch.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/LumArch-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/LumArch-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/LumArch.webp",
+      "width": 3000
+    }
+  ],
+  "builds/lakeshore5/LumCard.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/LumCard-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/LumCard-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/LumCard.webp",
+      "width": 3000
+    }
+  ],
+  "builds/lakeshore5/LumFount.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/LumFount-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/LumFount-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/LumFount.webp",
+      "width": 3000
+    }
+  ],
+  "builds/lakeshore5/LumSide.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/LumSide-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/LumSide-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/LumSide.webp",
+      "width": 3840
+    }
+  ],
+  "builds/lakeshore5/NitricPalace.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/NitricPalace-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/NitricPalace-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/NitricPalace.webp",
+      "width": 4096
+    }
+  ],
+  "builds/lakeshore5/NitricPalaceAngle.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/NitricPalaceAngle-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/NitricPalaceAngle-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/NitricPalaceAngle.webp",
+      "width": 4096
+    }
+  ],
+  "builds/lakeshore5/NitricPalaceDepth.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/NitricPalaceDepth-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/NitricPalaceDepth-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/NitricPalaceDepth.webp",
+      "width": 4096
+    }
+  ],
+  "builds/lakeshore5/OrientalAerial.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/OrientalAerial-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/OrientalAerial-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/OrientalAerial.webp",
+      "width": 2700
+    }
+  ],
+  "builds/lakeshore5/OrientalBuild.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/OrientalBuild-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/OrientalBuild-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/OrientalBuild.webp",
+      "width": 3840
+    }
+  ],
+  "builds/lakeshore5/OrientalCinematic.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/OrientalCinematic-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/OrientalCinematic-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/OrientalCinematic.webp",
+      "width": 3840
+    }
+  ],
+  "builds/lakeshore5/OrientalDragon.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/OrientalDragon-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/OrientalDragon-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/OrientalDragon.webp",
+      "width": 3840
+    }
+  ],
+  "builds/lakeshore5/OrientalImmersive1.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/OrientalImmersive1-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/OrientalImmersive1-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/OrientalImmersive1.webp",
+      "width": 1360
+    }
+  ],
+  "builds/lakeshore5/OrientalImmersive2.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/OrientalImmersive2-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/OrientalImmersive2-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/OrientalImmersive2.webp",
+      "width": 1360
+    }
+  ],
+  "builds/lakeshore5/OrientalInterior.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/OrientalInterior-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/OrientalInterior-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/OrientalInterior.webp",
+      "width": 1360
+    }
+  ],
+  "builds/lakeshore5/OrientalInterior2.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/OrientalInterior2-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/OrientalInterior2-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/OrientalInterior2.webp",
+      "width": 1360
+    }
+  ],
+  "builds/lakeshore5/OrientalInterior3.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/OrientalInterior3-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/OrientalInterior3-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/OrientalInterior3.webp",
+      "width": 1360
+    }
+  ],
+  "builds/lakeshore5/PathSS.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/PathSS-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/PathSS-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/PathSS.webp",
+      "width": 2160
+    }
+  ],
+  "builds/lakeshore5/SkullCastle.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/SkullCastle-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/SkullCastle-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/SkullCastle.webp",
+      "width": 2160
+    }
+  ],
+  "builds/lakeshore5/SkullCastleBackAerial.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/SkullCastleBackAerial-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/SkullCastleBackAerial-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/SkullCastleBackAerial.webp",
+      "width": 2160
+    }
+  ],
+  "builds/lakeshore5/SkullCastleBackSide.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/SkullCastleBackSide-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/SkullCastleBackSide-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/SkullCastleBackSide.webp",
+      "width": 2160
+    }
+  ],
+  "builds/lakeshore5/SkullCastleFrontDetails.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/SkullCastleFrontDetails-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/SkullCastleFrontDetails-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/SkullCastleFrontDetails.webp",
+      "width": 3840
+    }
+  ],
+  "builds/lakeshore5/SkullCastleImmersion.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/SkullCastleImmersion-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/SkullCastleImmersion-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/SkullCastleImmersion.webp",
+      "width": 1360
+    }
+  ],
+  "builds/lakeshore5/SkullCastleImmersion2.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/SkullCastleImmersion2-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/SkullCastleImmersion2-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/SkullCastleImmersion2.webp",
+      "width": 1360
+    }
+  ],
+  "builds/lakeshore5/SkullCastleSide.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/SkullCastleSide-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/SkullCastleSide-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/SkullCastleSide.webp",
+      "width": 2160
+    }
+  ],
+  "builds/lakeshore5/SkuxxVerse.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/SkuxxVerse-640.webp",
+      "width": 640
+    },
+    {
+      "path": "builds/lakeshore5/SkuxxVerse.webp",
+      "width": 828
+    }
+  ],
+  "builds/lakeshore5/SkuxxVerse1.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/SkuxxVerse1-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/SkuxxVerse1-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/SkuxxVerse1.webp",
+      "width": 1360
+    }
+  ],
+  "builds/lakeshore5/SkuxxVerse2.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/SkuxxVerse2-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/SkuxxVerse2-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/SkuxxVerse2.webp",
+      "width": 1360
+    }
+  ],
+  "builds/lakeshore5/SkuxxVerse3.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/SkuxxVerse3-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/SkuxxVerse3-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/SkuxxVerse3.webp",
+      "width": 1360
+    }
+  ],
+  "builds/lakeshore5/SkuxxVerse4.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/SkuxxVerse4-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/SkuxxVerse4-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/SkuxxVerse4.webp",
+      "width": 1360
+    }
+  ],
+  "builds/lakeshore5/SkuxxVerse5.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/SkuxxVerse5-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/SkuxxVerse5-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/SkuxxVerse5.webp",
+      "width": 1360
+    }
+  ],
+  "builds/lakeshore5/SkuxxVerse6.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/SkuxxVerse6-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/SkuxxVerse6-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/SkuxxVerse6.webp",
+      "width": 1360
+    }
+  ],
+  "builds/lakeshore5/SkuxxVerse7.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/SkuxxVerse7-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/SkuxxVerse7-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/SkuxxVerse7.webp",
+      "width": 1360
+    }
+  ],
+  "builds/lakeshore5/SkuxxverseAerial.webp": [
+    {
+      "path": "builds/lakeshore5/SkuxxverseAerial.webp",
+      "width": 585
+    }
+  ],
+  "builds/lakeshore5/SpaceChristmas.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/SpaceChristmas-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/SpaceChristmas-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/SpaceChristmas.webp",
+      "width": 3840
+    }
+  ],
+  "builds/lakeshore5/SpaceChristmasAngle.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/SpaceChristmasAngle-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/SpaceChristmasAngle-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/SpaceChristmasAngle.webp",
+      "width": 3840
+    }
+  ],
+  "builds/lakeshore5/SpaceChristmasBack.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/SpaceChristmasBack-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/SpaceChristmasBack-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/SpaceChristmasBack.webp",
+      "width": 3840
+    }
+  ],
+  "builds/lakeshore5/SpaceChristmasCandy.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/SpaceChristmasCandy-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/SpaceChristmasCandy-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/SpaceChristmasCandy.webp",
+      "width": 3840
+    }
+  ],
+  "builds/lakeshore5/SpaceChristmasCinematic.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/SpaceChristmasCinematic-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/SpaceChristmasCinematic-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/SpaceChristmasCinematic.webp",
+      "width": 2160
+    }
+  ],
+  "builds/lakeshore5/SpaceChristmasDetail.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/SpaceChristmasDetail-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/SpaceChristmasDetail-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/SpaceChristmasDetail.webp",
+      "width": 3840
+    }
+  ],
+  "builds/lakeshore5/SpaceChristmasFacade.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/SpaceChristmasFacade-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/SpaceChristmasFacade-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/SpaceChristmasFacade.webp",
+      "width": 3840
+    }
+  ],
+  "builds/lakeshore5/SpaceChristmasImmersive.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/SpaceChristmasImmersive-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/SpaceChristmasImmersive-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/SpaceChristmasImmersive.webp",
+      "width": 1360
+    }
+  ],
+  "builds/lakeshore5/SpaceChristmasImmersive2.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/SpaceChristmasImmersive2-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/SpaceChristmasImmersive2-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/SpaceChristmasImmersive2.webp",
+      "width": 1360
+    }
+  ],
+  "builds/lakeshore5/SpaceChristmasImmersive3.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/SpaceChristmasImmersive3-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/SpaceChristmasImmersive3-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/SpaceChristmasImmersive3.webp",
+      "width": 1360
+    }
+  ],
+  "builds/lakeshore5/SpaceChristmasIslands.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/SpaceChristmasIslands-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/SpaceChristmasIslands-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/SpaceChristmasIslands.webp",
+      "width": 3840
+    }
+  ],
+  "builds/lakeshore5/SpaceChristmasShip.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/SpaceChristmasShip-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/SpaceChristmasShip-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/SpaceChristmasShip.webp",
+      "width": 3840
+    }
+  ],
+  "builds/lakeshore5/SpaceCinematic.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/SpaceCinematic-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/SpaceCinematic-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/SpaceCinematic.webp",
+      "width": 2160
+    }
+  ],
+  "builds/lakeshore5/WomanOrganic.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/WomanOrganic-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/WomanOrganic-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/WomanOrganic.webp",
+      "width": 2856
+    }
+  ],
+  "builds/lakeshore5/XenosCastle.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/XenosCastle-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/XenosCastle-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/XenosCastle.webp",
+      "width": 2160
+    }
+  ],
+  "builds/lakeshore5/XenosCastleAerial.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/XenosCastleAerial-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/XenosCastleAerial-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/XenosCastleAerial.webp",
+      "width": 2160
+    }
+  ],
+  "builds/lakeshore5/XenosCastleGround.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/XenosCastleGround-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/XenosCastleGround-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/XenosCastleGround.webp",
+      "width": 2160
+    }
+  ],
+  "builds/lakeshore5/XenosCastleImmersive.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/XenosCastleImmersive-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/XenosCastleImmersive-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/XenosCastleImmersive.webp",
+      "width": 1360
+    }
+  ],
+  "builds/lakeshore5/XenosCastleImmersive2.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/XenosCastleImmersive2-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/XenosCastleImmersive2-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/XenosCastleImmersive2.webp",
+      "width": 1360
+    }
+  ],
+  "builds/lakeshore5/XenosCastleImmersive3.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/XenosCastleImmersive3-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/XenosCastleImmersive3-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/XenosCastleImmersive3.webp",
+      "width": 1360
+    }
+  ],
+  "builds/lakeshore5/XenosCastleInside.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/XenosCastleInside-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/XenosCastleInside-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/XenosCastleInside.webp",
+      "width": 2160
+    }
+  ],
+  "builds/lakeshore5/XenosCastleOut.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/XenosCastleOut-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/XenosCastleOut-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/XenosCastleOut.webp",
+      "width": 2160
+    }
+  ],
+  "builds/magik/magikaction.webp": [
+    {
+      "path": "builds/magik/magikaction.webp",
+      "width": 624
+    }
+  ],
+  "builds/magik/magikanime.webp": [
+    {
+      "path": "assets/images/responsive/magik/magikanime-640.webp",
+      "width": 640
+    },
+    {
+      "path": "builds/magik/magikanime.webp",
+      "width": 785
+    }
+  ],
+  "builds/magik/magikanime2.webp": [
+    {
+      "path": "assets/images/responsive/magik/magikanime2-640.webp",
+      "width": 640
+    },
+    {
+      "path": "builds/magik/magikanime2.webp",
+      "width": 788
+    }
+  ],
+  "builds/magik/magikanime3.webp": [
+    {
+      "path": "assets/images/responsive/magik/magikanime3-640.webp",
+      "width": 640
+    },
+    {
+      "path": "builds/magik/magikanime3.webp",
+      "width": 1215
+    }
+  ],
+  "builds/magik/magikanime4.webp": [
+    {
+      "path": "assets/images/responsive/magik/magikanime4-640.webp",
+      "width": 640
+    },
+    {
+      "path": "builds/magik/magikanime4.webp",
+      "width": 1029
+    }
+  ],
+  "builds/magik/magikbird.webp": [
+    {
+      "path": "assets/images/responsive/magik/magikbird-640.webp",
+      "width": 640
+    },
+    {
+      "path": "builds/magik/magikbird.webp",
+      "width": 847
+    }
+  ],
+  "builds/magik/magikblood.webp": [
+    {
+      "path": "assets/images/responsive/magik/magikblood-640.webp",
+      "width": 640
+    },
+    {
+      "path": "builds/magik/magikblood.webp",
+      "width": 709
+    }
+  ],
+  "builds/magik/magikdragon.webp": [
+    {
+      "path": "assets/images/responsive/magik/magikdragon-640.webp",
+      "width": 640
+    },
+    {
+      "path": "builds/magik/magikdragon.webp",
+      "width": 702
+    }
+  ],
+  "builds/magik/magikface.webp": [
+    {
+      "path": "assets/images/responsive/magik/magikface-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/magik/magikface-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/magik/magikface.webp",
+      "width": 4096
+    }
+  ],
+  "builds/magik/magikface2.webp": [
+    {
+      "path": "assets/images/responsive/magik/magikface2-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/magik/magikface2-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/magik/magikface2.webp",
+      "width": 1483
+    }
+  ],
+  "builds/magik/magikface3.webp": [
+    {
+      "path": "assets/images/responsive/magik/magikface3-640.webp",
+      "width": 640
+    },
+    {
+      "path": "builds/magik/magikface3.webp",
+      "width": 749
+    }
+  ],
+  "builds/magik/magikflowers.webp": [
+    {
+      "path": "assets/images/responsive/magik/magikflowers-640.webp",
+      "width": 640
+    },
+    {
+      "path": "builds/magik/magikflowers.webp",
+      "width": 1070
+    }
+  ],
+  "builds/magik/magikgate.webp": [
+    {
+      "path": "assets/images/responsive/magik/magikgate-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/magik/magikgate-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/magik/magikgate.webp",
+      "width": 2092
+    }
+  ],
+  "builds/magik/magikmouse.webp": [
+    {
+      "path": "assets/images/responsive/magik/magikmouse-640.webp",
+      "width": 640
+    },
+    {
+      "path": "builds/magik/magikmouse.webp",
+      "width": 776
+    }
+  ],
+  "builds/magik/magiksculpture.webp": [
+    {
+      "path": "builds/magik/magiksculpture.webp",
+      "width": 580
+    }
+  ],
+  "builds/nitm/Mellow Summer Morning.webp": [
+    {
+      "path": "assets/images/responsive/nitm/Mellow Summer Morning-640.webp",
+      "width": 640
+    },
+    {
+      "path": "builds/nitm/Mellow Summer Morning.webp",
+      "width": 954
+    }
+  ],
+  "builds/nitm/Reflections.webp": [
+    {
+      "path": "assets/images/responsive/nitm/Reflections-640.webp",
+      "width": 640
+    },
+    {
+      "path": "builds/nitm/Reflections.webp",
+      "width": 781
+    }
+  ]
+}

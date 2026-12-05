@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Builder Portfolio - Mythos Creations</title>
+    <meta name="description" content="Explore the Minecraft portfolios of the Mythos Creations build team.">
+    <link rel="icon" type="image/png" href="assets/images/Logo.png">
+    <link rel="preload" as="image" href="builds/KolaniiProject/KolaniiRender15.webp" fetchpriority="high">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/builders.css">
+    <link rel="stylesheet" href="assets/css/project-gallery.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="navbar-container"></div>
+    <div class="background-container site-background">
+        <img class="site-hero-image" src="builds/KolaniiProject/KolaniiRender15.webp" alt="" width="4000" height="2300" loading="eager" fetchpriority="high">
+        <div class="gradient-overlay"></div>
+    </div>
+    <section class="hero-section">
+        <div class="container">
+            <header class="hero-content builder-intro">
+                <a class="team-back" href="builders.html"><span aria-hidden="true">←</span> Meet the Team</a>
+                <p class="builder-role" id="builderRole"></p>
+                <h1 class="portfolio-title" id="builderName">Builder Portfolio</h1>
+                <p class="section-text" id="builderSummary"></p>
+                <div id="builderLinks"></div>
+            </header>
+        </div>
+    </section>
+    <main class="builder-portfolio">
+        <div class="container">
+            <div class="builder-gallery" id="builderGallery"></div>
+            <noscript><p class="section-text">Please enable JavaScript to view this portfolio.</p></noscript>
+        </div>
+    </main>
+    <div id="footer-container"></div>
+    <script src="shared/navbar.js"></script>
+    <script src="shared/footer.js"></script>
+    <script src="assets/js/portfolio-assets.js"></script>
+    <script src="shared/builders.js"></script>
+    <script src="shared/project-gallery.js"></script>
+    <script src="assets/js/builder-page.js"></script>
+</body>
+</html>

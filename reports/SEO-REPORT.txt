@@ -1,0 +1,125 @@
+MYTHOS CREATIONS — SEO IMPLEMENTATION REPORT
+December 4, 2026 (America/New_York)
+Status: implemented locally; not deployed or published.
+
+1. IMPLEMENTATION
+
+Production origin: https://mythosbuilds.com, verified from CNAME and an HTTPS response from the existing site. The current host identifies as GitHub Pages.
+
+All 38 public HTML pages now have unique titles/descriptions, HTTPS canonicals, Open Graph and X Card metadata, and parseable JSON-LD. Deprecated meta-keywords tags were removed. The important pages are linked directly in their HTML source, including when JavaScript is disabled.
+
+There are 33 indexable URLs: five main pages, ten builder profiles, and eighteen multi-image project galleries. The existing query-style builder URLs continue to redirect in the browser to the new static profiles. Eighteen substantive image collections have direct project URLs; single-image projects keep their existing gallery interaction and original-image link rather than gaining thin standalone pages. All 59 existing portfolio cards remain, with Kolanii first.
+
+Organization, WebSite, Person, ProfilePage, CollectionPage, CreativeWork, ImageObject, and BreadcrumbList data describe the actual site and its content. No ratings, testimonials, named awards, founding dates, addresses, or unverified Kolanii creator credits were invented.
+
+The sitemap now uses the production domain and includes all 214 original portfolio images. robots.txt identifies that sitemap and keeps technical reports, source scripts, and data files out of crawl paths while allowing the public site, images, styles, and browser scripts. Legacy helper pages and the compatibility builder route use noindex, follow and are omitted from the sitemap; they are not blocked from crawling.
+
+The four legacy image-helper galleries remain available. Retired paths were repaired, including 89 copies of original archived WebP assets. The unavailable FrenchFront reference was replaced with the existing Palais Lumiere cover, LumCard.webp. No original image assets were overwritten or removed. The embedding image manifests now use repaired production URLs.
+
+2. BRAND, PEOPLE, AND OFFICIAL SOCIAL PROFILES
+
+Mythos Creations is the primary organization name; Mythos Builds is its alternate name. Homepage/About copy and metadata make the ownership relationship to lakeshore5 explicit. His static profile has a dedicated title, description, Person identity, portfolio, and https://lakeshore5.com identity reference. Other builders' work is not assigned to lakeshore5.
+
+creeper5777 is explicitly described as a published, award-winning Architectural Designer and the Architectural Lead in the visible profile, About copy, metadata, and structured data. This wording follows the user's supplied credentials. Specific award names or publication citations have not been fabricated.
+
+Lixjum and cashewnoot123 retain distinct identities and metadata while sharing all 17 LiejumCas images. Their shared studio website is linked normally rather than misrepresented as an individual Person sameAs identity. Jetblade3000 has no invented external link.
+
+All nine supplied official organization profiles are linked in the shared footer and Organization.sameAs: YouTube, Instagram, TikTok, X, Planet Minecraft, Reddit, Behance, Pinterest, and Bluesky. X Card metadata identifies @MC_MythosBuilds. These organization accounts remain separate from personal builder profiles. data/social-profiles.json is the source of truth.
+
+3. PAGE-LEVEL SEARCH TARGETS
+
+The full assignment for every indexable URL is in reports/seo-keywords.csv.
+
+Homepage: professional Minecraft build team, Mythos Creations, Mythos Builds, lakeshore5.
+Portfolio: professional Minecraft build portfolio, professional Minecraft building portfolio, Minecraft architecture portfolio.
+Builders directory: professional Minecraft builders, Minecraft builder portfolios, Mythos build team.
+About: Minecraft architectural studio, Mythos Builds, lakeshore5, creeper5777 Architectural Designer.
+Contact: Minecraft builders for hire, Minecraft build commissions, custom Minecraft maps, Minecraft server builds.
+Each builder: their exact username plus Minecraft builder portfolio/builds and Mythos Creations. lakeshore5 also targets his ownership connection; creeper5777 also targets architectural design.
+Each project: its existing project name plus Minecraft build/portfolio and immersive Minecraft worlds.
+
+Keywords guide clear page content and metadata. No hidden keyword text, doorway pages, generic SEO FAQs, or new marketing sections were added.
+
+4. PERFORMANCE AND IMAGE DELIVERY
+
+Original full-resolution renders remain the expanded-gallery source. Responsive WebP copies at 640/1280px (plus a 2560px hero variant where applicable) serve smaller layouts. Images have width/height, descriptive captions/alt text, lazy loading below the fold, and crawlable references. Kolanii remains the static, preloaded, high-priority hero on all main/detail pages. The homepage showcase no longer preloads and decodes every original render before initializing.
+
+The existing Cinzel and Inter fonts are self-hosted with their OFL licenses. Appropriately sized navigation logos and favicons replace the oversized logo download. Shared scripts are deferred; unrelated legacy modal code is no longer loaded on the main pages. HTML navigation/gallery content is present before scripts execute. Social previews use 1200 x 630 JPEGs derived from the relevant existing render.
+
+Lighthouse 13.7.0, mobile simulated throttling, local baseline versus final working tree:
+
+Page       Performance       Transferred payload       Simulated LCP
+home        74 -> 75      33.67 ->  4.49 MB      25.1 -> 12.7 s
+portfolio   75 -> 75       9.79 ->  3.37 MB      27.8 -> 12.2 s
+builder     75 -> 98      11.97 ->  3.69 MB      27.8 ->  1.8 s
+
+SEO: 100 -> 100 on all three audited pages. The baseline's high basic SEO score did not capture the old domain sitemap, absent canonicals, weak social previews, or interaction-dependent galleries.
+Accessibility: homepage 100 -> 100; portfolio 100 -> 100; builder 98 -> 100.
+Best Practices: 100 -> 100 on all three pages.
+Final CLS: 0 on all three audited pages. Final TBT: 0 ms in these runs. These are lab results; INP was not measured.
+
+The homepage transferred approximately 87% fewer bytes in the final run. Homepage and portfolio simulated LCP remain above desirable levels and warrant further production profiling. Do not interpret the SEO score as a ranking forecast or claim that all Core Web Vitals now pass. Results are single-run measurements and can vary; the local Python server does not reproduce production compression/caching. Raw summary data is in reports/lighthouse-summary.json.
+
+5. VISUAL CHANGES AND VALIDATION
+
+Preserved: black-and-gold styling, Cinzel/Inter typography, cinematic Kolanii hero, existing section hierarchy, navigation destinations, animations, compact 280px builder previews, project ordering, and lightbox controls.
+
+Visible changes are limited to concise homepage/About brand attribution, one short ownership/credential line on the lakeshore5/creeper5777 profiles, the requested official social links in the footer, and removal of dead '#' links from the displayed Discord handles. New project pages use the existing gallery layout. Screenshots are in reports/screenshots/; measured gallery geometry differs only by subpixel image-ratio rounding (under one pixel in the sampled cards).
+
+Checks passed:
+- 38 HTML pages: unique metadata, one H1, canonicals, preview images, local links/assets, JSON-LD syntax and identity relationships.
+- 33 indexable URLs and sitemap coverage of all 214 portfolio images.
+- All ten profiles and complete galleries, including shared LiejumCas coverage.
+- All eighteen standalone project galleries; all 59 portfolio cards; ten Kolanii images.
+- JavaScript-disabled navigation, profiles, project images, and ordinary HTML links.
+- Legacy builder redirects, keyboard navigation, Escape/focus handling, touch swipe, homepage carousel, About accordion.
+- Mobile/tablet/desktop layouts at 390, 820, and 1440px, with additional earlier viewport checks retained from the preceding website work.
+- Official social footer links, secure new-tab attributes, and matching organization identities.
+- JavaScript syntax, case-sensitive file references, repeatable generation, and git diff whitespace checks.
+
+External link checks: the supplied builder URLs are preserved. Planet Minecraft rejected automated requests with HTTP 403. Official TikTok, Planet Minecraft, and Reddit profiles also rejected automated checks; those identity URLs are user-supplied and were not guessed or replaced. Bluesky's HEAD response was misleading, so a GET and its public profile API were used to confirm the profile. Detailed results are in reports/builder-link-checks.json and reports/social-link-checks.json.
+
+6. FILES MODIFIED OR CREATED
+
+Main pages: index.html, portfolio.html, builders.html, builder.html, about.html, contact.html.
+Generated profiles/projects: builders/*.html and projects/*.html.
+Legacy helpers: images.html, embed-gallery.html, raw-cdn-gallery.html, verified-working-gallery.html, chatgpt-image-manifest.json, verified-working-images.json.
+Shared content: shared/builders.js, shared/navbar.js, shared/navbar.html, shared/footer.js, shared/footer.html.
+Browser code/styles: assets/js/builder-page.js, assets/js/portfolio-page.js, assets/css/styles.css, assets/css/builders.css.
+Data: data/projects.json, data/responsive-images.json, data/social-profiles.json, data/seo-pages.json.
+Generation/validation: scripts/build-seo.cjs, scripts/validate-seo.py, scripts/optimize-images.cjs, scripts/templates/builder.html.template; the existing asset-inventory script remains part of the workflow.
+Assets: assets/images/responsive/, assets/images/social/, assets/images/archive/, optimized logo/favicon copies, assets/fonts/ with licenses.
+Indexing/docs/reports: sitemap.xml, robots.txt, README.md, reports/.
+
+The prior team/gallery work remains in place. Existing unrelated user changes, including package-lock.json, were not overwritten. CNAME was verified rather than changed. No runtime framework or package dependencies were introduced; Sharp and Lighthouse were used only as development/audit tools outside the repository.
+
+7. OUTSTANDING OPPORTUNITIES
+
+- After deployment, profile the homepage/portfolio LCP on the real host; consider safe CSS splitting/minification and additional loading refinements based on traces. Preserve the requested image quality and animations.
+- Check the actual host's compression/cache behavior. GitHub Pages does not apply the repository's Apache .htaccess or _headers file as custom configuration; no cache-policy improvement is claimed from those files.
+- Add precise award/publication references when provided, and verified project descriptions/credits where available. No award names, keyword volumes, or ranking estimates have been invented.
+- Keep official social bios linked back to the production domain and use consistent Mythos Creations / Mythos Builds naming. No account changes or outbound messages were made.
+- Continue adding substantive real projects to the existing data sources rather than thin keyword landing pages.
+
+Search-intent research: Ovout's work page explicitly connects its portfolio to server/network builds; Shapescape connects its work to organizational education projects and named case studies. The practical opportunity inferred for Mythos is a clear professional build-team/portfolio offering backed by architectural expertise and established usernames. Their copy and designs were not copied, and no search-volume or competitive-ranking claims were made.
+
+8. GOOGLE SEARCH CONSOLE AFTER DEPLOYMENT
+
+1. Add/verify a Domain property for mythosbuilds.com using the DNS record supplied by Google. No verification token was invented or added here.
+2. Submit https://mythosbuilds.com/sitemap.xml.
+3. Inspect the homepage, portfolio, lakeshore5 and creeper5777 profiles, and Kolanii project URL. Confirm the live HTML, intended canonical, image rendering, and indexability; request indexing for the key new pages.
+4. Monitor Page Indexing for canonical/duplicate issues and keep the legacy helpers excluded via their noindex tags.
+5. Review Search performance by page and query, separating brand/username discovery, professional build-team/commission intent, portfolio intent, and Image search. Monitor Core Web Vitals field data when available; local lab tests do not provide field INP.
+6. Check the deployed pages with Google's Rich Results Test and social sharing tools. JSON-LD has been validated locally; no Google rich-result approval or search ranking is guaranteed.
+
+9. SOURCES / RESEARCH REFERENCES
+
+Google JavaScript SEO: https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics
+Google canonical guidance: https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls
+Google sitemap guidance: https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap
+Google image sitemaps: https://developers.google.com/search/docs/crawling-indexing/sitemaps/image-sitemaps
+Google ProfilePage structured data: https://developers.google.com/search/docs/appearance/structured-data/profile-page
+Search Console verification: https://support.google.com/webmasters/answer/9008080
+Schema vocabulary: https://schema.org/
+Comparison sites: https://ovout.net/work/ and https://shapescape.com/
+Production domain check: https://mythosbuilds.com/ and the repository CNAME file.

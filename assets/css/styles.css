@@ -1,3 +1,21 @@
+@font-face {
+  font-family: 'Cinzel';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(../fonts/cinzel-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url(../fonts/inter-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
 /* CSS Reset and Base Styles */
 * {
     margin: 0;
@@ -126,6 +144,9 @@ img {
     flex-direction: column;
     cursor: pointer;
     gap: 4px;
+    padding: 0.65rem;
+    background: transparent;
+    border: 0;
 }
 
 .nav-toggle .bar {
@@ -147,42 +168,17 @@ img {
     overflow: hidden;
 }
 
-.background-image {
-    position: absolute;
-    top: 0;
-    left: 0;
+/* Shared static Kolanii hero on every main site page. */
+.site-hero-image {
+    display: block;
     width: 100%;
     height: 100%;
-    background-image: url('../../builds/lakeshore5/LoriostrondNew.webp');
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
+    object-fit: cover;
+    object-position: center;
 }
 
-/* Hero Slideshow */
-.hero-slideshow {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-}
-
-.hero-slide {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background-size: cover;
-    background-position: top center;
-    background-repeat: no-repeat;
-    opacity: 0;
-    transition: opacity 2s ease-in-out;
-}
-
-.hero-slide.active {
-    opacity: 1;
+.site-background .gradient-overlay {
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.15), rgba(0, 0, 0, 0.3) 35%, rgba(0, 0, 0, 0.65) 70%, #000 100%);
 }
 
 .gradient-overlay {
@@ -1441,7 +1437,7 @@ img {
     margin-bottom: 40px;
 }
 
-.footer-section h3 {
+.footer-section .footer-brand {
     font-family: 'Cinzel', serif;
     font-size: 2rem;
     color: var(--gold-color);
@@ -1449,7 +1445,7 @@ img {
     text-shadow: 0 0 10px rgba(255, 215, 0, 0.3);
 }
 
-.footer-section h4 {
+.footer-section .footer-links-title {
     font-family: 'Cinzel', serif;
     font-size: 1.3rem;
     color: var(--gold-color);
@@ -1578,11 +1574,11 @@ img {
         text-align: center;
     }
     
-    .footer-section h3 {
+    .footer-section .footer-brand {
         font-size: 1.5rem;
     }
     
-    .footer-section h4 {
+    .footer-section .footer-links-title {
         font-size: 1.1rem;
     }
     
@@ -3019,10 +3015,50 @@ img {
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
 }
 
-.nav-dropdown:hover .dropdown-menu {
+.nav-dropdown:hover .dropdown-menu,
+.nav-dropdown:focus-within .dropdown-menu {
     opacity: 1;
     visibility: visible;
     transform: translateY(0);
+}
+
+/* Five navigation items need the compact menu on tablets as well. */
+@media screen and (max-width: 1050px) {
+    .nav-menu {
+        position: fixed;
+        left: -100%;
+        top: 100%;
+        flex-direction: column;
+        gap: 1rem;
+        background: rgba(0, 0, 0, 0.97);
+        width: 100%;
+        max-height: calc(100dvh - 75px);
+        overflow-y: auto;
+        text-align: center;
+        padding: 1.5rem 0;
+        visibility: hidden;
+        transition: left 0.3s, visibility 0.3s;
+    }
+    .nav-menu.active { left: 0; visibility: visible; }
+    .nav-toggle { display: flex; }
+    .nav-toggle.active .bar:nth-child(2) { opacity: 0; }
+    .nav-toggle.active .bar:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .nav-toggle.active .bar:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+    .nav-menu .dropdown-menu {
+        position: static;
+        opacity: 1;
+        visibility: inherit;
+        transform: none;
+        background: transparent;
+        border: 0;
+        box-shadow: none;
+        padding: 0.25rem 0 0;
+    }
+    .nav-menu .dropdown-link { font-size: 0.9rem; padding: 0.3rem 1rem; }
+}
+@media screen and (max-width: 480px) {
+    .nav-logo a { font-size: clamp(1rem, 4.5vw, 1.35rem); gap: 8px; }
+    .nav-logo-img { width: 28px; height: 28px; }
 }
 
 .dropdown-menu li {
@@ -3063,3 +3099,14 @@ img {
         padding: 0.4rem 1rem;
     }
 }
+
+/* Preserve the existing text treatment for contextual links. */
+.section-tagline a, .about-description a { color: inherit; text-underline-offset: 0.2em; }
+[id] { scroll-margin-top: 100px; }
+
+.footer-section .social-links {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.25rem 1rem;
+}
+.footer-section .social-links a { font-size: 0.9rem; }
