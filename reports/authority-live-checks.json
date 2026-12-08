@@ -1,0 +1,594 @@
+{
+  "checked": "2026-12-07",
+  "scope": "Unchanged live site and public evidence URLs. New local service pages are not deployed.",
+  "results": [
+    {
+      "url": "https://mythosbuilds.com/",
+      "status": 200,
+      "final_url": "https://mythosbuilds.com/",
+      "redirects": [],
+      "server": "GitHub.com",
+      "cache_control": "max-age=600",
+      "x_robots_tag": null,
+      "hsts": null
+    },
+    {
+      "url": "https://mythosbuilds.com/portfolio.html",
+      "status": 200,
+      "final_url": "https://mythosbuilds.com/portfolio.html",
+      "redirects": [],
+      "server": "GitHub.com",
+      "cache_control": "max-age=600",
+      "x_robots_tag": null,
+      "hsts": null
+    },
+    {
+      "url": "https://mythosbuilds.com/builders.html",
+      "status": 200,
+      "final_url": "https://mythosbuilds.com/builders.html",
+      "redirects": [],
+      "server": "GitHub.com",
+      "cache_control": "max-age=600",
+      "x_robots_tag": null,
+      "hsts": null
+    },
+    {
+      "url": "https://mythosbuilds.com/about.html",
+      "status": 200,
+      "final_url": "https://mythosbuilds.com/about.html",
+      "redirects": [],
+      "server": "GitHub.com",
+      "cache_control": "max-age=600",
+      "x_robots_tag": null,
+      "hsts": null
+    },
+    {
+      "url": "https://mythosbuilds.com/contact.html",
+      "status": 200,
+      "final_url": "https://mythosbuilds.com/contact.html",
+      "redirects": [],
+      "server": "GitHub.com",
+      "cache_control": "max-age=600",
+      "x_robots_tag": null,
+      "hsts": null
+    },
+    {
+      "url": "https://mythosbuilds.com/builders/lakeshore5.html",
+      "status": 200,
+      "final_url": "https://mythosbuilds.com/builders/lakeshore5.html",
+      "redirects": [],
+      "server": "GitHub.com",
+      "cache_control": "max-age=600",
+      "x_robots_tag": null,
+      "hsts": null
+    },
+    {
+      "url": "https://mythosbuilds.com/builders/creeper5777.html",
+      "status": 200,
+      "final_url": "https://mythosbuilds.com/builders/creeper5777.html",
+      "redirects": [],
+      "server": "GitHub.com",
+      "cache_control": "max-age=600",
+      "x_robots_tag": null,
+      "hsts": null
+    },
+    {
+      "url": "https://mythosbuilds.com/builders/lixjum.html",
+      "status": 200,
+      "final_url": "https://mythosbuilds.com/builders/lixjum.html",
+      "redirects": [],
+      "server": "GitHub.com",
+      "cache_control": "max-age=600",
+      "x_robots_tag": null,
+      "hsts": null
+    },
+    {
+      "url": "https://mythosbuilds.com/builders/cashewnoot123.html",
+      "status": 200,
+      "final_url": "https://mythosbuilds.com/builders/cashewnoot123.html",
+      "redirects": [],
+      "server": "GitHub.com",
+      "cache_control": "max-age=600",
+      "x_robots_tag": null,
+      "hsts": null
+    },
+    {
+      "url": "https://mythosbuilds.com/builders/infinitybuilds.html",
+      "status": 200,
+      "final_url": "https://mythosbuilds.com/builders/infinitybuilds.html",
+      "redirects": [],
+      "server": "GitHub.com",
+      "cache_control": "max-age=600",
+      "x_robots_tag": null,
+      "hsts": null
+    },
+    {
+      "url": "https://mythosbuilds.com/builders/magik.html",
+      "status": 200,
+      "final_url": "https://mythosbuilds.com/builders/magik.html",
+      "redirects": [],
+      "server": "GitHub.com",
+      "cache_control": "max-age=600",
+      "x_robots_tag": null,
+      "hsts": null
+    },
+    {
+      "url": "https://mythosbuilds.com/builders/jetblade3000.html",
+      "status": 200,
+      "final_url": "https://mythosbuilds.com/builders/jetblade3000.html",
+      "redirects": [],
+      "server": "GitHub.com",
+      "cache_control": "max-age=600",
+      "x_robots_tag": null,
+      "hsts": null
+    },
+    {
+      "url": "https://mythosbuilds.com/builders/dampu.html",
+      "status": 200,
+      "final_url": "https://mythosbuilds.com/builders/dampu.html",
+      "redirects": [],
+      "server": "GitHub.com",
+      "cache_control": "max-age=600",
+      "x_robots_tag": null,
+      "hsts": null
+    },
+    {
+      "url": "https://mythosbuilds.com/builders/nitm.html",
+      "status": 200,
+      "final_url": "https://mythosbuilds.com/builders/nitm.html",
+      "redirects": [],
+      "server": "GitHub.com",
+      "cache_control": "max-age=600",
+      "x_robots_tag": null,
+      "hsts": null
+    },
+    {
+      "url": "https://mythosbuilds.com/builders/donut_ish.html",
+      "status": 200,
+      "final_url": "https://mythosbuilds.com/builders/donut_ish.html",
+      "redirects": [],
+      "server": "GitHub.com",
+      "cache_control": "max-age=600",
+      "x_robots_tag": null,
+      "hsts": null
+    },
+    {
+      "url": "https://mythosbuilds.com/projects/kolanii-project.html",
+      "status": 200,
+      "final_url": "https://mythosbuilds.com/projects/kolanii-project.html",
+      "redirects": [],
+      "server": "GitHub.com",
+      "cache_control": "max-age=600",
+      "x_robots_tag": null,
+      "hsts": null
+    },
+    {
+      "url": "https://mythosbuilds.com/projects/yuanhua-pagoda.html",
+      "status": 200,
+      "final_url": "https://mythosbuilds.com/projects/yuanhua-pagoda.html",
+      "redirects": [],
+      "server": "GitHub.com",
+      "cache_control": "max-age=600",
+      "x_robots_tag": null,
+      "hsts": null
+    },
+    {
+      "url": "https://mythosbuilds.com/projects/skull-castle.html",
+      "status": 200,
+      "final_url": "https://mythosbuilds.com/projects/skull-castle.html",
+      "redirects": [],
+      "server": "GitHub.com",
+      "cache_control": "max-age=600",
+      "x_robots_tag": null,
+      "hsts": null
+    },
+    {
+      "url": "https://mythosbuilds.com/projects/le-duc-chateau.html",
+      "status": 200,
+      "final_url": "https://mythosbuilds.com/projects/le-duc-chateau.html",
+      "redirects": [],
+      "server": "GitHub.com",
+      "cache_control": "max-age=600",
+      "x_robots_tag": null,
+      "hsts": null
+    },
+    {
+      "url": "https://mythosbuilds.com/projects/christmas-2231.html",
+      "status": 200,
+      "final_url": "https://mythosbuilds.com/projects/christmas-2231.html",
+      "redirects": [],
+      "server": "GitHub.com",
+      "cache_control": "max-age=600",
+      "x_robots_tag": null,
+      "hsts": null
+    },
+    {
+      "url": "https://mythosbuilds.com/projects/cma-palace.html",
+      "status": 200,
+      "final_url": "https://mythosbuilds.com/projects/cma-palace.html",
+      "redirects": [],
+      "server": "GitHub.com",
+      "cache_control": "max-age=600",
+      "x_robots_tag": null,
+      "hsts": null
+    },
+    {
+      "url": "https://mythosbuilds.com/projects/solitary-cathedral.html",
+      "status": 200,
+      "final_url": "https://mythosbuilds.com/projects/solitary-cathedral.html",
+      "redirects": [],
+      "server": "GitHub.com",
+      "cache_control": "max-age=600",
+      "x_robots_tag": null,
+      "hsts": null
+    },
+    {
+      "url": "https://mythosbuilds.com/projects/loriostrond.html",
+      "status": 200,
+      "final_url": "https://mythosbuilds.com/projects/loriostrond.html",
+      "redirects": [],
+      "server": "GitHub.com",
+      "cache_control": "max-age=600",
+      "x_robots_tag": null,
+      "hsts": null
+    },
+    {
+      "url": "https://mythosbuilds.com/projects/futurex-station.html",
+      "status": 200,
+      "final_url": "https://mythosbuilds.com/projects/futurex-station.html",
+      "redirects": [],
+      "server": "GitHub.com",
+      "cache_control": "max-age=600",
+      "x_robots_tag": null,
+      "hsts": null
+    },
+    {
+      "url": "https://mythosbuilds.com/projects/gothic-castle.html",
+      "status": 200,
+      "final_url": "https://mythosbuilds.com/projects/gothic-castle.html",
+      "redirects": [],
+      "server": "GitHub.com",
+      "cache_control": "max-age=600",
+      "x_robots_tag": null,
+      "hsts": null
+    },
+    {
+      "url": "https://mythosbuilds.com/projects/aurelios-the-lost-city.html",
+      "status": 200,
+      "final_url": "https://mythosbuilds.com/projects/aurelios-the-lost-city.html",
+      "redirects": [],
+      "server": "GitHub.com",
+      "cache_control": "max-age=600",
+      "x_robots_tag": null,
+      "hsts": null
+    },
+    {
+      "url": "https://mythosbuilds.com/projects/xenos-castle.html",
+      "status": 200,
+      "final_url": "https://mythosbuilds.com/projects/xenos-castle.html",
+      "redirects": [],
+      "server": "GitHub.com",
+      "cache_control": "max-age=600",
+      "x_robots_tag": null,
+      "hsts": null
+    },
+    {
+      "url": "https://mythosbuilds.com/projects/palais-lumiere.html",
+      "status": 200,
+      "final_url": "https://mythosbuilds.com/projects/palais-lumiere.html",
+      "redirects": [],
+      "server": "GitHub.com",
+      "cache_control": "max-age=600",
+      "x_robots_tag": null,
+      "hsts": null
+    },
+    {
+      "url": "https://mythosbuilds.com/projects/skuxxverse.html",
+      "status": 200,
+      "final_url": "https://mythosbuilds.com/projects/skuxxverse.html",
+      "redirects": [],
+      "server": "GitHub.com",
+      "cache_control": "max-age=600",
+      "x_robots_tag": null,
+      "hsts": null
+    },
+    {
+      "url": "https://mythosbuilds.com/projects/dragon-point.html",
+      "status": 200,
+      "final_url": "https://mythosbuilds.com/projects/dragon-point.html",
+      "redirects": [],
+      "server": "GitHub.com",
+      "cache_control": "max-age=600",
+      "x_robots_tag": null,
+      "hsts": null
+    },
+    {
+      "url": "https://mythosbuilds.com/projects/gothic-cave-system.html",
+      "status": 200,
+      "final_url": "https://mythosbuilds.com/projects/gothic-cave-system.html",
+      "redirects": [],
+      "server": "GitHub.com",
+      "cache_control": "max-age=600",
+      "x_robots_tag": null,
+      "hsts": null
+    },
+    {
+      "url": "https://mythosbuilds.com/projects/evergreen.html",
+      "status": 200,
+      "final_url": "https://mythosbuilds.com/projects/evergreen.html",
+      "redirects": [],
+      "server": "GitHub.com",
+      "cache_control": "max-age=600",
+      "x_robots_tag": null,
+      "hsts": null
+    },
+    {
+      "url": "https://mythosbuilds.com/projects/desert-palace.html",
+      "status": 200,
+      "final_url": "https://mythosbuilds.com/projects/desert-palace.html",
+      "redirects": [],
+      "server": "GitHub.com",
+      "cache_control": "max-age=600",
+      "x_robots_tag": null,
+      "hsts": null
+    },
+    {
+      "url": "http://mythosbuilds.com/",
+      "status": 200,
+      "final_url": "https://mythosbuilds.com/",
+      "redirects": [
+        {
+          "status": 301,
+          "to": "https://mythosbuilds.com/"
+        }
+      ],
+      "server": "GitHub.com",
+      "cache_control": "max-age=600",
+      "x_robots_tag": null,
+      "hsts": null
+    },
+    {
+      "url": "https://www.mythosbuilds.com/",
+      "status": 200,
+      "final_url": "https://mythosbuilds.com/",
+      "redirects": [
+        {
+          "status": 301,
+          "to": "https://mythosbuilds.com/"
+        }
+      ],
+      "server": "GitHub.com",
+      "cache_control": "max-age=600",
+      "x_robots_tag": null,
+      "hsts": null
+    },
+    {
+      "url": "https://www.planetminecraft.com/project/kolanii-contract-advanced-civilization/",
+      "status": 403,
+      "redirects": [],
+      "error": "HTTP Error 403: Forbidden",
+      "interpretation": "Automated access failure is not proof of a broken link; compare browser/search evidence."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=0jBEwg9wXj0",
+      "status": 200,
+      "final_url": "https://www.youtube.com/watch?v=0jBEwg9wXj0",
+      "redirects": [],
+      "server": "ESF",
+      "cache_control": "no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "hsts": "max-age=31536000"
+    },
+    {
+      "url": "https://www.lakeshore5.com/about.html",
+      "status": 200,
+      "final_url": "https://www.lakeshore5.com/about.html",
+      "redirects": [],
+      "server": "GitHub.com",
+      "cache_control": "max-age=600",
+      "x_robots_tag": null,
+      "hsts": null
+    },
+    {
+      "url": "https://www.lakeshore5.com/articles/building-loriostrond-athion-case-study.html",
+      "status": 200,
+      "final_url": "https://www.lakeshore5.com/articles/building-loriostrond-athion-case-study.html",
+      "redirects": [],
+      "server": "GitHub.com",
+      "cache_control": "max-age=600",
+      "x_robots_tag": null,
+      "hsts": null
+    },
+    {
+      "url": "https://www.lakeshore5.com/articles/building-skull-castle-axiom-case-study.html",
+      "status": 200,
+      "final_url": "https://www.lakeshore5.com/articles/building-skull-castle-axiom-case-study.html",
+      "redirects": [],
+      "server": "GitHub.com",
+      "cache_control": "max-age=600",
+      "x_robots_tag": null,
+      "hsts": null
+    },
+    {
+      "url": "https://www.lakeshore5.com/projects/cma-world.html",
+      "status": 200,
+      "final_url": "https://www.lakeshore5.com/projects/cma-world.html",
+      "redirects": [],
+      "server": "GitHub.com",
+      "cache_control": "max-age=600",
+      "x_robots_tag": null,
+      "hsts": null
+    },
+    {
+      "url": "https://www.lakeshore5.com/projects/futurex.html",
+      "status": 200,
+      "final_url": "https://www.lakeshore5.com/projects/futurex.html",
+      "redirects": [],
+      "server": "GitHub.com",
+      "cache_control": "max-age=600",
+      "x_robots_tag": null,
+      "hsts": null
+    },
+    {
+      "url": "https://www.lakeshore5.com/projects/aurelios.html",
+      "status": 200,
+      "final_url": "https://www.lakeshore5.com/projects/aurelios.html",
+      "redirects": [],
+      "server": "GitHub.com",
+      "cache_control": "max-age=600",
+      "x_robots_tag": null,
+      "hsts": null
+    },
+    {
+      "url": "https://www.lakeshore5.com/projects/yuanhua-pagoda.html",
+      "status": 200,
+      "final_url": "https://www.lakeshore5.com/projects/yuanhua-pagoda.html",
+      "redirects": [],
+      "server": "GitHub.com",
+      "cache_control": "max-age=600",
+      "x_robots_tag": null,
+      "hsts": null
+    },
+    {
+      "url": "https://www.planetminecraft.com/member/creeper5777/",
+      "status": 200,
+      "final_url": "https://www.planetminecraft.com/member/creeper5777/",
+      "redirects": [],
+      "server": "cloudflare",
+      "cache_control": "no-store, no-cache, must-revalidate",
+      "x_robots_tag": null,
+      "hsts": "max-age=15552000; includeSubDomains"
+    },
+    {
+      "url": "https://www.planetminecraft.com/project/solitary-cathedral/",
+      "status": 403,
+      "redirects": [],
+      "error": "HTTP Error 403: Forbidden",
+      "interpretation": "Automated access failure is not proof of a broken link; compare browser/search evidence."
+    },
+    {
+      "url": "https://www.planetminecraft.com/project/cathedral-of-our-lady-of-refuge-2019/",
+      "status": 403,
+      "redirects": [],
+      "error": "HTTP Error 403: Forbidden",
+      "interpretation": "Automated access failure is not proof of a broken link; compare browser/search evidence."
+    },
+    {
+      "url": "https://www.planetminecraft.com/project/various-cathedrals/",
+      "status": 200,
+      "final_url": "https://www.planetminecraft.com/project/various-cathedrals/",
+      "redirects": [],
+      "server": "cloudflare",
+      "cache_control": "no-store, no-cache, must-revalidate",
+      "x_robots_tag": null,
+      "hsts": "max-age=15552000; includeSubDomains"
+    },
+    {
+      "url": "https://everfall-studios.com/about",
+      "status": 200,
+      "final_url": "https://everfall-studios.com/about",
+      "redirects": [],
+      "server": "nginx/1.22.1",
+      "cache_control": "no-cache",
+      "x_robots_tag": null,
+      "hsts": null
+    },
+    {
+      "url": "https://everfall-studios.com/work",
+      "status": 200,
+      "final_url": "https://everfall-studios.com/work",
+      "redirects": [],
+      "server": "nginx/1.22.1",
+      "cache_control": "no-cache",
+      "x_robots_tag": null,
+      "hsts": null
+    },
+    {
+      "url": "https://www.infinitybuildsmc.com/",
+      "status": 200,
+      "final_url": "https://www.infinitybuildsmc.com/",
+      "redirects": [],
+      "server": "GitHub.com",
+      "cache_control": "max-age=600",
+      "x_robots_tag": null,
+      "hsts": "max-age=31556952"
+    },
+    {
+      "url": "https://x.com/Magik_builds",
+      "status": 200,
+      "final_url": "https://x.com/Magik_builds",
+      "redirects": [],
+      "server": "cloudflare envoy",
+      "cache_control": "no-cache, no-store, max-age=0",
+      "x_robots_tag": null,
+      "hsts": "max-age=631138519; includeSubdomains"
+    },
+    {
+      "url": "https://www.planetminecraft.com/project/athion-builder-showcase---dampu/",
+      "status": 403,
+      "redirects": [],
+      "error": "HTTP Error 403: Forbidden",
+      "interpretation": "Automated access failure is not proof of a broken link; compare browser/search evidence."
+    },
+    {
+      "url": "https://www.athion.net/athion-bt/projects/greek-lobby.html",
+      "status": 200,
+      "final_url": "https://www.athion.net/athion-bt/projects/greek-lobby.html",
+      "redirects": [],
+      "server": "nginx/1.31.10",
+      "cache_control": null,
+      "x_robots_tag": null,
+      "hsts": null
+    },
+    {
+      "url": "https://www.athion.net/community/articles/?page=3",
+      "status": 200,
+      "final_url": "https://www.athion.net/community/articles/?page=3",
+      "redirects": [],
+      "server": "nginx/1.31.10",
+      "cache_control": "private, max-age=0",
+      "x_robots_tag": null,
+      "hsts": null
+    },
+    {
+      "url": "https://x.com/grzemilia",
+      "status": 200,
+      "final_url": "https://x.com/grzemilia",
+      "redirects": [],
+      "server": "cloudflare envoy",
+      "cache_control": "no-cache, no-store, max-age=0",
+      "x_robots_tag": null,
+      "hsts": "max-age=631138519; includeSubdomains"
+    },
+    {
+      "url": "https://donut-ish.neocities.org/about",
+      "status": 200,
+      "final_url": "https://donut-ish.neocities.org/about",
+      "redirects": [],
+      "server": "neocities",
+      "cache_control": null,
+      "x_robots_tag": null,
+      "hsts": "max-age=31536000; includeSubDomains; preload"
+    },
+    {
+      "url": "https://www.minecraft.net/en-us/article/water-and-sky",
+      "status": 200,
+      "final_url": "https://www.minecraft.net/en-us/article/water-and-sky",
+      "redirects": [],
+      "server": "Apache",
+      "cache_control": "max-age=90, s-maxage=300",
+      "x_robots_tag": null,
+      "hsts": "max-age=7884000 ; includeSubDomains"
+    },
+    {
+      "url": "https://www.minecraft.net/en-us/article/temple-trees",
+      "status": 200,
+      "final_url": "https://www.minecraft.net/en-us/article/temple-trees",
+      "redirects": [],
+      "server": "Apache",
+      "cache_control": "max-age=90, s-maxage=300",
+      "x_robots_tag": null,
+      "hsts": "max-age=7884000 ; includeSubDomains"
+    }
+  ]
+}

@@ -23,15 +23,17 @@
       "lakeshore5",
       "creeper5777"
     ],
-    "verificationNeeded": "No new unsupported claims. Specific awards, client credits and production tools need published evidence.",
+    "verificationNeeded": "Source-backed biographies and case studies are implemented. See reports/authority-owner-review.csv for remaining credentials and attribution gaps.",
     "internalLinks": [
       "portfolio.html#immersive-worlds",
       "portfolio.html#organics",
       "builders.html",
-      "contact.html"
+      "contact.html",
+      "services.html",
+      "projects/kolanii-project.html"
     ],
     "imageOpportunity": "Authored subject and viewpoint descriptions on original image URLs; responsive derivatives and image sitemap preserved.",
-    "cannibalization": "Keep generic team-work searches on portfolio.html and commission intent on contact.html; this page owns professional Minecraft build team."
+    "cannibalization": "Keep generic team-work searches on portfolio.html and general commission intent on services/commissions.html; this page owns professional Minecraft build team."
   },
   {
     "url": "portfolio.html",
@@ -55,27 +57,27 @@
     "h1": "Portfolio",
     "entities": [
       "Mythos Creations",
-      "Kolanii Project",
+      "Kolanii Farlands Build",
       "Yuanhua Pagoda",
       "Skull Castle",
       "Le-Duc Chateau",
       "Christmas 2231",
-      "CMA Palace",
+      "CMA NFT World",
       "Solitary Cathedral",
       "Loriostrond",
-      "FutureX Station",
-      "Gothic Castle",
-      "Aurelios: The Lost City",
+      "FutureX",
+      "Blackmere Castle",
+      "Aurelios",
       "Xenos Castle",
-      "Palais Lumiere",
+      "Palais Lumière",
       "SkuxxVerse",
-      "Dragon Point",
+      "Dragon Point Castle",
       "Gothic Cave System",
       "Evergreen",
       "Sci-Fi Island",
       "Twilight Temple",
       "Sci-Fi Spawn",
-      "Desert Palace",
+      "Zahira Desert",
       "Adventus Mortis",
       "Monkey",
       "Jungle Build",
@@ -90,16 +92,16 @@
       "Anime Pose",
       "Anime Pose II",
       "Anime Pose III",
-      "Woman Organic",
+      "Helen of Troy",
       "Gothic Cathedral",
       "Cathedral Interior",
       "Garden Gate",
-      "Space Cinematic",
-      "Front SS",
+      "Heliox Station",
+      "Sunset Isle",
       "Forgotten Shrine",
       "Deserted Tropics",
       "Forgotten City",
-      "Cyber City",
+      "Cyberpunk Skyline",
       "Sci-Fi Citadel",
       "Jungle Metropolis",
       "Light Tower",
@@ -107,15 +109,15 @@
       "Space Collab",
       "Haunted Manor",
       "Star Destroyer",
-      "Tree Temple",
+      "Sequoia",
       "Tropical Island",
       "Island Paradise",
       "Island Scene",
-      "Cave III",
-      "World City",
-      "Bone Immersive"
+      "Cave Cathedral B",
+      "Hydro",
+      "Orc City"
     ],
-    "verificationNeeded": "No new unsupported claims. Specific awards, client credits and production tools need published evidence.",
+    "verificationNeeded": "Source-backed biographies and case studies are implemented. See reports/authority-owner-review.csv for remaining credentials and attribution gaps.",
     "internalLinks": [
       "portfolio.html#immersive-worlds",
       "portfolio.html#organics",
@@ -123,7 +125,7 @@
       "contact.html"
     ],
     "imageOpportunity": "Authored subject and viewpoint descriptions on original image URLs; responsive derivatives and image sitemap preserved.",
-    "cannibalization": "Keep generic team-work searches on portfolio.html and commission intent on contact.html; this page owns Minecraft build portfolio."
+    "cannibalization": "Keep generic team-work searches on portfolio.html and general commission intent on services/commissions.html; this page owns Minecraft build portfolio."
   },
   {
     "url": "builders.html",
@@ -156,7 +158,7 @@
       "nitm",
       "donut_ish"
     ],
-    "verificationNeeded": "No new unsupported claims. Specific awards, client credits and production tools need published evidence.",
+    "verificationNeeded": "Source-backed biographies and case studies are implemented. See reports/authority-owner-review.csv for remaining credentials and attribution gaps.",
     "internalLinks": [
       "portfolio.html#immersive-worlds",
       "portfolio.html#organics",
@@ -164,7 +166,7 @@
       "contact.html"
     ],
     "imageOpportunity": "Authored subject and viewpoint descriptions on original image URLs; responsive derivatives and image sitemap preserved.",
-    "cannibalization": "Keep generic team-work searches on portfolio.html and commission intent on contact.html; this page owns Mythos Creations builders."
+    "cannibalization": "Keep generic team-work searches on portfolio.html and general commission intent on services/commissions.html; this page owns Mythos Creations builders."
   },
   {
     "url": "about.html",
@@ -174,14 +176,14 @@
       "Mythos Creations architecture",
       "Minecraft architectural design",
       "Minecraft creative studio",
-      "creeper5777 Architectural Designer"
+      "creeper5777 Architectural Lead"
     ],
     "longTail": [
       "Minecraft build team specializing in architecture",
       "who owns Mythos Creations"
     ],
     "title": "About Mythos Builds | Minecraft Architecture & Design",
-    "description": "Discover Mythos Creations, owned by lakeshore5, and its approach to Minecraft architecture with creeper5777, a published, award-winning Architectural Designer.",
+    "description": "Meet Mythos Creations: Minecraft architecture, terrain and sculpture, with credited studio work and the individual careers behind the team.",
     "h1": "About Us",
     "entities": [
       "Mythos Creations",
@@ -189,7 +191,7 @@
       "lakeshore5",
       "creeper5777"
     ],
-    "verificationNeeded": "No new unsupported claims. Specific awards, client credits and production tools need published evidence.",
+    "verificationNeeded": "Source-backed biographies and case studies are implemented. See reports/authority-owner-review.csv for remaining credentials and attribution gaps.",
     "internalLinks": [
       "portfolio.html#immersive-worlds",
       "portfolio.html#organics",
@@ -197,12 +199,12 @@
       "contact.html"
     ],
     "imageOpportunity": "Authored subject and viewpoint descriptions on original image URLs; responsive derivatives and image sitemap preserved.",
-    "cannibalization": "Keep generic team-work searches on portfolio.html and commission intent on contact.html; this page owns about Mythos Builds."
+    "cannibalization": "Keep generic team-work searches on portfolio.html and general commission intent on services/commissions.html; this page owns about Mythos Builds."
   },
   {
     "url": "contact.html",
-    "intent": "transactional: inquire about a commission",
-    "primary": "Minecraft build commissions",
+    "intent": "conversion: commission inquiry",
+    "primary": "contact Mythos Creations",
     "secondary": [
       "Minecraft builders for hire",
       "custom Minecraft builds",
@@ -230,7 +232,7 @@
       "contact.html"
     ],
     "imageOpportunity": "Authored subject and viewpoint descriptions on original image URLs; responsive derivatives and image sitemap preserved.",
-    "cannibalization": "Keep generic team-work searches on portfolio.html and commission intent on contact.html; this page owns Minecraft build commissions."
+    "cannibalization": "Service scope belongs on services/commissions.html; this page handles inquiries."
   },
   {
     "url": "builders/lakeshore5.html",
@@ -256,15 +258,23 @@
       "lakeshore5",
       "Mythos Creations"
     ],
-    "verificationNeeded": "No new unsupported claims. Specific awards, client credits and production tools need published evidence.",
-    "summary": "Owner of Mythos Creations (Mythos Builds). This Minecraft builder portfolio spans castles, palaces, custom terrain and science fiction worlds.",
+    "verificationNeeded": "See reports/authority-owner-review.csv for unverified career details; source register distinguishes first-person accounts from editorial coverage.",
+    "summary": "Owner of Mythos Creations and a professional Minecraft builder since 2016. His work spans architecture, terrain and sculpture, with a background in Athion portfolio reviews and the solo Loriostrond project that earned Grand Creator rank.",
     "internalLinks": [
       "portfolio.html",
       "builders.html",
-      "contact.html"
+      "contact.html",
+      "projects/kolanii-project.html",
+      "projects/loriostrond.html",
+      "projects/cma-palace.html",
+      "projects/aurelios-the-lost-city.html",
+      "projects/skull-castle.html",
+      "services/commissions.html",
+      "services/terrain-worldbuilding.html",
+      "services/architecture.html"
     ],
     "imageOpportunity": "Authored subject and viewpoint descriptions on original image URLs; responsive derivatives and image sitemap preserved.",
-    "cannibalization": "Keep generic team-work searches on portfolio.html and commission intent on contact.html; this page owns lakeshore5 Minecraft builder portfolio. lakeshore5.com remains the independent personal portfolio; this page describes work represented within Mythos. No copied personal-site prose."
+    "cannibalization": "Keep generic team-work searches on portfolio.html and general commission intent on services/commissions.html; this page owns lakeshore5 Minecraft builder portfolio. lakeshore5.com remains the independent personal portfolio; this page describes work represented within Mythos. No copied personal-site prose."
   },
   {
     "url": "builders/creeper5777.html",
@@ -283,21 +293,27 @@
       "creeper5777 Gothic architecture"
     ],
     "title": "creeper5777 | Minecraft Architecture Portfolio | Mythos",
-    "description": "Explore creeper5777’s Minecraft architecture portfolio: published, award-winning Architectural Designer and Architectural Lead at Mythos Creations.",
+    "description": "Meet creeper5777, Mythos Architectural Lead. Explore cathedral design, personal projects and credited collaborations, with sources and build galleries.",
     "h1": "creeper5777",
     "entities": [
       "creeper5777",
       "Mythos Creations"
     ],
-    "verificationNeeded": "No new unsupported claims. Specific awards, client credits and production tools need published evidence.",
-    "summary": "Published, award-winning Architectural Designer and Architectural Lead at Mythos Creations. Explore Gothic cathedrals, chateaux and detailed interiors.",
+    "verificationNeeded": "See reports/authority-owner-review.csv for unverified career details; source register distinguishes first-person accounts from editorial coverage.",
+    "summary": "Architectural Lead at Mythos Creations, with a Minecraft portfolio spanning cathedral design, palaces and science-fiction cities.",
     "internalLinks": [
       "portfolio.html",
       "builders.html",
-      "contact.html"
+      "contact.html",
+      "projects/kolanii-project.html",
+      "projects/solitary-cathedral.html",
+      "projects/cma-palace.html",
+      "projects/futurex-station.html",
+      "services/architecture.html",
+      "services/commissions.html"
     ],
     "imageOpportunity": "Authored subject and viewpoint descriptions on original image URLs; responsive derivatives and image sitemap preserved.",
-    "cannibalization": "Keep generic team-work searches on portfolio.html and commission intent on contact.html; this page owns creeper5777 Minecraft architecture portfolio."
+    "cannibalization": "Keep generic team-work searches on portfolio.html and general commission intent on services/commissions.html; this page owns creeper5777 Minecraft architecture portfolio."
   },
   {
     "url": "builders/lixjum.html",
@@ -324,15 +340,20 @@
       "Everfall Studios",
       "cashewnoot123"
     ],
-    "verificationNeeded": "No new unsupported claims. Specific awards, client credits and production tools need published evidence.",
-    "summary": "Lixjum’s Minecraft portfolio features Gothic castles, timber villages and fantasy towns. The gallery is shared with cashewnoot123.",
+    "verificationNeeded": "See reports/authority-owner-review.csv for unverified career details; source register distinguishes first-person accounts from editorial coverage.",
+    "summary": "Minecraft builder at Mythos Creations, represented here by a shared architectural collection with cashewnoot123.",
     "internalLinks": [
       "portfolio.html",
       "builders.html",
-      "contact.html"
+      "contact.html",
+      "projects/kolanii-project.html",
+      "projects/gothic-castle.html",
+      "projects/desert-palace.html",
+      "services/architecture.html",
+      "services/content-creators.html"
     ],
     "imageOpportunity": "Authored subject and viewpoint descriptions on original image URLs; responsive derivatives and image sitemap preserved.",
-    "cannibalization": "Keep generic team-work searches on portfolio.html and commission intent on contact.html; this page owns Lixjum Minecraft builder portfolio. Shared gallery is intentional: retain separate person identities, name both collaborators, link both profiles; project pages own project-name searches."
+    "cannibalization": "Keep generic team-work searches on portfolio.html and general commission intent on services/commissions.html; this page owns Lixjum Minecraft builder portfolio. Shared gallery is intentional: retain separate person identities, name both collaborators, link both profiles; project pages own project-name searches."
   },
   {
     "url": "builders/cashewnoot123.html",
@@ -359,15 +380,20 @@
       "Everfall Studios",
       "Lixjum"
     ],
-    "verificationNeeded": "No new unsupported claims. Specific awards, client credits and production tools need published evidence.",
-    "summary": "cashewnoot123’s Minecraft portfolio features desert palaces, domed towers and fantasy terrain. The gallery is shared with Lixjum.",
+    "verificationNeeded": "See reports/authority-owner-review.csv for unverified career details; source register distinguishes first-person accounts from editorial coverage.",
+    "summary": "Minecraft builder at Mythos Creations, with architectural work shared here with Lixjum and a wider portfolio at Everfall Studios.",
     "internalLinks": [
       "portfolio.html",
       "builders.html",
-      "contact.html"
+      "contact.html",
+      "projects/kolanii-project.html",
+      "projects/desert-palace.html",
+      "projects/gothic-castle.html",
+      "services/architecture.html",
+      "services/content-creators.html"
     ],
     "imageOpportunity": "Authored subject and viewpoint descriptions on original image URLs; responsive derivatives and image sitemap preserved.",
-    "cannibalization": "Keep generic team-work searches on portfolio.html and commission intent on contact.html; this page owns cashewnoot123 Minecraft builder portfolio. Shared gallery is intentional: retain separate person identities, name both collaborators, link both profiles; project pages own project-name searches."
+    "cannibalization": "Keep generic team-work searches on portfolio.html and general commission intent on services/commissions.html; this page owns cashewnoot123 Minecraft builder portfolio. Shared gallery is intentional: retain separate person identities, name both collaborators, link both profiles; project pages own project-name searches."
   },
   {
     "url": "builders/infinitybuilds.html",
@@ -392,15 +418,19 @@
       "InfinityBuilds",
       "Mythos Creations"
     ],
-    "verificationNeeded": "No new unsupported claims. Specific awards, client credits and production tools need published evidence.",
-    "summary": "InfinityBuilds’ Minecraft portfolio brings together animal sculptures, a jungle scene and a science fiction trench build.",
+    "verificationNeeded": "See reports/authority-owner-review.csv for unverified career details; source register distinguishes first-person accounts from editorial coverage.",
+    "summary": "Minecraft builder at Mythos Creations whose wider personal portfolio includes creature sculpture, character work and environmental assets.",
     "internalLinks": [
       "portfolio.html",
       "builders.html",
-      "contact.html"
+      "contact.html",
+      "projects/skull-castle.html",
+      "projects/kolanii-project.html",
+      "services/organic-sculpture.html",
+      "services/terrain-worldbuilding.html"
     ],
     "imageOpportunity": "Authored subject and viewpoint descriptions on original image URLs; responsive derivatives and image sitemap preserved.",
-    "cannibalization": "Keep generic team-work searches on portfolio.html and commission intent on contact.html; this page owns InfinityBuilds Minecraft builder portfolio."
+    "cannibalization": "Keep generic team-work searches on portfolio.html and general commission intent on services/commissions.html; this page owns InfinityBuilds Minecraft builder portfolio."
   },
   {
     "url": "builders/magik.html",
@@ -425,15 +455,17 @@
       "magik",
       "Mythos Creations"
     ],
-    "verificationNeeded": "No new unsupported claims. Specific awards, client credits and production tools need published evidence.",
-    "summary": "magik’s Minecraft voxel art portfolio features character sculptures, expressive portraits, fantasy creatures and a detailed garden gate.",
+    "verificationNeeded": "See reports/authority-owner-review.csv for unverified career details; source register distinguishes first-person accounts from editorial coverage.",
+    "summary": "Minecraft builder at Mythos Creations, with a portfolio centered on sculptural portraits, creatures and posed figures.",
     "internalLinks": [
       "portfolio.html",
       "builders.html",
-      "contact.html"
+      "contact.html",
+      "services/organic-sculpture.html",
+      "services/commissions.html"
     ],
     "imageOpportunity": "Authored subject and viewpoint descriptions on original image URLs; responsive derivatives and image sitemap preserved.",
-    "cannibalization": "Keep generic team-work searches on portfolio.html and commission intent on contact.html; this page owns magik Minecraft voxel art portfolio."
+    "cannibalization": "Keep generic team-work searches on portfolio.html and general commission intent on services/commissions.html; this page owns magik Minecraft voxel art portfolio."
   },
   {
     "url": "builders/jetblade3000.html",
@@ -458,15 +490,19 @@
       "Jetblade3000",
       "Mythos Creations"
     ],
-    "verificationNeeded": "No new unsupported claims. Specific awards, client credits and production tools need published evidence.",
-    "summary": "Jetblade3000’s Minecraft terrain portfolio explores jagged mountains, rocky canyons and a glowing alien landscape.",
+    "verificationNeeded": "See reports/authority-owner-review.csv for unverified career details; source register distinguishes first-person accounts from editorial coverage.",
+    "summary": "Minecraft builder at Mythos Creations, with terrain studies and documented contributions to collaborative builds.",
     "internalLinks": [
       "portfolio.html",
       "builders.html",
-      "contact.html"
+      "contact.html",
+      "projects/skull-castle.html",
+      "projects/kolanii-project.html",
+      "services/terrain-worldbuilding.html",
+      "services/commissions.html"
     ],
     "imageOpportunity": "Authored subject and viewpoint descriptions on original image URLs; responsive derivatives and image sitemap preserved.",
-    "cannibalization": "Keep generic team-work searches on portfolio.html and commission intent on contact.html; this page owns Jetblade3000 Minecraft terrain portfolio."
+    "cannibalization": "Keep generic team-work searches on portfolio.html and general commission intent on services/commissions.html; this page owns Jetblade3000 Minecraft terrain portfolio."
   },
   {
     "url": "builders/dampu.html",
@@ -491,15 +527,17 @@
       "Dampu",
       "Mythos Creations"
     ],
-    "verificationNeeded": "No new unsupported claims. Specific awards, client credits and production tools need published evidence.",
-    "summary": "Dampu’s Minecraft architecture portfolio shows Athion’s cylindrical palace towers, turquoise domes and dramatic red cliffs.",
+    "verificationNeeded": "See reports/authority-owner-review.csv for unverified career details; source register distinguishes first-person accounts from editorial coverage.",
+    "summary": "Minecraft builder at Mythos Creations with published Athion build-team and community experience.",
     "internalLinks": [
       "portfolio.html",
       "builders.html",
-      "contact.html"
+      "contact.html",
+      "services/architecture.html",
+      "services/minecraft-servers.html"
     ],
     "imageOpportunity": "Authored subject and viewpoint descriptions on original image URLs; responsive derivatives and image sitemap preserved.",
-    "cannibalization": "Keep generic team-work searches on portfolio.html and commission intent on contact.html; this page owns Dampu Minecraft architecture portfolio."
+    "cannibalization": "Keep generic team-work searches on portfolio.html and general commission intent on services/commissions.html; this page owns Dampu Minecraft architecture portfolio."
   },
   {
     "url": "builders/nitm.html",
@@ -524,15 +562,18 @@
       "nitm",
       "Mythos Creations"
     ],
-    "verificationNeeded": "No new unsupported claims. Specific awards, client credits and production tools need published evidence.",
-    "summary": "nitm’s Minecraft landscape portfolio pairs a sunlit hilltop tower and grassy valley with a train crossing a misty forest.",
+    "verificationNeeded": "See reports/authority-owner-review.csv for unverified career details; source register distinguishes first-person accounts from editorial coverage.",
+    "summary": "Minecraft builder at Mythos Creations, with landscape scenes focused on atmosphere and a credited role in the Kolanii collaboration.",
     "internalLinks": [
       "portfolio.html",
       "builders.html",
-      "contact.html"
+      "contact.html",
+      "projects/kolanii-project.html",
+      "services/terrain-worldbuilding.html",
+      "services/content-creators.html"
     ],
     "imageOpportunity": "Authored subject and viewpoint descriptions on original image URLs; responsive derivatives and image sitemap preserved.",
-    "cannibalization": "Keep generic team-work searches on portfolio.html and commission intent on contact.html; this page owns nitm Minecraft landscape portfolio."
+    "cannibalization": "Keep generic team-work searches on portfolio.html and general commission intent on services/commissions.html; this page owns nitm Minecraft landscape portfolio."
   },
   {
     "url": "builders/donut_ish.html",
@@ -558,43 +599,63 @@
       "donut_ish",
       "Mythos Creations"
     ],
-    "verificationNeeded": "No new unsupported claims. Specific awards, client credits and production tools need published evidence.",
-    "summary": "donut_ish’s Minecraft portfolio explores cavern cities, futuristic islands, forest settlements and spacecraft through detailed atmospheric renders.",
+    "verificationNeeded": "See reports/authority-owner-review.csv for unverified career details; source register distinguishes first-person accounts from editorial coverage.",
+    "summary": "Minecraft builder at Mythos Creations whose independent work has been featured by Minecraft.net.",
     "internalLinks": [
       "portfolio.html",
       "builders.html",
-      "contact.html"
+      "contact.html",
+      "projects/gothic-cave-system.html",
+      "projects/evergreen.html",
+      "services/terrain-worldbuilding.html",
+      "services/minecraft-servers.html"
     ],
     "imageOpportunity": "Authored subject and viewpoint descriptions on original image URLs; responsive derivatives and image sitemap preserved.",
-    "cannibalization": "Keep generic team-work searches on portfolio.html and commission intent on contact.html; this page owns donut_ish Minecraft builder portfolio."
+    "cannibalization": "Keep generic team-work searches on portfolio.html and general commission intent on services/commissions.html; this page owns donut_ish Minecraft builder portfolio."
   },
   {
     "url": "projects/kolanii-project.html",
-    "intent": "visual research: Kolanii Project",
-    "primary": "Kolanii Project Minecraft build",
+    "intent": "visual research: Kolanii Farlands Build",
+    "primary": "Kolanii Farlands Build Minecraft build",
     "secondary": [
       "Minecraft fantasy castle",
       "Minecraft ornate architecture",
       "Minecraft cinematic castle renders"
     ],
     "longTail": [
-      "Kolanii Project Minecraft gallery",
+      "Kolanii Farlands Build Minecraft gallery",
       "Minecraft fantasy castle inspiration"
     ],
-    "title": "Kolanii Project | Minecraft Ornate Castle | Mythos",
+    "title": "Kolanii Farlands Build | Minecraft Ornate Castle | Mythos",
     "description": "An ornate Minecraft castle with clustered towers, terraced facades and landscaped approaches, shown in daylight and illuminated dusk views. View the 10-image gallery.",
-    "h1": "Kolanii Project",
+    "h1": "Kolanii Farlands Build",
     "entities": [
-      "Kolanii Project",
-      "Mythos Creations"
+      "Kolanii Farlands Build",
+      "Mythos Creations",
+      "lakeshore5",
+      "creeper5777",
+      "cashewnoot123",
+      "Lixjum",
+      "Jetblade3000",
+      "nitm",
+      "InfinityBuilds"
     ],
-    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery.",
+    "verificationNeeded": "Production attribution and evidence in data/authority-content.json; unpublished details held for review.",
     "summary": "An ornate Minecraft castle with clustered towers, terraced facades and landscaped approaches, shown in daylight and illuminated dusk views.",
     "internalLinks": [
-      "portfolio.html"
+      "portfolio.html",
+      "builders/lakeshore5.html",
+      "builders/creeper5777.html",
+      "builders/cashewnoot123.html",
+      "builders/lixjum.html",
+      "builders/jetblade3000.html",
+      "builders/nitm.html",
+      "builders/infinitybuilds.html",
+      "services/content-creators.html",
+      "services/architecture.html"
     ],
     "imageOpportunity": "Authored subject and viewpoint descriptions on original image URLs; responsive derivatives and image sitemap preserved.",
-    "cannibalization": "Keep generic team-work searches on portfolio.html and commission intent on contact.html; this page owns Kolanii Project Minecraft build."
+    "cannibalization": "Keep generic team-work searches on portfolio.html and general commission intent on services/commissions.html; this page owns Kolanii Farlands Build Minecraft build."
   },
   {
     "url": "projects/yuanhua-pagoda.html",
@@ -617,14 +678,16 @@
       "Mythos Creations",
       "lakeshore5"
     ],
-    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery.",
+    "verificationNeeded": "Production attribution and evidence in data/authority-content.json; unpublished details held for review.",
     "summary": "A Minecraft pagoda with layered red roofs, wooded cliffs, lantern lined village lanes and candlelit interiors.",
     "internalLinks": [
       "portfolio.html",
-      "builders/lakeshore5.html"
+      "builders/lakeshore5.html",
+      "services/architecture.html",
+      "services/organic-sculpture.html"
     ],
     "imageOpportunity": "Authored subject and viewpoint descriptions on original image URLs; responsive derivatives and image sitemap preserved.",
-    "cannibalization": "Keep generic team-work searches on portfolio.html and commission intent on contact.html; this page owns Yuanhua Pagoda Minecraft build."
+    "cannibalization": "Keep generic team-work searches on portfolio.html and general commission intent on services/commissions.html; this page owns Yuanhua Pagoda Minecraft build."
   },
   {
     "url": "projects/skull-castle.html",
@@ -645,16 +708,22 @@
     "entities": [
       "Skull Castle",
       "Mythos Creations",
-      "lakeshore5"
+      "lakeshore5",
+      "InfinityBuilds",
+      "Jetblade3000"
     ],
-    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery.",
+    "verificationNeeded": "Production attribution and evidence in data/authority-content.json; unpublished details held for review.",
     "summary": "A Minecraft mountain fortress with skull motifs, dark stone towers, wooded slopes and winding garden paths.",
     "internalLinks": [
       "portfolio.html",
-      "builders/lakeshore5.html"
+      "builders/lakeshore5.html",
+      "builders/infinitybuilds.html",
+      "builders/jetblade3000.html",
+      "services/architecture.html",
+      "services/organic-sculpture.html"
     ],
     "imageOpportunity": "Authored subject and viewpoint descriptions on original image URLs; responsive derivatives and image sitemap preserved.",
-    "cannibalization": "Keep generic team-work searches on portfolio.html and commission intent on contact.html; this page owns Skull Castle Minecraft build."
+    "cannibalization": "Keep generic team-work searches on portfolio.html and general commission intent on services/commissions.html; this page owns Skull Castle Minecraft build."
   },
   {
     "url": "projects/le-duc-chateau.html",
@@ -684,7 +753,7 @@
       "builders/creeper5777.html"
     ],
     "imageOpportunity": "Authored subject and viewpoint descriptions on original image URLs; responsive derivatives and image sitemap preserved.",
-    "cannibalization": "Keep generic team-work searches on portfolio.html and commission intent on contact.html; this page owns Le-Duc Chateau Minecraft build."
+    "cannibalization": "Keep generic team-work searches on portfolio.html and general commission intent on services/commissions.html; this page owns Le-Duc Chateau Minecraft build."
   },
   {
     "url": "projects/christmas-2231.html",
@@ -714,37 +783,41 @@
       "builders/lakeshore5.html"
     ],
     "imageOpportunity": "Authored subject and viewpoint descriptions on original image URLs; responsive derivatives and image sitemap preserved.",
-    "cannibalization": "Keep generic team-work searches on portfolio.html and commission intent on contact.html; this page owns Christmas 2231 Minecraft build."
+    "cannibalization": "Keep generic team-work searches on portfolio.html and general commission intent on services/commissions.html; this page owns Christmas 2231 Minecraft build."
   },
   {
     "url": "projects/cma-palace.html",
-    "intent": "visual research: CMA Palace",
-    "primary": "CMA Palace Minecraft build",
+    "intent": "visual research: CMA NFT World",
+    "primary": "CMA NFT World Minecraft build",
     "secondary": [
       "Minecraft palace build",
       "Minecraft mountain landscape",
       "Minecraft village design"
     ],
     "longTail": [
-      "CMA Palace Minecraft gallery",
+      "CMA NFT World Minecraft gallery",
       "Minecraft palace build inspiration"
     ],
-    "title": "CMA Palace | Minecraft Palace & Mountain Landscape",
+    "title": "CMA NFT World | Minecraft Palace & Mountain Landscape",
     "description": "Tiered Minecraft palace roofs overlook forested valleys, waterfalls, lakes and a village linked by bridges and stairways. View the 11-image gallery.",
-    "h1": "CMA Palace",
+    "h1": "CMA NFT World",
     "entities": [
-      "CMA Palace",
+      "CMA NFT World",
       "Mythos Creations",
-      "lakeshore5"
+      "lakeshore5",
+      "creeper5777"
     ],
-    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery.",
+    "verificationNeeded": "Production attribution and evidence in data/authority-content.json; unpublished details held for review.",
     "summary": "Tiered Minecraft palace roofs overlook forested valleys, waterfalls, lakes and a village linked by bridges and stairways.",
     "internalLinks": [
       "portfolio.html",
-      "builders/lakeshore5.html"
+      "builders/lakeshore5.html",
+      "builders/creeper5777.html",
+      "services/minecraft-servers.html",
+      "services/terrain-worldbuilding.html"
     ],
     "imageOpportunity": "Authored subject and viewpoint descriptions on original image URLs; responsive derivatives and image sitemap preserved.",
-    "cannibalization": "Keep generic team-work searches on portfolio.html and commission intent on contact.html; this page owns CMA Palace Minecraft build."
+    "cannibalization": "Keep generic team-work searches on portfolio.html and general commission intent on services/commissions.html; this page owns CMA NFT World Minecraft build."
   },
   {
     "url": "projects/solitary-cathedral.html",
@@ -765,16 +838,19 @@
     "entities": [
       "Solitary Cathedral",
       "Mythos Creations",
-      "creeper5777"
+      "creeper5777",
+      "lakeshore5"
     ],
-    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery.",
+    "verificationNeeded": "Production attribution and evidence in data/authority-content.json; unpublished details held for review.",
     "summary": "An intricate Minecraft Gothic cathedral with clustered spires, pointed arches and a vaulted interior, presented in cavern and daylight views.",
     "internalLinks": [
       "portfolio.html",
-      "builders/creeper5777.html"
+      "builders/creeper5777.html",
+      "builders/lakeshore5.html",
+      "services/architecture.html"
     ],
     "imageOpportunity": "Authored subject and viewpoint descriptions on original image URLs; responsive derivatives and image sitemap preserved.",
-    "cannibalization": "Keep generic team-work searches on portfolio.html and commission intent on contact.html; this page owns Solitary Cathedral Minecraft build."
+    "cannibalization": "Keep generic team-work searches on portfolio.html and general commission intent on services/commissions.html; this page owns Solitary Cathedral Minecraft build."
   },
   {
     "url": "projects/loriostrond.html",
@@ -797,106 +873,115 @@
       "Mythos Creations",
       "lakeshore5"
     ],
-    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery.",
+    "verificationNeeded": "Production attribution and evidence in data/authority-content.json; unpublished details held for review.",
     "summary": "A golden roofed Minecraft palace beside mountain lakes, with rocky gardens, pine forests and detailed stone archways.",
     "internalLinks": [
       "portfolio.html",
-      "builders/lakeshore5.html"
+      "builders/lakeshore5.html",
+      "services/terrain-worldbuilding.html",
+      "services/architecture.html"
     ],
     "imageOpportunity": "Authored subject and viewpoint descriptions on original image URLs; responsive derivatives and image sitemap preserved.",
-    "cannibalization": "Keep generic team-work searches on portfolio.html and commission intent on contact.html; this page owns Loriostrond Minecraft build."
+    "cannibalization": "Keep generic team-work searches on portfolio.html and general commission intent on services/commissions.html; this page owns Loriostrond Minecraft build."
   },
   {
     "url": "projects/futurex-station.html",
-    "intent": "visual research: FutureX Station",
-    "primary": "FutureX Station Minecraft build",
+    "intent": "visual research: FutureX",
+    "primary": "FutureX Minecraft build",
     "secondary": [
       "Minecraft futuristic city",
       "Minecraft space station",
       "Minecraft science fiction architecture"
     ],
     "longTail": [
-      "FutureX Station Minecraft gallery",
+      "FutureX Minecraft gallery",
       "Minecraft futuristic city inspiration"
     ],
-    "title": "FutureX Station | Minecraft Sci-Fi City & Space Islands",
+    "title": "FutureX | Minecraft Sci-Fi City & Space Islands",
     "description": "A Minecraft science fiction environment of geometric towers, isolated bastions and rounded laboratories across rocky space islands. View the 8-image gallery.",
-    "h1": "FutureX Station",
+    "h1": "FutureX",
     "entities": [
-      "FutureX Station",
+      "FutureX",
       "Mythos Creations",
-      "lakeshore5"
+      "lakeshore5",
+      "creeper5777"
     ],
-    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery.",
+    "verificationNeeded": "Production attribution and evidence in data/authority-content.json; unpublished details held for review.",
     "summary": "A Minecraft science fiction environment of geometric towers, isolated bastions and rounded laboratories across rocky space islands.",
     "internalLinks": [
       "portfolio.html",
-      "builders/lakeshore5.html"
+      "builders/lakeshore5.html",
+      "builders/creeper5777.html",
+      "services/minecraft-servers.html",
+      "services/terrain-worldbuilding.html"
     ],
     "imageOpportunity": "Authored subject and viewpoint descriptions on original image URLs; responsive derivatives and image sitemap preserved.",
-    "cannibalization": "Keep generic team-work searches on portfolio.html and commission intent on contact.html; this page owns FutureX Station Minecraft build."
+    "cannibalization": "Keep generic team-work searches on portfolio.html and general commission intent on services/commissions.html; this page owns FutureX Minecraft build."
   },
   {
     "url": "projects/gothic-castle.html",
-    "intent": "visual research: Gothic Castle",
-    "primary": "Gothic Castle Minecraft build",
+    "intent": "visual research: Blackmere Castle",
+    "primary": "Blackmere Castle Minecraft build",
     "secondary": [
       "Minecraft Gothic architecture",
       "Minecraft castle build",
       "Minecraft medieval fantasy town"
     ],
     "longTail": [
-      "Gothic Castle Minecraft gallery",
+      "Blackmere Castle Minecraft gallery",
       "Minecraft Gothic architecture inspiration"
     ],
-    "title": "Gothic Castle & Town | Minecraft Portfolio — Mythos",
+    "title": "Blackmere Castle & Town | Minecraft Portfolio — Mythos",
     "description": "A Minecraft Gothic castle above timber houses, with elevated stone bridges, garden paths and a cobbled town square. Browse 5 views of this build.",
-    "h1": "Gothic Castle",
+    "h1": "Blackmere Castle",
     "entities": [
-      "Gothic Castle",
+      "Blackmere Castle",
       "Mythos Creations",
       "Lixjum",
       "cashewnoot123"
     ],
-    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery.",
+    "verificationNeeded": "Production attribution and evidence in data/authority-content.json; unpublished details held for review.",
     "summary": "A Minecraft Gothic castle above timber houses, with elevated stone bridges, garden paths and a cobbled town square.",
     "internalLinks": [
       "portfolio.html",
       "builders/lixjum.html",
-      "builders/cashewnoot123.html"
+      "builders/cashewnoot123.html",
+      "services/architecture.html"
     ],
     "imageOpportunity": "Authored subject and viewpoint descriptions on original image URLs; responsive derivatives and image sitemap preserved.",
-    "cannibalization": "Keep generic team-work searches on portfolio.html and commission intent on contact.html; this page owns Gothic Castle Minecraft build."
+    "cannibalization": "Keep generic team-work searches on portfolio.html and general commission intent on services/commissions.html; this page owns Blackmere Castle Minecraft build."
   },
   {
     "url": "projects/aurelios-the-lost-city.html",
-    "intent": "visual research: Aurelios: The Lost City",
-    "primary": "Aurelios: The Lost City Minecraft build",
+    "intent": "visual research: Aurelios",
+    "primary": "Aurelios Minecraft build",
     "secondary": [
       "Minecraft underwater city",
       "Minecraft submerged ruins",
       "Minecraft underwater environment"
     ],
     "longTail": [
-      "Aurelios: The Lost City Minecraft gallery",
+      "Aurelios Minecraft gallery",
       "Minecraft underwater city inspiration"
     ],
-    "title": "Aurelios: The Lost City | Minecraft Underwater City",
+    "title": "Aurelios | Minecraft Underwater City",
     "description": "A submerged Minecraft city with stone towers, ruined gateways, sea plants and illuminated interiors across rugged underwater terrain. View the 8-image gallery.",
-    "h1": "Aurelios: The Lost City",
+    "h1": "Aurelios",
     "entities": [
-      "Aurelios: The Lost City",
+      "Aurelios",
       "Mythos Creations",
       "lakeshore5"
     ],
-    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery.",
+    "verificationNeeded": "Production attribution and evidence in data/authority-content.json; unpublished details held for review.",
     "summary": "A submerged Minecraft city with stone towers, ruined gateways, sea plants and illuminated interiors across rugged underwater terrain.",
     "internalLinks": [
       "portfolio.html",
-      "builders/lakeshore5.html"
+      "builders/lakeshore5.html",
+      "services/terrain-worldbuilding.html",
+      "services/architecture.html"
     ],
     "imageOpportunity": "Authored subject and viewpoint descriptions on original image URLs; responsive derivatives and image sitemap preserved.",
-    "cannibalization": "Keep generic team-work searches on portfolio.html and commission intent on contact.html; this page owns Aurelios: The Lost City Minecraft build."
+    "cannibalization": "Keep generic team-work searches on portfolio.html and general commission intent on services/commissions.html; this page owns Aurelios Minecraft build."
   },
   {
     "url": "projects/xenos-castle.html",
@@ -926,26 +1011,26 @@
       "builders/lakeshore5.html"
     ],
     "imageOpportunity": "Authored subject and viewpoint descriptions on original image URLs; responsive derivatives and image sitemap preserved.",
-    "cannibalization": "Keep generic team-work searches on portfolio.html and commission intent on contact.html; this page owns Xenos Castle Minecraft build."
+    "cannibalization": "Keep generic team-work searches on portfolio.html and general commission intent on services/commissions.html; this page owns Xenos Castle Minecraft build."
   },
   {
     "url": "projects/palais-lumiere.html",
-    "intent": "visual research: Palais Lumiere",
-    "primary": "Palais Lumiere Minecraft build",
+    "intent": "visual research: Palais Lumière",
+    "primary": "Palais Lumière Minecraft build",
     "secondary": [
       "Minecraft classical palace",
       "Minecraft formal gardens",
       "Minecraft palace architecture"
     ],
     "longTail": [
-      "Palais Lumiere Minecraft gallery",
+      "Palais Lumière Minecraft gallery",
       "Minecraft classical palace inspiration"
     ],
-    "title": "Palais Lumiere | Minecraft Palace & Formal Gardens",
+    "title": "Palais Lumière | Minecraft Palace & Formal Gardens",
     "description": "A Minecraft palace with an ornate symmetrical facade, columned wings, geometric gardens, fountains and balustraded terraces. View the 6-image gallery.",
-    "h1": "Palais Lumiere",
+    "h1": "Palais Lumière",
     "entities": [
-      "Palais Lumiere",
+      "Palais Lumière",
       "Mythos Creations",
       "lakeshore5"
     ],
@@ -956,7 +1041,7 @@
       "builders/lakeshore5.html"
     ],
     "imageOpportunity": "Authored subject and viewpoint descriptions on original image URLs; responsive derivatives and image sitemap preserved.",
-    "cannibalization": "Keep generic team-work searches on portfolio.html and commission intent on contact.html; this page owns Palais Lumiere Minecraft build."
+    "cannibalization": "Keep generic team-work searches on portfolio.html and general commission intent on services/commissions.html; this page owns Palais Lumière Minecraft build."
   },
   {
     "url": "projects/skuxxverse.html",
@@ -986,26 +1071,26 @@
       "builders/lakeshore5.html"
     ],
     "imageOpportunity": "Authored subject and viewpoint descriptions on original image URLs; responsive derivatives and image sitemap preserved.",
-    "cannibalization": "Keep generic team-work searches on portfolio.html and commission intent on contact.html; this page owns SkuxxVerse Minecraft build."
+    "cannibalization": "Keep generic team-work searches on portfolio.html and general commission intent on services/commissions.html; this page owns SkuxxVerse Minecraft build."
   },
   {
     "url": "projects/dragon-point.html",
-    "intent": "visual research: Dragon Point",
-    "primary": "Dragon Point Minecraft build",
+    "intent": "visual research: Dragon Point Castle",
+    "primary": "Dragon Point Castle Minecraft build",
     "secondary": [
       "Minecraft dragon sculpture",
       "Minecraft snow castle",
       "Minecraft winter landscape"
     ],
     "longTail": [
-      "Dragon Point Minecraft gallery",
+      "Dragon Point Castle Minecraft gallery",
       "Minecraft dragon sculpture inspiration"
     ],
-    "title": "Dragon Point | Minecraft Dragon & Snow Castle | Mythos",
+    "title": "Dragon Point Castle | Minecraft Dragon & Snow Castle | Mythos",
     "description": "A winged Minecraft dragon clings to a castle above snowy hills, stone steps and a timber village. Explore 5 renders and screenshots in the Mythos portfolio.",
-    "h1": "Dragon Point",
+    "h1": "Dragon Point Castle",
     "entities": [
-      "Dragon Point",
+      "Dragon Point Castle",
       "Mythos Creations",
       "lakeshore5"
     ],
@@ -1016,7 +1101,7 @@
       "builders/lakeshore5.html"
     ],
     "imageOpportunity": "Authored subject and viewpoint descriptions on original image URLs; responsive derivatives and image sitemap preserved.",
-    "cannibalization": "Keep generic team-work searches on portfolio.html and commission intent on contact.html; this page owns Dragon Point Minecraft build."
+    "cannibalization": "Keep generic team-work searches on portfolio.html and general commission intent on services/commissions.html; this page owns Dragon Point Castle Minecraft build."
   },
   {
     "url": "projects/gothic-cave-system.html",
@@ -1046,7 +1131,7 @@
       "builders/donut_ish.html"
     ],
     "imageOpportunity": "Authored subject and viewpoint descriptions on original image URLs; responsive derivatives and image sitemap preserved.",
-    "cannibalization": "Keep generic team-work searches on portfolio.html and commission intent on contact.html; this page owns Gothic Cave System Minecraft build."
+    "cannibalization": "Keep generic team-work searches on portfolio.html and general commission intent on services/commissions.html; this page owns Gothic Cave System Minecraft build."
   },
   {
     "url": "projects/evergreen.html",
@@ -1076,38 +1161,2067 @@
       "builders/donut_ish.html"
     ],
     "imageOpportunity": "Authored subject and viewpoint descriptions on original image URLs; responsive derivatives and image sitemap preserved.",
-    "cannibalization": "Keep generic team-work searches on portfolio.html and commission intent on contact.html; this page owns Evergreen Minecraft build."
+    "cannibalization": "Keep generic team-work searches on portfolio.html and general commission intent on services/commissions.html; this page owns Evergreen Minecraft build."
   },
   {
     "url": "projects/desert-palace.html",
-    "intent": "visual research: Desert Palace",
-    "primary": "Desert Palace Minecraft build",
+    "intent": "visual research: Zahira Desert",
+    "primary": "Zahira Desert Minecraft build",
     "secondary": [
       "Minecraft desert palace",
       "Minecraft oasis architecture",
       "Minecraft domed towers"
     ],
     "longTail": [
-      "Desert Palace Minecraft gallery",
+      "Zahira Desert Minecraft gallery",
       "Minecraft desert palace inspiration"
     ],
-    "title": "Desert Palace & Oasis | Minecraft Portfolio — Mythos",
+    "title": "Zahira Desert & Oasis | Minecraft Portfolio — Mythos",
     "description": "A Minecraft desert palace with turquoise domes, palm lined streets, reflective pools and towers set among dramatic rock formations. View the 7-image gallery.",
-    "h1": "Desert Palace",
+    "h1": "Zahira Desert",
     "entities": [
-      "Desert Palace",
+      "Zahira Desert",
       "Mythos Creations",
       "Lixjum",
       "cashewnoot123"
     ],
-    "verificationNeeded": "Client identity, production tools, historical period, gameplay functionality and sole authorship are not established by imagery.",
+    "verificationNeeded": "Production attribution and evidence in data/authority-content.json; unpublished details held for review.",
     "summary": "A Minecraft desert palace with turquoise domes, palm lined streets, reflective pools and towers set among dramatic rock formations.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/lixjum.html",
+      "builders/cashewnoot123.html",
+      "services/architecture.html"
+    ],
+    "imageOpportunity": "Authored subject and viewpoint descriptions on original image URLs; responsive derivatives and image sitemap preserved.",
+    "cannibalization": "Keep generic team-work searches on portfolio.html and general commission intent on services/commissions.html; this page owns Zahira Desert Minecraft build."
+  },
+  {
+    "url": "services/commissions.html",
+    "intent": "commercial research: Custom Minecraft Build Commissions",
+    "primary": "Custom Minecraft Build Commissions",
+    "secondary": [
+      "Mythos Custom Minecraft Build Commissions",
+      "Minecraft build studio services",
+      "custom Minecraft environments"
+    ],
+    "longTail": [
+      "Custom Minecraft Build Commissions portfolio",
+      "Custom Minecraft Build Commissions commission brief"
+    ],
+    "title": "Custom Minecraft Build Commissions | Mythos",
+    "description": "Commission a Minecraft setting around your own brief, from a single architectural centerpiece to a connected world. See relevant work and discuss your project with Mythos Creations.",
+    "h1": "Custom Minecraft Build Commissions",
+    "entities": [
+      "Mythos Creations",
+      "lakeshore5",
+      "creeper5777"
+    ],
+    "verificationNeeded": "Scope agreed per inquiry; no prices, turnaround guarantees, Marketplace partnership or software development promised.",
+    "internalLinks": [
+      "contact.html",
+      "projects/kolanii-project.html",
+      "projects/yuanhua-pagoda.html",
+      "projects/cma-palace.html"
+    ],
+    "imageOpportunity": "Relevant case studies retain original artwork and responsive galleries.",
+    "cannibalization": "Owns this service intent; projects demonstrate experience; contact handles conversion."
+  },
+  {
+    "url": "services/content-creators.html",
+    "intent": "commercial research: Minecraft Builds for Content Creators",
+    "primary": "Minecraft Builds for Content Creators",
+    "secondary": [
+      "Mythos Minecraft Builds for Content Creators",
+      "Minecraft build studio services",
+      "custom Minecraft environments"
+    ],
+    "longTail": [
+      "Minecraft Builds for Content Creators portfolio",
+      "Minecraft Builds for Content Creators commission brief"
+    ],
+    "title": "Minecraft Builds for Content Creators | Mythos",
+    "description": "Minecraft environments for videos and scripted stories, with a visual direction shaped around the scene. See relevant work and discuss your project with Mythos Creations.",
+    "h1": "Minecraft Builds for Content Creators",
+    "entities": [
+      "Mythos Creations",
+      "lakeshore5",
+      "creeper5777",
+      "Lixjum",
+      "cashewnoot123",
+      "nitm"
+    ],
+    "verificationNeeded": "Scope agreed per inquiry; no prices, turnaround guarantees, Marketplace partnership or software development promised.",
+    "internalLinks": [
+      "contact.html",
+      "projects/kolanii-project.html",
+      "projects/skull-castle.html"
+    ],
+    "imageOpportunity": "Relevant case studies retain original artwork and responsive galleries.",
+    "cannibalization": "Owns this service intent; projects demonstrate experience; contact handles conversion."
+  },
+  {
+    "url": "services/minecraft-servers.html",
+    "intent": "commercial research: Minecraft Server Builds",
+    "primary": "Minecraft Server Builds",
+    "secondary": [
+      "Mythos Minecraft Server Builds",
+      "Minecraft build studio services",
+      "custom Minecraft environments"
+    ],
+    "longTail": [
+      "Minecraft Server Builds portfolio",
+      "Minecraft Server Builds commission brief"
+    ],
+    "title": "Minecraft Server Builds | Mythos",
+    "description": "Custom architecture and environments for server communities, from arrival spaces to connected districts. See relevant work and discuss your project with Mythos Creations.",
+    "h1": "Minecraft Server Builds",
+    "entities": [
+      "Mythos Creations",
+      "lakeshore5",
+      "creeper5777",
+      "Dampu",
+      "donut_ish"
+    ],
+    "verificationNeeded": "Scope agreed per inquiry; no prices, turnaround guarantees, Marketplace partnership or software development promised.",
+    "internalLinks": [
+      "contact.html",
+      "projects/cma-palace.html",
+      "projects/futurex-station.html"
+    ],
+    "imageOpportunity": "Relevant case studies retain original artwork and responsive galleries.",
+    "cannibalization": "Owns this service intent; projects demonstrate experience; contact handles conversion."
+  },
+  {
+    "url": "services/architecture.html",
+    "intent": "commercial research: Minecraft Architecture and Castle Design",
+    "primary": "Minecraft Architecture and Castle Design",
+    "secondary": [
+      "Mythos Minecraft Architecture and Castle Design",
+      "Minecraft build studio services",
+      "custom Minecraft environments"
+    ],
+    "longTail": [
+      "Minecraft Architecture and Castle Design portfolio",
+      "Minecraft Architecture and Castle Design commission brief"
+    ],
+    "title": "Minecraft Architecture and Castle Design | Mythos",
+    "description": "Castles, palaces and architectural landmarks designed as part of a coherent Minecraft setting. See relevant work and discuss your project with Mythos Creations.",
+    "h1": "Minecraft Architecture and Castle Design",
+    "entities": [
+      "Mythos Creations",
+      "creeper5777",
+      "lakeshore5",
+      "Lixjum",
+      "cashewnoot123"
+    ],
+    "verificationNeeded": "Scope agreed per inquiry; no prices, turnaround guarantees, Marketplace partnership or software development promised.",
+    "internalLinks": [
+      "contact.html",
+      "projects/solitary-cathedral.html",
+      "projects/yuanhua-pagoda.html",
+      "projects/skull-castle.html",
+      "projects/gothic-castle.html"
+    ],
+    "imageOpportunity": "Relevant case studies retain original artwork and responsive galleries.",
+    "cannibalization": "Owns this service intent; projects demonstrate experience; contact handles conversion."
+  },
+  {
+    "url": "services/terrain-worldbuilding.html",
+    "intent": "commercial research: Minecraft Terraforming and Worldbuilding",
+    "primary": "Minecraft Terraforming and Worldbuilding",
+    "secondary": [
+      "Mythos Minecraft Terraforming and Worldbuilding",
+      "Minecraft build studio services",
+      "custom Minecraft environments"
+    ],
+    "longTail": [
+      "Minecraft Terraforming and Worldbuilding portfolio",
+      "Minecraft Terraforming and Worldbuilding commission brief"
+    ],
+    "title": "Minecraft Terraforming and Worldbuilding | Mythos",
+    "description": "Custom terrain and connected environments that give architecture, vegetation and routes a shared setting. See relevant work and discuss your project with Mythos Creations.",
+    "h1": "Minecraft Terraforming and Worldbuilding",
+    "entities": [
+      "Mythos Creations",
+      "lakeshore5",
+      "Jetblade3000",
+      "donut_ish",
+      "nitm"
+    ],
+    "verificationNeeded": "Scope agreed per inquiry; no prices, turnaround guarantees, Marketplace partnership or software development promised.",
+    "internalLinks": [
+      "contact.html",
+      "projects/loriostrond.html",
+      "projects/aurelios-the-lost-city.html",
+      "projects/futurex-station.html"
+    ],
+    "imageOpportunity": "Relevant case studies retain original artwork and responsive galleries.",
+    "cannibalization": "Owns this service intent; projects demonstrate experience; contact handles conversion."
+  },
+  {
+    "url": "services/organic-sculpture.html",
+    "intent": "commercial research: Minecraft Organic Sculpture",
+    "primary": "Minecraft Organic Sculpture",
+    "secondary": [
+      "Mythos Minecraft Organic Sculpture",
+      "Minecraft build studio services",
+      "custom Minecraft environments"
+    ],
+    "longTail": [
+      "Minecraft Organic Sculpture portfolio",
+      "Minecraft Organic Sculpture commission brief"
+    ],
+    "title": "Minecraft Organic Sculpture | Mythos",
+    "description": "Creature, character and natural forms for custom Minecraft compositions. See relevant work and discuss your project with Mythos Creations.",
+    "h1": "Minecraft Organic Sculpture",
+    "entities": [
+      "Mythos Creations",
+      "magik",
+      "InfinityBuilds",
+      "lakeshore5"
+    ],
+    "verificationNeeded": "Scope agreed per inquiry; no prices, turnaround guarantees, Marketplace partnership or software development promised.",
+    "internalLinks": [
+      "contact.html",
+      "projects/skull-castle.html",
+      "projects/yuanhua-pagoda.html"
+    ],
+    "imageOpportunity": "Relevant case studies retain original artwork and responsive galleries.",
+    "cannibalization": "Owns this service intent; projects demonstrate experience; contact handles conversion."
+  },
+  {
+    "url": "services.html",
+    "intent": "navigation: choose a service",
+    "primary": "Mythos Minecraft building services",
+    "secondary": [
+      "Minecraft architecture services",
+      "Minecraft environment services",
+      "Minecraft sculpture services"
+    ],
+    "longTail": [
+      "choose a Minecraft building service"
+    ],
+    "title": "Minecraft Building Services | Mythos Creations",
+    "description": "Explore Mythos’s custom Minecraft commissions, creator sets, server builds, architecture, terrain and sculpture. Find relevant examples and plan your brief.",
+    "h1": "Minecraft Building Services",
+    "entities": [
+      "Mythos Creations"
+    ],
+    "verificationNeeded": "Marketplace offering intentionally not given a separate page pending product and studio credits.",
+    "internalLinks": [
+      "services/commissions.html",
+      "services/content-creators.html",
+      "services/minecraft-servers.html",
+      "services/architecture.html",
+      "services/terrain-worldbuilding.html",
+      "services/organic-sculpture.html"
+    ],
+    "imageOpportunity": "Links to existing project galleries.",
+    "cannibalization": "Service directory; specific service pages own distinct commercial intents."
+  },
+  {
+    "url": "projects/sci-fi-island.html",
+    "intent": "visual research: Sci-Fi Island",
+    "primary": "Sci-Fi Island Minecraft build",
+    "secondary": [
+      "Minecraft futuristic towers",
+      "Minecraft island build",
+      "Minecraft overgrown architecture"
+    ],
+    "longTail": [
+      "Sci-Fi Island Minecraft gallery",
+      "Sci-Fi Island build images"
+    ],
+    "title": "Sci-Fi Island | Minecraft Build | Mythos",
+    "description": "Sci-Fi Island: Cylindrical futuristic towers intertwined with trees in Minecraft.",
+    "h1": "Sci-Fi Island",
+    "entities": [
+      "Sci-Fi Island",
+      "Mythos Creations",
+      "donut_ish"
+    ],
+    "verificationNeeded": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "summary": "Cylindrical futuristic towers intertwined with trees in Minecraft.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/donut_ish.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query Sci-Fi Island Minecraft build; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/twilight-temple.html",
+    "intent": "visual research: Twilight Temple",
+    "primary": "Twilight Temple Minecraft build",
+    "secondary": [
+      "Minecraft fantasy temple",
+      "Minecraft night render",
+      "Minecraft lantern lit architecture"
+    ],
+    "longTail": [
+      "Twilight Temple Minecraft gallery",
+      "Twilight Temple build images"
+    ],
+    "title": "Twilight Temple | Minecraft Build | Mythos",
+    "description": "Twilight Temple: Lantern lit fantasy temple and surrounding streets at night in Minecraft.",
+    "h1": "Twilight Temple",
+    "entities": [
+      "Twilight Temple",
+      "Mythos Creations",
+      "donut_ish"
+    ],
+    "verificationNeeded": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "summary": "Lantern lit fantasy temple and surrounding streets at night in Minecraft.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/donut_ish.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query Twilight Temple Minecraft build; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/sci-fi-spawn.html",
+    "intent": "visual research: Sci-Fi Spawn",
+    "primary": "Sci-Fi Spawn Minecraft build",
+    "secondary": [
+      "Minecraft spawn build",
+      "Minecraft science fiction island",
+      "Minecraft futuristic architecture"
+    ],
+    "longTail": [
+      "Sci-Fi Spawn Minecraft gallery",
+      "Sci-Fi Spawn build images"
+    ],
+    "title": "Sci-Fi Spawn | Minecraft Build | Mythos",
+    "description": "Sci-Fi Spawn: Futuristic spires and red platforms on a wooded island in Minecraft.",
+    "h1": "Sci-Fi Spawn",
+    "entities": [
+      "Sci-Fi Spawn",
+      "Mythos Creations",
+      "donut_ish"
+    ],
+    "verificationNeeded": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "summary": "Futuristic spires and red platforms on a wooded island in Minecraft.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/donut_ish.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query Sci-Fi Spawn Minecraft build; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/adventus-mortis.html",
+    "intent": "visual research: Adventus Mortis",
+    "primary": "Adventus Mortis Minecraft sculpture",
+    "secondary": [
+      "Minecraft skeletal sculpture",
+      "Minecraft stone pavilion",
+      "Minecraft dark fantasy art"
+    ],
+    "longTail": [
+      "Adventus Mortis Minecraft gallery",
+      "Adventus Mortis build images"
+    ],
+    "title": "Adventus Mortis | Minecraft Sculpture | Mythos",
+    "description": "Adventus Mortis: Skeletal figure above an ornate circular stone pavilion in Minecraft.",
+    "h1": "Adventus Mortis",
+    "entities": [
+      "Adventus Mortis",
+      "Mythos Creations",
+      "lakeshore5"
+    ],
+    "verificationNeeded": "Published title and matching project artwork in builder portfolio.",
+    "summary": "Skeletal figure above an ornate circular stone pavilion in Minecraft.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/lakeshore5.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query Adventus Mortis Minecraft sculpture; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/monkey.html",
+    "intent": "visual research: Monkey",
+    "primary": "Monkey Minecraft sculpture",
+    "secondary": [
+      "Minecraft monkey sculpture",
+      "Minecraft animal organic",
+      "Minecraft voxel wildlife"
+    ],
+    "longTail": [
+      "Monkey Minecraft gallery",
+      "Monkey build images"
+    ],
+    "title": "Monkey | Minecraft Sculpture | Mythos",
+    "description": "Monkey: Monkey sculpture perched on a leafy branch in Minecraft.",
+    "h1": "Monkey",
+    "entities": [
+      "Monkey",
+      "Mythos Creations",
+      "InfinityBuilds"
+    ],
+    "verificationNeeded": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "summary": "Monkey sculpture perched on a leafy branch in Minecraft.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/infinitybuilds.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query Monkey Minecraft sculpture; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/jungle-build.html",
+    "intent": "visual research: Jungle Build",
+    "primary": "Jungle Build Minecraft sculpture",
+    "secondary": [
+      "Minecraft jungle sculpture",
+      "Minecraft animal sculptures",
+      "Minecraft organic builds"
+    ],
+    "longTail": [
+      "Jungle Build Minecraft gallery",
+      "Jungle Build build images"
+    ],
+    "title": "Jungle Build | Minecraft Sculpture | Mythos",
+    "description": "Jungle Build: Jungle animal sculptures surrounding a seated figure in Minecraft.",
+    "h1": "Jungle Build",
+    "entities": [
+      "Jungle Build",
+      "Mythos Creations",
+      "InfinityBuilds"
+    ],
+    "verificationNeeded": "Exact image match to builder portfolio Jungle Build card.",
+    "summary": "Jungle animal sculptures surrounding a seated figure in Minecraft.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/infinitybuilds.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query Jungle Build Minecraft sculpture; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/st-michael.html",
+    "intent": "visual research: St. Michael",
+    "primary": "St. Michael Minecraft sculpture",
+    "secondary": [
+      "Minecraft winged figure sculpture",
+      "Minecraft fantasy scene",
+      "Minecraft organic art"
+    ],
+    "longTail": [
+      "St. Michael Minecraft gallery",
+      "St. Michael build images"
+    ],
+    "title": "St. Michael | Minecraft Sculpture | Mythos",
+    "description": "St. Michael: Winged figure above a mountainous fantasy scene in Minecraft.",
+    "h1": "St. Michael",
+    "entities": [
+      "St. Michael",
+      "Mythos Creations",
+      "creeper5777"
+    ],
+    "verificationNeeded": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "summary": "Winged figure above a mountainous fantasy scene in Minecraft.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/creeper5777.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query St. Michael Minecraft sculpture; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/dragon-head.html",
+    "intent": "visual research: Dragon Head",
+    "primary": "Banana Bread Minecraft sculpture",
+    "secondary": [
+      "Minecraft dragon head sculpture",
+      "Minecraft fantasy creature",
+      "Minecraft voxel sculpture"
+    ],
+    "longTail": [
+      "Banana Bread Minecraft gallery",
+      "Banana Bread build images"
+    ],
+    "title": "Banana Bread | Minecraft Sculpture | Mythos",
+    "description": "Banana Bread: Red and teal horned dragon head sculpture in Minecraft.",
+    "h1": "Banana Bread",
+    "entities": [
+      "Banana Bread",
+      "Mythos Creations",
+      "magik"
+    ],
+    "verificationNeeded": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "summary": "Red and teal horned dragon head sculpture in Minecraft.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/magik.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query Banana Bread Minecraft sculpture; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/bird.html",
+    "intent": "visual research: Bird",
+    "primary": "Raptor Minecraft sculpture",
+    "secondary": [
+      "Minecraft bird sculpture",
+      "Minecraft creature design",
+      "Minecraft voxel art"
+    ],
+    "longTail": [
+      "Raptor Minecraft gallery",
+      "Raptor build images"
+    ],
+    "title": "Raptor | Minecraft Sculpture | Mythos",
+    "description": "Raptor: Blue feathered bird head sculpture with an orange crest in Minecraft.",
+    "h1": "Raptor",
+    "entities": [
+      "Raptor",
+      "Mythos Creations",
+      "magik"
+    ],
+    "verificationNeeded": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "summary": "Blue feathered bird head sculpture with an orange crest in Minecraft.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/magik.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query Raptor Minecraft sculpture; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/sculpture.html",
+    "intent": "visual research: Sculpture",
+    "primary": "Neon Sculpture Minecraft sculpture",
+    "secondary": [
+      "Minecraft face sculpture",
+      "Minecraft voxel portrait",
+      "Minecraft organic sculpture"
+    ],
+    "longTail": [
+      "Neon Sculpture Minecraft gallery",
+      "Neon Sculpture build images"
+    ],
+    "title": "Neon Sculpture | Minecraft Neon Sculpture | Mythos",
+    "description": "Neon Sculpture: Blue and gold face sculpture beneath dark curled hair in Minecraft.",
+    "h1": "Neon Sculpture",
+    "entities": [
+      "Neon Sculpture",
+      "Mythos Creations",
+      "magik"
+    ],
+    "verificationNeeded": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "summary": "Blue and gold face sculpture beneath dark curled hair in Minecraft.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/magik.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query Neon Sculpture Minecraft sculpture; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/side-profile.html",
+    "intent": "visual research: Side Profile",
+    "primary": "God’s Gaze Minecraft sculpture",
+    "secondary": [
+      "Minecraft portrait sculpture",
+      "Minecraft flowing hair",
+      "Minecraft voxel face"
+    ],
+    "longTail": [
+      "God’s Gaze Minecraft gallery",
+      "God’s Gaze build images"
+    ],
+    "title": "God’s Gaze | Minecraft Sculpture | Mythos",
+    "description": "God’s Gaze: Sculpted face in profile with sweeping pale hair in Minecraft.",
+    "h1": "God’s Gaze",
+    "entities": [
+      "God’s Gaze",
+      "Mythos Creations",
+      "magik"
+    ],
+    "verificationNeeded": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "summary": "Sculpted face in profile with sweeping pale hair in Minecraft.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/magik.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query God’s Gaze Minecraft sculpture; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/stare.html",
+    "intent": "visual research: Stare",
+    "primary": "Geisha Minecraft sculpture",
+    "secondary": [
+      "Minecraft portrait detail",
+      "Minecraft character art",
+      "Minecraft voxel eye"
+    ],
+    "longTail": [
+      "Geisha Minecraft gallery",
+      "Geisha build images"
+    ],
+    "title": "Geisha | Minecraft Sculpture | Mythos",
+    "description": "Geisha: Close portrait of a red eye beneath an ornate headdress in Minecraft.",
+    "h1": "Geisha",
+    "entities": [
+      "Geisha",
+      "Mythos Creations",
+      "magik"
+    ],
+    "verificationNeeded": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "summary": "Close portrait of a red eye beneath an ornate headdress in Minecraft.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/magik.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query Geisha Minecraft sculpture; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/portrait.html",
+    "intent": "visual research: Portrait",
+    "primary": "Portrait Minecraft sculpture",
+    "secondary": [
+      "Minecraft face sculpture",
+      "Minecraft character portrait",
+      "Minecraft voxel art"
+    ],
+    "longTail": [
+      "Portrait Minecraft gallery",
+      "Portrait build images"
+    ],
+    "title": "Portrait | Minecraft Sculpture | Mythos",
+    "description": "Portrait: Pale face sculpture looking upward with swept back hair in Minecraft.",
+    "h1": "Portrait",
+    "entities": [
+      "Portrait",
+      "Mythos Creations",
+      "magik"
+    ],
+    "verificationNeeded": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "summary": "Pale face sculpture looking upward with swept back hair in Minecraft.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/magik.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query Portrait Minecraft sculpture; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/reaper-mouse.html",
+    "intent": "visual research: Reaper Mouse",
+    "primary": "Reaper Mouse Minecraft sculpture",
+    "secondary": [
+      "Minecraft mouse sculpture",
+      "Minecraft character design",
+      "Minecraft fantasy creature"
+    ],
+    "longTail": [
+      "Reaper Mouse Minecraft gallery",
+      "Reaper Mouse build images"
+    ],
+    "title": "Reaper Mouse | Minecraft Sculpture | Mythos",
+    "description": "Reaper Mouse: Mouse character sculpture holding an oversized scythe in Minecraft.",
+    "h1": "Reaper Mouse",
+    "entities": [
+      "Reaper Mouse",
+      "Mythos Creations",
+      "magik"
+    ],
+    "verificationNeeded": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "summary": "Mouse character sculpture holding an oversized scythe in Minecraft.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/magik.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query Reaper Mouse Minecraft sculpture; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/anime-pose.html",
+    "intent": "visual research: Anime Pose",
+    "primary": "Bat Hat Minecraft sculpture",
+    "secondary": [
+      "Minecraft anime sculpture",
+      "Minecraft character pose",
+      "Minecraft voxel figure"
+    ],
+    "longTail": [
+      "Bat Hat Minecraft gallery",
+      "Bat Hat build images"
+    ],
+    "title": "Bat Hat | Minecraft Sculpture | Mythos",
+    "description": "Bat Hat: Anime styled figure with white hair and patterned clothing in Minecraft.",
+    "h1": "Bat Hat",
+    "entities": [
+      "Bat Hat",
+      "Mythos Creations",
+      "magik"
+    ],
+    "verificationNeeded": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "summary": "Anime styled figure with white hair and patterned clothing in Minecraft.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/magik.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query Bat Hat Minecraft sculpture; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/anime-pose-ii.html",
+    "intent": "visual research: Anime Pose II",
+    "primary": "OC Adjustment Minecraft sculpture",
+    "secondary": [
+      "Minecraft character sculpture",
+      "Minecraft anime art",
+      "Minecraft voxel costume"
+    ],
+    "longTail": [
+      "OC Adjustment Minecraft gallery",
+      "OC Adjustment build images"
+    ],
+    "title": "OC Adjustment | Minecraft Sculpture | Mythos",
+    "description": "OC Adjustment: Colorful character sculpture holding a curved weapon in Minecraft.",
+    "h1": "OC Adjustment",
+    "entities": [
+      "OC Adjustment",
+      "Mythos Creations",
+      "magik"
+    ],
+    "verificationNeeded": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "summary": "Colorful character sculpture holding a curved weapon in Minecraft.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/magik.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query OC Adjustment Minecraft sculpture; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/anime-pose-iii.html",
+    "intent": "visual research: Anime Pose III",
+    "primary": "Anime Pose Minecraft sculpture",
+    "secondary": [
+      "Minecraft anime character",
+      "Minecraft voxel clothing",
+      "Minecraft figure sculpture"
+    ],
+    "longTail": [
+      "Anime Pose Minecraft gallery",
+      "Anime Pose build images"
+    ],
+    "title": "Anime Pose | Minecraft Sculpture | Mythos",
+    "description": "Anime Pose: White haired character wearing a long black coat in Minecraft.",
+    "h1": "Anime Pose",
+    "entities": [
+      "Anime Pose",
+      "Mythos Creations",
+      "magik"
+    ],
+    "verificationNeeded": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "summary": "White haired character wearing a long black coat in Minecraft.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/magik.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query Anime Pose Minecraft sculpture; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/woman-organic.html",
+    "intent": "visual research: Helen of Troy",
+    "primary": "Helen of Troy Minecraft sculpture",
+    "secondary": [
+      "Minecraft woman sculpture",
+      "Minecraft figure art",
+      "Minecraft organic sculpture"
+    ],
+    "longTail": [
+      "Helen of Troy Minecraft gallery",
+      "Helen of Troy build images"
+    ],
+    "title": "Helen of Troy | Minecraft Sculpture | Mythos",
+    "description": "Helen of Troy: Woman sculpture seated beside a skull with flowing fabric in Minecraft.",
+    "h1": "Helen of Troy",
+    "entities": [
+      "Helen of Troy",
+      "Mythos Creations",
+      "lakeshore5"
+    ],
+    "verificationNeeded": "Published title and matching project artwork in builder portfolio.",
+    "summary": "Woman sculpture seated beside a skull with flowing fabric in Minecraft.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/lakeshore5.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query Helen of Troy Minecraft sculpture; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/gothic-cathedral.html",
+    "intent": "visual research: Gothic Cathedral",
+    "primary": "Gothic Cathedral Minecraft build",
+    "secondary": [
+      "Minecraft Gothic cathedral",
+      "Minecraft flying buttresses",
+      "Minecraft cathedral exterior"
+    ],
+    "longTail": [
+      "Gothic Cathedral Minecraft gallery",
+      "Gothic Cathedral build images"
+    ],
+    "title": "Gothic Cathedral | Minecraft Build | Mythos",
+    "description": "Gothic Cathedral: Gothic cathedral with flying buttresses and red roofs in Minecraft.",
+    "h1": "Gothic Cathedral",
+    "entities": [
+      "Gothic Cathedral",
+      "Mythos Creations",
+      "creeper5777"
+    ],
+    "verificationNeeded": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "summary": "Gothic cathedral with flying buttresses and red roofs in Minecraft.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/creeper5777.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query Gothic Cathedral Minecraft build; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/cathedral-interior.html",
+    "intent": "visual research: Cathedral Interior",
+    "primary": "Cathedral Interior Minecraft build",
+    "secondary": [
+      "Minecraft cathedral interior",
+      "Minecraft vaulted architecture",
+      "Minecraft interior render"
+    ],
+    "longTail": [
+      "Cathedral Interior Minecraft gallery",
+      "Cathedral Interior build images"
+    ],
+    "title": "Cathedral Interior | Minecraft Build | Mythos",
+    "description": "Cathedral Interior: Warmly lit cathedral nave with tall arched windows in Minecraft.",
+    "h1": "Cathedral Interior",
+    "entities": [
+      "Cathedral Interior",
+      "Mythos Creations",
+      "creeper5777"
+    ],
+    "verificationNeeded": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "summary": "Warmly lit cathedral nave with tall arched windows in Minecraft.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/creeper5777.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query Cathedral Interior Minecraft build; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/garden-gate.html",
+    "intent": "visual research: Garden Gate",
+    "primary": "Garden Gate Minecraft build",
+    "secondary": [
+      "Minecraft garden gate",
+      "Minecraft timber architecture",
+      "Minecraft landscape detail"
+    ],
+    "longTail": [
+      "Garden Gate Minecraft gallery",
+      "Garden Gate build images"
+    ],
+    "title": "Garden Gate | Minecraft Build | Mythos",
+    "description": "Garden Gate: Timber garden gate above stone steps and dense greenery in Minecraft.",
+    "h1": "Garden Gate",
+    "entities": [
+      "Garden Gate",
+      "Mythos Creations",
+      "magik"
+    ],
+    "verificationNeeded": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "summary": "Timber garden gate above stone steps and dense greenery in Minecraft.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/magik.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query Garden Gate Minecraft build; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/space-cinematic.html",
+    "intent": "visual research: Heliox Station",
+    "primary": "Heliox Station Minecraft build",
+    "secondary": [
+      "Minecraft space towers",
+      "Minecraft science fiction render",
+      "Minecraft asteroid environment"
+    ],
+    "longTail": [
+      "Heliox Station Minecraft gallery",
+      "Heliox Station build images"
+    ],
+    "title": "Heliox Station | Minecraft Build | Mythos",
+    "description": "Heliox Station: White domed science fiction towers on a rocky asteroid in Minecraft.",
+    "h1": "Heliox Station",
+    "entities": [
+      "Heliox Station",
+      "Mythos Creations",
+      "lakeshore5"
+    ],
+    "verificationNeeded": "Published title and matching project artwork in builder portfolio.",
+    "summary": "White domed science fiction towers on a rocky asteroid in Minecraft.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/lakeshore5.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query Heliox Station Minecraft build; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/front-ss.html",
+    "intent": "visual research: Sunset Isle",
+    "primary": "Sunset Isle Minecraft build",
+    "secondary": [
+      "Minecraft winter tower",
+      "Minecraft snowy landscape",
+      "Minecraft fantasy architecture"
+    ],
+    "longTail": [
+      "Sunset Isle Minecraft gallery",
+      "Sunset Isle build images"
+    ],
+    "title": "Sunset Isle | Minecraft Build | Mythos",
+    "description": "Sunset Isle: Golden tower above a purple snowy landscape at sunset in Minecraft.",
+    "h1": "Sunset Isle",
+    "entities": [
+      "Sunset Isle",
+      "Mythos Creations",
+      "lakeshore5"
+    ],
+    "verificationNeeded": "Both FrontSS and PathSS exactly match the published gallery. Used the title only; retained artwork-based description where source prose differs.",
+    "summary": "Golden tower above a purple snowy landscape at sunset in Minecraft.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/lakeshore5.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query Sunset Isle Minecraft build; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/forgotten-shrine.html",
+    "intent": "visual research: Forgotten Shrine",
+    "primary": "Forgotten Shrine Minecraft build",
+    "secondary": [
+      "Minecraft night architecture",
+      "Minecraft domed shrine",
+      "Minecraft forest atmosphere"
+    ],
+    "longTail": [
+      "Forgotten Shrine Minecraft gallery",
+      "Forgotten Shrine build images"
+    ],
+    "title": "Forgotten Shrine | Minecraft Build | Mythos",
+    "description": "Forgotten Shrine: Blue lit domes and dense foliage at night in Minecraft.",
+    "h1": "Forgotten Shrine",
+    "entities": [
+      "Forgotten Shrine",
+      "Mythos Creations",
+      "donut_ish"
+    ],
+    "verificationNeeded": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "summary": "Blue lit domes and dense foliage at night in Minecraft.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/donut_ish.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query Forgotten Shrine Minecraft build; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/deserted-tropics.html",
+    "intent": "visual research: Deserted Tropics",
+    "primary": "Deserted Tropics Minecraft build",
+    "secondary": [
+      "Minecraft tropical settlement",
+      "Minecraft forest landscape",
+      "Minecraft twilight render"
+    ],
+    "longTail": [
+      "Deserted Tropics Minecraft gallery",
+      "Deserted Tropics build images"
+    ],
+    "title": "Deserted Tropics | Minecraft Build | Mythos",
+    "description": "Deserted Tropics: Tropical settlement beneath broad tree canopies in twilight in Minecraft.",
+    "h1": "Deserted Tropics",
+    "entities": [
+      "Deserted Tropics",
+      "Mythos Creations",
+      "donut_ish"
+    ],
+    "verificationNeeded": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "summary": "Tropical settlement beneath broad tree canopies in twilight in Minecraft.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/donut_ish.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query Deserted Tropics Minecraft build; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/forgotten-city.html",
+    "intent": "visual research: Forgotten City",
+    "primary": "Forgotten City Minecraft build",
+    "secondary": [
+      "Minecraft fantasy city",
+      "Minecraft domed skyline",
+      "Minecraft misty cityscape"
+    ],
+    "longTail": [
+      "Forgotten City Minecraft gallery",
+      "Forgotten City build images"
+    ],
+    "title": "Forgotten City | Minecraft Build | Mythos",
+    "description": "Forgotten City: Dense fantasy city of domes and towers in mist in Minecraft.",
+    "h1": "Forgotten City",
+    "entities": [
+      "Forgotten City",
+      "Mythos Creations",
+      "donut_ish"
+    ],
+    "verificationNeeded": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "summary": "Dense fantasy city of domes and towers in mist in Minecraft.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/donut_ish.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query Forgotten City Minecraft build; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/cyber-city.html",
+    "intent": "visual research: Cyberpunk Skyline",
+    "primary": "Cyberpunk Skyline Minecraft build",
+    "secondary": [
+      "Minecraft futuristic city",
+      "Minecraft urban environment",
+      "Minecraft science fiction towers"
+    ],
+    "longTail": [
+      "Cyberpunk Skyline Minecraft gallery",
+      "Cyberpunk Skyline build images"
+    ],
+    "title": "Cyberpunk Skyline | Minecraft Build | Mythos",
+    "description": "Cyberpunk Skyline: Futuristic city towers and an elevated approach in Minecraft.",
+    "h1": "Cyberpunk Skyline",
+    "entities": [
+      "Cyberpunk Skyline",
+      "Mythos Creations",
+      "donut_ish"
+    ],
+    "verificationNeeded": "Same city layout, colored skyscrapers and curving elevated roads as the published Cyberpunk Skyline image; camera angles differ.",
+    "summary": "Futuristic city towers and an elevated approach in Minecraft.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/donut_ish.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query Cyberpunk Skyline Minecraft build; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/sci-fi-citadel.html",
+    "intent": "visual research: Sci-Fi Citadel",
+    "primary": "Sci-Fi Citadel Minecraft build",
+    "secondary": [
+      "Minecraft futuristic settlement",
+      "Minecraft science fiction architecture",
+      "Minecraft alien landscape"
+    ],
+    "longTail": [
+      "Sci-Fi Citadel Minecraft gallery",
+      "Sci-Fi Citadel build images"
+    ],
+    "title": "Sci-Fi Citadel | Minecraft Build | Mythos",
+    "description": "Sci-Fi Citadel: Futuristic settlement beneath sweeping orange structures in Minecraft.",
+    "h1": "Sci-Fi Citadel",
+    "entities": [
+      "Sci-Fi Citadel",
+      "Mythos Creations",
+      "donut_ish"
+    ],
+    "verificationNeeded": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "summary": "Futuristic settlement beneath sweeping orange structures in Minecraft.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/donut_ish.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query Sci-Fi Citadel Minecraft build; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/jungle-metropolis.html",
+    "intent": "visual research: Jungle Metropolis",
+    "primary": "Jungle Metropolis Minecraft build",
+    "secondary": [
+      "Minecraft overgrown city",
+      "Minecraft jungle ruins",
+      "Minecraft urban environment"
+    ],
+    "longTail": [
+      "Jungle Metropolis Minecraft gallery",
+      "Jungle Metropolis build images"
+    ],
+    "title": "Jungle Metropolis | Minecraft Build | Mythos",
+    "description": "Jungle Metropolis: Tall ruined buildings overgrown by jungle vegetation in Minecraft.",
+    "h1": "Jungle Metropolis",
+    "entities": [
+      "Jungle Metropolis",
+      "Mythos Creations",
+      "donut_ish"
+    ],
+    "verificationNeeded": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "summary": "Tall ruined buildings overgrown by jungle vegetation in Minecraft.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/donut_ish.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query Jungle Metropolis Minecraft build; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/light-tower.html",
+    "intent": "visual research: Light Tower",
+    "primary": "Light Tower Minecraft build",
+    "secondary": [
+      "Minecraft waterfront towers",
+      "Minecraft colorful architecture",
+      "Minecraft coastal build"
+    ],
+    "longTail": [
+      "Light Tower Minecraft gallery",
+      "Light Tower build images"
+    ],
+    "title": "Light Tower | Minecraft Build | Mythos",
+    "description": "Light Tower: Colorful waterfront towers with cylindrical rooftops in Minecraft.",
+    "h1": "Light Tower",
+    "entities": [
+      "Light Tower",
+      "Mythos Creations",
+      "donut_ish"
+    ],
+    "verificationNeeded": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "summary": "Colorful waterfront towers with cylindrical rooftops in Minecraft.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/donut_ish.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query Light Tower Minecraft build; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/sapphire-palace.html",
+    "intent": "visual research: Sapphire Palace",
+    "primary": "Sapphire Palace Minecraft build",
+    "secondary": [
+      "Minecraft fantasy palace",
+      "Minecraft layered architecture",
+      "Minecraft waterfront environment"
+    ],
+    "longTail": [
+      "Sapphire Palace Minecraft gallery",
+      "Sapphire Palace build images"
+    ],
+    "title": "Sapphire Palace | Minecraft Build | Mythos",
+    "description": "Sapphire Palace: Layered colorful palace among trees beside dark water in Minecraft.",
+    "h1": "Sapphire Palace",
+    "entities": [
+      "Sapphire Palace",
+      "Mythos Creations",
+      "donut_ish"
+    ],
+    "verificationNeeded": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "summary": "Layered colorful palace among trees beside dark water in Minecraft.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/donut_ish.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query Sapphire Palace Minecraft build; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/space-collab.html",
+    "intent": "visual research: Space Collab",
+    "primary": "Space Collab Minecraft build",
+    "secondary": [
+      "Minecraft spacecraft build",
+      "Minecraft science fiction art",
+      "Minecraft starfield render"
+    ],
+    "longTail": [
+      "Space Collab Minecraft gallery",
+      "Space Collab build images"
+    ],
+    "title": "Space Collab | Minecraft Build | Mythos",
+    "description": "Space Collab: Long science fiction spacecraft against a starfield in Minecraft.",
+    "h1": "Space Collab",
+    "entities": [
+      "Space Collab",
+      "Mythos Creations",
+      "donut_ish"
+    ],
+    "verificationNeeded": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "summary": "Long science fiction spacecraft against a starfield in Minecraft.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/donut_ish.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query Space Collab Minecraft build; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/haunted-manor.html",
+    "intent": "visual research: Haunted Manor",
+    "primary": "Haunted Manor Minecraft build",
+    "secondary": [
+      "Minecraft haunted manor",
+      "Minecraft night architecture",
+      "Minecraft dark fantasy"
+    ],
+    "longTail": [
+      "Haunted Manor Minecraft gallery",
+      "Haunted Manor build images"
+    ],
+    "title": "Haunted Manor | Minecraft Build | Mythos",
+    "description": "Haunted Manor: Shadowed manor towers framed by cliffs at night in Minecraft.",
+    "h1": "Haunted Manor",
+    "entities": [
+      "Haunted Manor",
+      "Mythos Creations",
+      "donut_ish"
+    ],
+    "verificationNeeded": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "summary": "Shadowed manor towers framed by cliffs at night in Minecraft.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/donut_ish.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query Haunted Manor Minecraft build; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/star-destroyer.html",
+    "intent": "visual research: Star Destroyer",
+    "primary": "Star Destroyer Minecraft build",
+    "secondary": [
+      "Minecraft spacecraft sculpture",
+      "Minecraft Star Destroyer build",
+      "Minecraft science fiction render"
+    ],
+    "longTail": [
+      "Star Destroyer Minecraft gallery",
+      "Star Destroyer build images"
+    ],
+    "title": "Star Destroyer | Minecraft Build | Mythos",
+    "description": "Star Destroyer: Triangular spacecraft with glowing blue engines in Minecraft.",
+    "h1": "Star Destroyer",
+    "entities": [
+      "Star Destroyer",
+      "Mythos Creations",
+      "donut_ish"
+    ],
+    "verificationNeeded": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "summary": "Triangular spacecraft with glowing blue engines in Minecraft.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/donut_ish.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query Star Destroyer Minecraft build; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/tree-temple.html",
+    "intent": "visual research: Sequoia",
+    "primary": "Sequoia Minecraft build",
+    "secondary": [
+      "Minecraft forest temple",
+      "Minecraft conifer landscape",
+      "Minecraft rock spires"
+    ],
+    "longTail": [
+      "Sequoia Minecraft gallery",
+      "Sequoia build images"
+    ],
+    "title": "Sequoia | Minecraft Build | Mythos",
+    "description": "Sequoia: Temple buildings surrounded by tall conifers and rock spires in Minecraft.",
+    "h1": "Sequoia",
+    "entities": [
+      "Sequoia",
+      "Mythos Creations",
+      "donut_ish"
+    ],
+    "verificationNeeded": "Artwork matches the publication’s distinctive segmented cylindrical temples, multicolored pines and crystalline cliffs.",
+    "summary": "Temple buildings surrounded by tall conifers and rock spires in Minecraft.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/donut_ish.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query Sequoia Minecraft build; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/tropical-island.html",
+    "intent": "visual research: Tropical Island",
+    "primary": "Tropical Island Minecraft build",
+    "secondary": [
+      "Minecraft island architecture",
+      "Minecraft tiered roofs",
+      "Minecraft cliff landscape"
+    ],
+    "longTail": [
+      "Tropical Island Minecraft gallery",
+      "Tropical Island build images"
+    ],
+    "title": "Tropical Island | Minecraft Build | Mythos",
+    "description": "Tropical Island: Tiered wooden buildings beneath pale cliffs and pink trees in Minecraft.",
+    "h1": "Tropical Island",
+    "entities": [
+      "Tropical Island",
+      "Mythos Creations",
+      "donut_ish"
+    ],
+    "verificationNeeded": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "summary": "Tiered wooden buildings beneath pale cliffs and pink trees in Minecraft.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/donut_ish.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query Tropical Island Minecraft build; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/island-paradise.html",
+    "intent": "visual research: Island Paradise",
+    "primary": "Island Paradise Minecraft build",
+    "secondary": [
+      "Minecraft futuristic island",
+      "Minecraft vertical settlement",
+      "Minecraft lush terrain"
+    ],
+    "longTail": [
+      "Island Paradise Minecraft gallery",
+      "Island Paradise build images"
+    ],
+    "title": "Island Paradise | Minecraft Build | Mythos",
+    "description": "Island Paradise: Lush rocky island with projecting futuristic platforms in Minecraft.",
+    "h1": "Island Paradise",
+    "entities": [
+      "Island Paradise",
+      "Mythos Creations",
+      "donut_ish"
+    ],
+    "verificationNeeded": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "summary": "Lush rocky island with projecting futuristic platforms in Minecraft.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/donut_ish.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query Island Paradise Minecraft build; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/island-scene.html",
+    "intent": "visual research: Island Scene",
+    "primary": "Island Scene Minecraft build",
+    "secondary": [
+      "Minecraft tree covered island",
+      "Minecraft vertical architecture",
+      "Minecraft island environment"
+    ],
+    "longTail": [
+      "Island Scene Minecraft gallery",
+      "Island Scene build images"
+    ],
+    "title": "Island Scene | Minecraft Build | Mythos",
+    "description": "Island Scene: Vertical island settlement surrounded by trees in Minecraft.",
+    "h1": "Island Scene",
+    "entities": [
+      "Island Scene",
+      "Mythos Creations",
+      "donut_ish"
+    ],
+    "verificationNeeded": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "summary": "Vertical island settlement surrounded by trees in Minecraft.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/donut_ish.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query Island Scene Minecraft build; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/cave-iii.html",
+    "intent": "visual research: Cave Cathedral B",
+    "primary": "Cave Cathedral B Minecraft build",
+    "secondary": [
+      "Minecraft Gothic cave towers",
+      "Minecraft cavern architecture",
+      "Minecraft red lighting"
+    ],
+    "longTail": [
+      "Cave Cathedral B Minecraft gallery",
+      "Cave Cathedral B build images"
+    ],
+    "title": "Cave Cathedral B | Minecraft Build | Mythos",
+    "description": "Cave Cathedral B: Red illuminated Gothic towers inside a cavern in Minecraft.",
+    "h1": "Cave Cathedral B",
+    "entities": [
+      "Cave Cathedral B",
+      "Mythos Creations",
+      "donut_ish"
+    ],
+    "verificationNeeded": "Same red-roofed Gothic cathedral and cavern silhouette as Cave Cathedral B; lighting and angle differ.",
+    "summary": "Red illuminated Gothic towers inside a cavern in Minecraft.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/donut_ish.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query Cave Cathedral B Minecraft build; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/world-city.html",
+    "intent": "visual research: Hydro",
+    "primary": "Hydro Minecraft build",
+    "secondary": [
+      "Minecraft futuristic city",
+      "Minecraft floating geometric forms",
+      "Minecraft voxel world art"
+    ],
+    "longTail": [
+      "Hydro Minecraft gallery",
+      "Hydro build images"
+    ],
+    "title": "Hydro | Minecraft Build | Mythos",
+    "description": "Hydro: Circular towers beneath floating cubes and colored spheres in Minecraft.",
+    "h1": "Hydro",
+    "entities": [
+      "Hydro",
+      "Mythos Creations",
+      "donut_ish"
+    ],
+    "verificationNeeded": "Near-identical image in builder’s Gallery_4; Minecraft.net names the two-island hologram city Hydro.",
+    "summary": "Circular towers beneath floating cubes and colored spheres in Minecraft.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/donut_ish.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query Hydro Minecraft build; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/bone-immersive.html",
+    "intent": "visual research: Orc City",
+    "primary": "Orc City Minecraft build",
+    "secondary": [
+      "Minecraft timber village",
+      "Minecraft fantasy street",
+      "Minecraft village environment"
+    ],
+    "longTail": [
+      "Orc City Minecraft gallery",
+      "Orc City build images"
+    ],
+    "title": "Orc City | Minecraft Build | Mythos",
+    "description": "Orc City: Timber buildings framing a village street in Minecraft.",
+    "h1": "Orc City",
+    "entities": [
+      "Orc City",
+      "Mythos Creations",
+      "Lixjum",
+      "cashewnoot123"
+    ],
+    "verificationNeeded": "Exact image match for CasBoneImmersive2; same roofs, giant bones and rock formations in other views.",
+    "summary": "Timber buildings framing a village street in Minecraft.",
     "internalLinks": [
       "portfolio.html",
       "builders/lixjum.html",
       "builders/cashewnoot123.html"
     ],
-    "imageOpportunity": "Authored subject and viewpoint descriptions on original image URLs; responsive derivatives and image sitemap preserved.",
-    "cannibalization": "Keep generic team-work searches on portfolio.html and commission intent on contact.html; this page owns Desert Palace Minecraft build."
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query Orc City Minecraft build; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/dampu-athion-showcase.html",
+    "intent": "visual research: Dampu Athion Showcase",
+    "primary": "Dampu Athion Showcase Minecraft build",
+    "secondary": [
+      "Minecraft architectural build",
+      "Minecraft fantasy architecture",
+      "Minecraft building composition"
+    ],
+    "longTail": [
+      "Dampu Athion Showcase Minecraft gallery",
+      "Dampu Athion Showcase build images"
+    ],
+    "title": "Dampu Athion Showcase | Minecraft Build | Mythos",
+    "description": "Dampu Athion Showcase: Cylindrical palace towers rise above red cliffs and conifer-covered slopes, with bridges spanning the gaps between them.",
+    "h1": "Dampu Athion Showcase",
+    "entities": [
+      "Dampu Athion Showcase",
+      "Mythos Creations",
+      "Dampu"
+    ],
+    "verificationNeeded": "Descriptive label based on the existing artwork; an original titled post has not been conclusively matched.",
+    "summary": "Cylindrical palace towers rise above red cliffs and conifer-covered slopes, with bridges spanning the gaps between them.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/dampu.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query Dampu Athion Showcase Minecraft build; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/death-star.html",
+    "intent": "visual research: Death Star",
+    "primary": "Death Star Minecraft build",
+    "secondary": [
+      "Minecraft science-fiction build",
+      "Minecraft futuristic architecture",
+      "Minecraft cinematic environment"
+    ],
+    "longTail": [
+      "Death Star Minecraft gallery",
+      "Death Star build images"
+    ],
+    "title": "Death Star | Minecraft Build | Mythos",
+    "description": "Death Star: Spacecraft and laser beams cross a deep mechanical trench lined with layered panels and industrial details.",
+    "h1": "Death Star",
+    "entities": [
+      "Death Star",
+      "Mythos Creations",
+      "InfinityBuilds"
+    ],
+    "verificationNeeded": "Exact image match to the Death Star portfolio card.",
+    "summary": "Spacecraft and laser beams cross a deep mechanical trench lined with layered panels and industrial details.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/infinitybuilds.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query Death Star Minecraft build; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/alien-channel.html",
+    "intent": "visual research: Alien Channel",
+    "primary": "Alien Channel Minecraft build",
+    "secondary": [
+      "Minecraft terrain design",
+      "Minecraft landscape build",
+      "Minecraft environment design"
+    ],
+    "longTail": [
+      "Alien Channel Minecraft gallery",
+      "Alien Channel build images"
+    ],
+    "title": "Alien Channel | Minecraft Build | Mythos",
+    "description": "Alien Channel: A bright turquoise channel winds through an alien landscape of layered rock formations beneath a luminous sky.",
+    "h1": "Alien Channel",
+    "entities": [
+      "Alien Channel",
+      "Mythos Creations",
+      "Jetblade3000"
+    ],
+    "verificationNeeded": "Descriptive label based on the existing artwork; an original titled post has not been conclusively matched.",
+    "summary": "A bright turquoise channel winds through an alien landscape of layered rock formations beneath a luminous sky.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/jetblade3000.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query Alien Channel Minecraft build; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/blackthorn-hideout.html",
+    "intent": "visual research: Blackthorn Hideout",
+    "primary": "Blackthorn Hideout Minecraft build",
+    "secondary": [
+      "Minecraft architectural build",
+      "Minecraft fantasy architecture",
+      "Minecraft building composition"
+    ],
+    "longTail": [
+      "Blackthorn Hideout Minecraft gallery",
+      "Blackthorn Hideout build images"
+    ],
+    "title": "Blackthorn Hideout | Minecraft Build | Mythos",
+    "description": "Blackthorn Hideout: A timber fortress spreads across a rocky outcrop, with stacked roofs, enclosed passages and trees framing its towers.",
+    "h1": "Blackthorn Hideout",
+    "entities": [
+      "Blackthorn Hideout",
+      "Mythos Creations",
+      "Lixjum",
+      "cashewnoot123"
+    ],
+    "verificationNeeded": "Matched cover render and published street/interior views.",
+    "summary": "A timber fortress spreads across a rocky outcrop, with stacked roofs, enclosed passages and trees framing its towers.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/lixjum.html",
+      "builders/cashewnoot123.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query Blackthorn Hideout Minecraft build; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/martian-outpost.html",
+    "intent": "visual research: Martian Outpost",
+    "primary": "Martian Outpost Minecraft build",
+    "secondary": [
+      "Minecraft science-fiction build",
+      "Minecraft futuristic architecture",
+      "Minecraft cinematic environment"
+    ],
+    "longTail": [
+      "Martian Outpost Minecraft gallery",
+      "Martian Outpost build images"
+    ],
+    "title": "Martian Outpost | Minecraft Build | Mythos",
+    "description": "Martian Outpost: White science-fiction structures occupy an orange rocky landscape, framed by overhanging formations and a star-filled sky.",
+    "h1": "Martian Outpost",
+    "entities": [
+      "Martian Outpost",
+      "Mythos Creations",
+      "creeper5777"
+    ],
+    "verificationNeeded": "Descriptive label based on the existing artwork; an original titled post has not been conclusively matched.",
+    "summary": "White science-fiction structures occupy an orange rocky landscape, framed by overhanging formations and a star-filled sky.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/creeper5777.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query Martian Outpost Minecraft build; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/space-time-continuum.html",
+    "intent": "visual research: Space-time Continuum Contest Submission",
+    "primary": "Space-time Continuum Contest Submission Minecraft build",
+    "secondary": [
+      "Minecraft science-fiction build",
+      "Minecraft futuristic architecture",
+      "Minecraft cinematic environment"
+    ],
+    "longTail": [
+      "Space-time Continuum Contest Submission Minecraft gallery",
+      "Space-time Continuum Contest Submission build images"
+    ],
+    "title": "Space-time Continuum Contest Submission | Minecraft Build | Mythos",
+    "description": "Space-time Continuum Contest Submission: A luminous green mechanical scene unfolds beneath looping structures, with suspended forms and warm orange details contrasting against a dark backdrop.",
+    "h1": "Space-time Continuum Contest Submission",
+    "entities": [
+      "Space-time Continuum Contest Submission",
+      "Mythos Creations",
+      "donut_ish"
+    ],
+    "verificationNeeded": "Near-identical render and original descriptive caption; this is a published caption rather than an inferred formal title.",
+    "summary": "A luminous green mechanical scene unfolds beneath looping structures, with suspended forms and warm orange details contrasting against a dark backdrop.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/donut_ish.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query Space-time Continuum Contest Submission Minecraft build; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/clifftop-castle.html",
+    "intent": "visual research: Clifftop Castle",
+    "primary": "Clifftop Castle Minecraft build",
+    "secondary": [
+      "Minecraft architectural build",
+      "Minecraft fantasy architecture",
+      "Minecraft building composition"
+    ],
+    "longTail": [
+      "Clifftop Castle Minecraft gallery",
+      "Clifftop Castle build images"
+    ],
+    "title": "Clifftop Castle | Minecraft Build | Mythos",
+    "description": "Clifftop Castle: A tall castle occupies a steep rocky peak, with clustered towers and planted slopes shown against a dark sky.",
+    "h1": "Clifftop Castle",
+    "entities": [
+      "Clifftop Castle",
+      "Mythos Creations",
+      "donut_ish"
+    ],
+    "verificationNeeded": "Descriptive label based on the existing artwork; an original titled post has not been conclusively matched.",
+    "summary": "A tall castle occupies a steep rocky peak, with clustered towers and planted slopes shown against a dark sky.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/donut_ish.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query Clifftop Castle Minecraft build; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/desert-coastal-palace.html",
+    "intent": "visual research: Desert Coastal Palace",
+    "primary": "Desert Coastal Palace Minecraft build",
+    "secondary": [
+      "Minecraft architectural build",
+      "Minecraft fantasy architecture",
+      "Minecraft building composition"
+    ],
+    "longTail": [
+      "Desert Coastal Palace Minecraft gallery",
+      "Desert Coastal Palace build images"
+    ],
+    "title": "Desert Coastal Palace | Minecraft Build | Mythos",
+    "description": "Desert Coastal Palace: Golden towers rise from a palm-covered coastal island, joining domes, terraces and waterfront approaches into a compact palace setting.",
+    "h1": "Desert Coastal Palace",
+    "entities": [
+      "Desert Coastal Palace",
+      "Mythos Creations",
+      "donut_ish"
+    ],
+    "verificationNeeded": "Descriptive label based on the existing artwork; an original titled post has not been conclusively matched.",
+    "summary": "Golden towers rise from a palm-covered coastal island, joining domes, terraces and waterfront approaches into a compact palace setting.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/donut_ish.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query Desert Coastal Palace Minecraft build; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/industrial-towers.html",
+    "intent": "visual research: Industrial Towers",
+    "primary": "Industrial Towers Minecraft build",
+    "secondary": [
+      "Minecraft science-fiction build",
+      "Minecraft futuristic architecture",
+      "Minecraft cinematic environment"
+    ],
+    "longTail": [
+      "Industrial Towers Minecraft gallery",
+      "Industrial Towers build images"
+    ],
+    "title": "Industrial Towers | Minecraft Build | Mythos",
+    "description": "Industrial Towers: Red industrial towers rise beside a large crane, combining exposed framing, dense facades and machinery at different heights.",
+    "h1": "Industrial Towers",
+    "entities": [
+      "Industrial Towers",
+      "Mythos Creations",
+      "donut_ish"
+    ],
+    "verificationNeeded": "Descriptive label based on the existing artwork; an original titled post has not been conclusively matched.",
+    "summary": "Red industrial towers rise beside a large crane, combining exposed framing, dense facades and machinery at different heights.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/donut_ish.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query Industrial Towers Minecraft build; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/luminous-forest.html",
+    "intent": "visual research: Luminous Forest",
+    "primary": "Luminous Forest Minecraft build",
+    "secondary": [
+      "Minecraft terrain design",
+      "Minecraft landscape build",
+      "Minecraft environment design"
+    ],
+    "longTail": [
+      "Luminous Forest Minecraft gallery",
+      "Luminous Forest build images"
+    ],
+    "title": "Luminous Forest | Minecraft Build | Mythos",
+    "description": "Luminous Forest: Glowing blue and green foliage surrounds a small architectural structure in a dark forest scene.",
+    "h1": "Luminous Forest",
+    "entities": [
+      "Luminous Forest",
+      "Mythos Creations",
+      "donut_ish"
+    ],
+    "verificationNeeded": "Descriptive label based on the existing artwork; an original titled post has not been conclusively matched.",
+    "summary": "Glowing blue and green foliage surrounds a small architectural structure in a dark forest scene.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/donut_ish.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query Luminous Forest Minecraft build; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/sunset-sea-arch.html",
+    "intent": "visual research: Sunset Sea Arch",
+    "primary": "Sunset Sea Arch Minecraft build",
+    "secondary": [
+      "Minecraft terrain design",
+      "Minecraft landscape build",
+      "Minecraft environment design"
+    ],
+    "longTail": [
+      "Sunset Sea Arch Minecraft gallery",
+      "Sunset Sea Arch build images"
+    ],
+    "title": "Sunset Sea Arch | Minecraft Build | Mythos",
+    "description": "Sunset Sea Arch: A natural rock arch frames the setting sun above calm water, with vegetation tracing the silhouette of the stone.",
+    "h1": "Sunset Sea Arch",
+    "entities": [
+      "Sunset Sea Arch",
+      "Mythos Creations",
+      "donut_ish"
+    ],
+    "verificationNeeded": "Descriptive label based on the existing artwork; an original titled post has not been conclusively matched.",
+    "summary": "A natural rock arch frames the setting sun above calm water, with vegetation tracing the silhouette of the stone.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/donut_ish.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query Sunset Sea Arch Minecraft build; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/nitric-palace.html",
+    "intent": "visual research: Nitric Palace",
+    "primary": "Nitric Palace Minecraft build",
+    "secondary": [
+      "Minecraft architectural build",
+      "Minecraft fantasy architecture",
+      "Minecraft building composition"
+    ],
+    "longTail": [
+      "Nitric Palace Minecraft gallery",
+      "Nitric Palace build images"
+    ],
+    "title": "Nitric Palace | Minecraft Build | Mythos",
+    "description": "Nitric Palace: A symmetrical white palace overlooks a blue waterfront, with formal lawns, layered terraces and long colonnades guiding the approach.",
+    "h1": "Nitric Palace",
+    "entities": [
+      "Nitric Palace",
+      "Mythos Creations",
+      "lakeshore5"
+    ],
+    "verificationNeeded": "Named Nitric Palace card and exact primary image; matching palace layout in remaining views.",
+    "summary": "A symmetrical white palace overlooks a blue waterfront, with formal lawns, layered terraces and long colonnades guiding the approach.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/lakeshore5.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query Nitric Palace Minecraft build; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/armored-warrior.html",
+    "intent": "visual research: Armored Warrior",
+    "primary": "Dragon Slayer Minecraft sculpture",
+    "secondary": [
+      "Minecraft organic sculpture",
+      "Minecraft voxel art",
+      "Minecraft character sculpture"
+    ],
+    "longTail": [
+      "Dragon Slayer Minecraft gallery",
+      "Dragon Slayer build images"
+    ],
+    "title": "Dragon Slayer | Minecraft Sculpture | Mythos",
+    "description": "Dragon Slayer: A horned armored figure holds a curved weapon, with red accents and a dark flowing cape emphasizing its stance.",
+    "h1": "Dragon Slayer",
+    "entities": [
+      "Dragon Slayer",
+      "Mythos Creations",
+      "magik"
+    ],
+    "verificationNeeded": "Descriptive label based on the existing artwork; an original titled post has not been conclusively matched.",
+    "summary": "A horned armored figure holds a curved weapon, with red accents and a dark flowing cape emphasizing its stance.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/magik.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query Dragon Slayer Minecraft sculpture; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/anime-fighter.html",
+    "intent": "visual research: Anime Fighter",
+    "primary": "Ribbit Minecraft sculpture",
+    "secondary": [
+      "Minecraft organic sculpture",
+      "Minecraft voxel art",
+      "Minecraft character sculpture"
+    ],
+    "longTail": [
+      "Ribbit Minecraft gallery",
+      "Ribbit build images"
+    ],
+    "title": "Ribbit | Minecraft Sculpture | Mythos",
+    "description": "Ribbit: A dark-haired figure stands in a wide fighting pose, with gloves, boots and a fitted outfit outlined against a plain background.",
+    "h1": "Ribbit",
+    "entities": [
+      "Ribbit",
+      "Mythos Creations",
+      "magik"
+    ],
+    "verificationNeeded": "Descriptive label based on the existing artwork; an original titled post has not been conclusively matched.",
+    "summary": "A dark-haired figure stands in a wide fighting pose, with gloves, boots and a fitted outfit outlined against a plain background.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/magik.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query Ribbit Minecraft sculpture; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/crimson-portrait.html",
+    "intent": "visual research: Crimson Portrait",
+    "primary": "Crimson Portrait Minecraft sculpture",
+    "secondary": [
+      "Minecraft organic sculpture",
+      "Minecraft voxel art",
+      "Minecraft character sculpture"
+    ],
+    "longTail": [
+      "Crimson Portrait Minecraft gallery",
+      "Crimson Portrait build images"
+    ],
+    "title": "Crimson Portrait | Minecraft Sculpture | Mythos",
+    "description": "Crimson Portrait: A profile portrait is framed by a red circular motif, with contrasting dark clothing and sculpted facial details.",
+    "h1": "Crimson Portrait",
+    "entities": [
+      "Crimson Portrait",
+      "Mythos Creations",
+      "magik"
+    ],
+    "verificationNeeded": "Descriptive label based on the existing artwork; an original titled post has not been conclusively matched.",
+    "summary": "A profile portrait is framed by a red circular motif, with contrasting dark clothing and sculpted facial details.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/magik.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query Crimson Portrait Minecraft sculpture; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/floral-skull.html",
+    "intent": "visual research: Floral Skull",
+    "primary": "Flowers Minecraft sculpture",
+    "secondary": [
+      "Minecraft organic sculpture",
+      "Minecraft voxel art",
+      "Minecraft character sculpture"
+    ],
+    "longTail": [
+      "Flowers Minecraft gallery",
+      "Flowers build images"
+    ],
+    "title": "Flowers | Minecraft Sculpture | Mythos",
+    "description": "Flowers: A pale skull and curved horns frame a branch of red flowers, with dark trailing forms giving the sculpture a vertical composition.",
+    "h1": "Flowers",
+    "entities": [
+      "Flowers",
+      "Mythos Creations",
+      "magik"
+    ],
+    "verificationNeeded": "Descriptive label based on the existing artwork; an original titled post has not been conclusively matched.",
+    "summary": "A pale skull and curved horns frame a branch of red flowers, with dark trailing forms giving the sculpture a vertical composition.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/magik.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query Flowers Minecraft sculpture; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/mellow-summer-morning.html",
+    "intent": "visual research: mellow summer morning",
+    "primary": "mellow summer morning Minecraft build",
+    "secondary": [
+      "Minecraft terrain design",
+      "Minecraft landscape build",
+      "Minecraft environment design"
+    ],
+    "longTail": [
+      "mellow summer morning Minecraft gallery",
+      "mellow summer morning build images"
+    ],
+    "title": "mellow summer morning | Minecraft Build | Mythos",
+    "description": "mellow summer morning: A sunlit village sits below a cliff-top tower, with birds crossing the pale sky and green slopes opening into the distance.",
+    "h1": "mellow summer morning",
+    "entities": [
+      "mellow summer morning",
+      "Mythos Creations",
+      "nitm"
+    ],
+    "verificationNeeded": "Near-identical original pbs.twimg.com image. Title and original post URL read through public mirror xitter.gq/grzemilia; direct X page unavailable.",
+    "summary": "A sunlit village sits below a cliff-top tower, with birds crossing the pale sky and green slopes opening into the distance.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/nitm.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query mellow summer morning Minecraft build; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/reflections.html",
+    "intent": "visual research: reflections",
+    "primary": "reflections Minecraft build",
+    "secondary": [
+      "Minecraft terrain design",
+      "Minecraft landscape build",
+      "Minecraft environment design"
+    ],
+    "longTail": [
+      "reflections Minecraft gallery",
+      "reflections build images"
+    ],
+    "title": "reflections | Minecraft Build | Mythos",
+    "description": "reflections: A wooded shoreline and wooden walkway meet still water beneath layers of mist, emphasizing the reflection and quiet depth of the forest.",
+    "h1": "reflections",
+    "entities": [
+      "reflections",
+      "Mythos Creations",
+      "nitm"
+    ],
+    "verificationNeeded": "Near-identical original pbs.twimg.com image. Title and original post URL read through public mirror xitter.gq/grzemilia; direct X page unavailable.",
+    "summary": "A wooded shoreline and wooden walkway meet still water beneath layers of mist, emphasizing the reflection and quiet depth of the forest.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/nitm.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query reflections Minecraft build; general team intent stays on the homepage."
+  },
+  {
+    "url": "projects/dwarven-outpost.html",
+    "intent": "visual research: Dwarven Outpost",
+    "primary": "Dwarven Outpost Minecraft build",
+    "secondary": [
+      "Minecraft terrain design",
+      "Minecraft landscape build",
+      "Minecraft environment design"
+    ],
+    "longTail": [
+      "Dwarven Outpost Minecraft gallery",
+      "Minecraft dwarven mountain outpost"
+    ],
+    "title": "Dwarven Outpost | Minecraft Build | Mythos",
+    "description": "A dwarven outpost set among mountain ridges, rocky canyons and a riverside gorge, with bridges and planted ledges connecting the landscape.",
+    "h1": "Dwarven Outpost",
+    "entities": [
+      "Dwarven Outpost",
+      "Jetblade3000",
+      "Mythos Creations"
+    ],
+    "verificationNeeded": "Project name and grouping confirmed by the owner on December 8, 2026.",
+    "summary": "A dwarven outpost set among mountain ridges, rocky canyons and a riverside gorge, with bridges and planted ledges connecting the landscape.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/jetblade3000.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the Dwarven Outpost project query."
   }
 ]

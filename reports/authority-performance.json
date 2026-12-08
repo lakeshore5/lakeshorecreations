@@ -1,0 +1,372 @@
+{
+  "checked": "2026-12-07",
+  "tool": "Lighthouse 13.7.0 / locally installed Google Chrome",
+  "baseline": "Git HEAD before current changes; local Python HTTP server on 127.0.0.1:8782",
+  "final": "Final local implementation on 127.0.0.1:8783",
+  "method": "One audit per route/device; Lighthouse mobile simulated throttling; desktop 1440x900, 40ms RTT, 10240Kbps, CPU slowdown 1. Reproducible script scripts/audit-performance.cjs. Results are lab estimates, not production field metrics.",
+  "limitations": [
+    "No field INP measured; TBT is a lab responsiveness indicator, not a substitute.",
+    "Local server does not reproduce production compression/CDN/cache/TLS behavior.",
+    "Longer published Kolanii heading became the mobile LCP candidate; mobile project regressed to 5.33s. Retained accurate title and existing animation.",
+    "Mobile home and portfolio remain above 2.5s LCP.",
+    "Single runs are variable; scores are diagnostic, not ranking promises."
+  ],
+  "comparison": [
+    {
+      "device": "mobile",
+      "page": "home",
+      "performance_before": 75,
+      "performance_after": 75,
+      "LCP_before_ms": 12679,
+      "LCP_after_ms": 8252,
+      "bytes_before": 4488091,
+      "bytes_after": 3639290,
+      "CLS_before": 0,
+      "CLS_after": 0,
+      "TBT_before_ms": 0,
+      "TBT_after_ms": 0,
+      "accessibility_after": 100,
+      "SEO_after": 100
+    },
+    {
+      "device": "mobile",
+      "page": "portfolio",
+      "performance_before": 74,
+      "performance_after": 74,
+      "LCP_before_ms": 12304,
+      "LCP_after_ms": 8554,
+      "bytes_before": 3388900,
+      "bytes_after": 3183590,
+      "CLS_before": 0,
+      "CLS_after": 0,
+      "TBT_before_ms": 0,
+      "TBT_after_ms": 0,
+      "accessibility_after": 100,
+      "SEO_after": 100
+    },
+    {
+      "device": "mobile",
+      "page": "builder",
+      "performance_before": 98,
+      "performance_after": 97,
+      "LCP_before_ms": 1954,
+      "LCP_after_ms": 2104,
+      "bytes_before": 3708782,
+      "bytes_after": 1875678,
+      "CLS_before": 0,
+      "CLS_after": 0,
+      "TBT_before_ms": 0,
+      "TBT_after_ms": 0,
+      "accessibility_after": 100,
+      "SEO_after": 100
+    },
+    {
+      "device": "mobile",
+      "page": "project",
+      "performance_before": 100,
+      "performance_after": 80,
+      "LCP_before_ms": 1504,
+      "LCP_after_ms": 5328,
+      "bytes_before": 2294652,
+      "bytes_after": 1053814,
+      "CLS_before": 0,
+      "CLS_after": 0,
+      "TBT_before_ms": 0,
+      "TBT_after_ms": 0,
+      "accessibility_after": 100,
+      "SEO_after": 100
+    },
+    {
+      "device": "desktop",
+      "page": "home",
+      "performance_before": 89,
+      "performance_after": 89,
+      "LCP_before_ms": 2186,
+      "LCP_after_ms": 2185,
+      "bytes_before": 4497721,
+      "bytes_after": 4066138,
+      "CLS_before": 0,
+      "CLS_after": 0,
+      "TBT_before_ms": 0,
+      "TBT_after_ms": 0,
+      "accessibility_after": 100,
+      "SEO_after": 100
+    },
+    {
+      "device": "desktop",
+      "page": "portfolio",
+      "performance_before": 93,
+      "performance_after": 93,
+      "LCP_before_ms": 1724,
+      "LCP_after_ms": 1764,
+      "bytes_before": 2328373,
+      "bytes_after": 2353827,
+      "CLS_before": 0,
+      "CLS_after": 0,
+      "TBT_before_ms": 0,
+      "TBT_after_ms": 0,
+      "accessibility_after": 100,
+      "SEO_after": 100
+    },
+    {
+      "device": "desktop",
+      "page": "builder",
+      "performance_before": 92,
+      "performance_after": 95,
+      "LCP_before_ms": 1885,
+      "LCP_after_ms": 1505,
+      "bytes_before": 2638819,
+      "bytes_after": 1823406,
+      "CLS_before": 0,
+      "CLS_after": 0,
+      "TBT_before_ms": 0,
+      "TBT_after_ms": 0,
+      "accessibility_after": 100,
+      "SEO_after": 100
+    },
+    {
+      "device": "desktop",
+      "page": "project",
+      "performance_before": 97,
+      "performance_after": 97,
+      "LCP_before_ms": 1224,
+      "LCP_after_ms": 1204,
+      "bytes_before": 1275617,
+      "bytes_after": 1288932,
+      "CLS_before": 0,
+      "CLS_after": 0,
+      "TBT_before_ms": 0,
+      "TBT_after_ms": 0,
+      "accessibility_after": 100,
+      "SEO_after": 100
+    }
+  ],
+  "before": [
+    {
+      "phase": "before",
+      "formFactor": "mobile",
+      "name": "home",
+      "scores": {
+        "performance": 75,
+        "accessibility": 100,
+        "seo": 100
+      },
+      "lcp_ms": 12679.143500000002,
+      "cls": 0,
+      "tbt_ms": 0,
+      "bytes": 4488091
+    },
+    {
+      "phase": "before",
+      "formFactor": "mobile",
+      "name": "portfolio",
+      "scores": {
+        "performance": 74,
+        "accessibility": 100,
+        "seo": 100
+      },
+      "lcp_ms": 12304.2552,
+      "cls": 0,
+      "tbt_ms": 0,
+      "bytes": 3388900
+    },
+    {
+      "phase": "before",
+      "formFactor": "mobile",
+      "name": "builder",
+      "scores": {
+        "performance": 98,
+        "accessibility": 100,
+        "seo": 100
+      },
+      "lcp_ms": 1954.2839,
+      "cls": 0,
+      "tbt_ms": 0,
+      "bytes": 3708782
+    },
+    {
+      "phase": "before",
+      "formFactor": "mobile",
+      "name": "project",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "seo": 100
+      },
+      "lcp_ms": 1503.86,
+      "cls": 0,
+      "tbt_ms": 0,
+      "bytes": 2294652
+    },
+    {
+      "phase": "before",
+      "formFactor": "desktop",
+      "name": "home",
+      "scores": {
+        "performance": 89,
+        "accessibility": 100,
+        "seo": 100
+      },
+      "lcp_ms": 2185.6749,
+      "cls": 0,
+      "tbt_ms": 0,
+      "bytes": 4497721
+    },
+    {
+      "phase": "before",
+      "formFactor": "desktop",
+      "name": "portfolio",
+      "scores": {
+        "performance": 93,
+        "accessibility": 100,
+        "seo": 100
+      },
+      "lcp_ms": 1724.2002000000002,
+      "cls": 0,
+      "tbt_ms": 0,
+      "bytes": 2328373
+    },
+    {
+      "phase": "before",
+      "formFactor": "desktop",
+      "name": "builder",
+      "scores": {
+        "performance": 92,
+        "accessibility": 100,
+        "seo": 100
+      },
+      "lcp_ms": 1884.5391,
+      "cls": 0,
+      "tbt_ms": 0,
+      "bytes": 2638819
+    },
+    {
+      "phase": "before",
+      "formFactor": "desktop",
+      "name": "project",
+      "scores": {
+        "performance": 97,
+        "accessibility": 100,
+        "seo": 100
+      },
+      "lcp_ms": 1224.1635,
+      "cls": 0,
+      "tbt_ms": 0,
+      "bytes": 1275617
+    }
+  ],
+  "after": [
+    {
+      "phase": "final",
+      "formFactor": "mobile",
+      "name": "home",
+      "scores": {
+        "performance": 75,
+        "accessibility": 100,
+        "seo": 100
+      },
+      "lcp_ms": 8252.459799999999,
+      "cls": 0,
+      "tbt_ms": 0,
+      "bytes": 3639290
+    },
+    {
+      "phase": "final",
+      "formFactor": "mobile",
+      "name": "portfolio",
+      "scores": {
+        "performance": 74,
+        "accessibility": 100,
+        "seo": 100
+      },
+      "lcp_ms": 8554.106600000001,
+      "cls": 0,
+      "tbt_ms": 0,
+      "bytes": 3183590
+    },
+    {
+      "phase": "final",
+      "formFactor": "mobile",
+      "name": "builder",
+      "scores": {
+        "performance": 97,
+        "accessibility": 100,
+        "seo": 100
+      },
+      "lcp_ms": 2104.0451000000003,
+      "cls": 0,
+      "tbt_ms": 0,
+      "bytes": 1875678
+    },
+    {
+      "phase": "final",
+      "formFactor": "mobile",
+      "name": "project",
+      "scores": {
+        "performance": 80,
+        "accessibility": 100,
+        "seo": 100
+      },
+      "lcp_ms": 5328.1556,
+      "cls": 0,
+      "tbt_ms": 0,
+      "bytes": 1053814
+    },
+    {
+      "phase": "final",
+      "formFactor": "desktop",
+      "name": "home",
+      "scores": {
+        "performance": 89,
+        "accessibility": 100,
+        "seo": 100
+      },
+      "lcp_ms": 2184.741459789212,
+      "cls": 0,
+      "tbt_ms": 0,
+      "bytes": 4066138
+    },
+    {
+      "phase": "final",
+      "formFactor": "desktop",
+      "name": "portfolio",
+      "scores": {
+        "performance": 93,
+        "accessibility": 100,
+        "seo": 100
+      },
+      "lcp_ms": 1764.3206,
+      "cls": 0,
+      "tbt_ms": 0,
+      "bytes": 2353827
+    },
+    {
+      "phase": "final",
+      "formFactor": "desktop",
+      "name": "builder",
+      "scores": {
+        "performance": 95,
+        "accessibility": 100,
+        "seo": 100
+      },
+      "lcp_ms": 1504.5726,
+      "cls": 0,
+      "tbt_ms": 0,
+      "bytes": 1823406
+    },
+    {
+      "phase": "final",
+      "formFactor": "desktop",
+      "name": "project",
+      "scores": {
+        "performance": 97,
+        "accessibility": 100,
+        "seo": 100
+      },
+      "lcp_ms": 1204.0441999999998,
+      "cls": 0,
+      "tbt_ms": 0,
+      "bytes": 1288932
+    }
+  ]
+}

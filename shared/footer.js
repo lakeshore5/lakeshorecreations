@@ -25,6 +25,7 @@ function loadFooter() {
                         <li><a href="./">Home</a></li>
                         <li><a href="portfolio.html">Portfolio</a></li>
                         <li><a href="builders.html">Builders</a></li>
+                        <li><a href="services.html">Services</a></li>
                         <li><a href="about.html">About</a></li>
                         <li><a href="contact.html">Contact</a></li>
                     </ul>

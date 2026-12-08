@@ -65,6 +65,25 @@
         <image:image><image:loc>https://mythosbuilds.com/builds/donut_ish/donutcave3.webp</image:loc></image:image>
         <image:image><image:loc>https://mythosbuilds.com/builds/donut_ish/WorldCity.webp</image:loc></image:image>
         <image:image><image:loc>https://mythosbuilds.com/builds/LiejumCas/CasBoneImmersive.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/Dampu/DampuAthion1.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/InfinityBuilds/Infinitystarwars.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/Jetblade3000/JetbladeMountain1.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/Jetblade3000/JetbladeSpace1.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/LiejumCas/medievalhodge.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/creeper5777/creepermartian.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/donut_ish/donutcontest.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/donut_ish/donutcool.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/donut_ish/donutdesertcollab.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/donut_ish/donutgear.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/donut_ish/donuthalo.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/donut_ish/donutsun.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/NitricPalace.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/magik/magikaction.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/magik/magikanime3.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/magik/magikblood.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/magik/magikflowers.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/nitm/Mellow%20Summer%20Morning.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/nitm/Reflections.webp</image:loc></image:image>
     </url>
     <url>
         <loc>https://mythosbuilds.com/builders.html</loc>
@@ -201,6 +220,59 @@
         <image:image><image:loc>https://mythosbuilds.com/builds/creeper5777/creepgccathedral.webp</image:loc></image:image>
         <image:image><image:loc>https://mythosbuilds.com/builds/creeper5777/creepinterior.webp</image:loc></image:image>
         <image:image><image:loc>https://mythosbuilds.com/builds/creeper5777/michaelreal.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/SpaceChristmas.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/SpaceChristmasAngle.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/SpaceChristmasBack.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/SpaceChristmasCandy.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/SpaceChristmasCinematic.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/SpaceChristmasDetail.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/SpaceChristmasFacade.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/SpaceChristmasIslands.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/SpaceChristmasShip.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/SpaceChristmasImmersive.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/SpaceChristmasImmersive2.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/SpaceChristmasImmersive3.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/CMACinematic.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/CMAAerial.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/CMAClose.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/CMAImmersive.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/CMALake.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/CMAPVP.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/CMAPalace.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/CMASide.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/CMATerra.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/CMAVillage.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/CMAImmersive2.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/FutureX.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/FutureXAerial.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/FutureXBastion.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/FutureXCity.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/FutureXClose.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/FutureXLab.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/FutureXImmersive.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/FutureXImmersive2.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/XenosCastle.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/XenosCastleGround.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/XenosCastleInside.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/XenosCastleOut.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/XenosCastleImmersive.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/XenosCastleImmersive2.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/XenosCastleImmersive3.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/XenosCastleAerial.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/SkuxxVerse.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/SkuxxverseAerial.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/SkuxxVerse1.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/SkuxxVerse2.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/SkuxxVerse3.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/SkuxxVerse4.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/SkuxxVerse5.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/SkuxxVerse6.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/SkuxxVerse7.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/DragonPoint.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/DragonPointBack.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/DragonPointDragon.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/DragonPointGround.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/DragonPointVillage.webp</image:loc></image:image>
     </url>
     <url>
         <loc>https://mythosbuilds.com/builders/lixjum.html</loc>
@@ -247,6 +319,13 @@
         <image:image><image:loc>https://mythosbuilds.com/builds/InfinityBuilds/InfinityJungle.webp</image:loc></image:image>
         <image:image><image:loc>https://mythosbuilds.com/builds/InfinityBuilds/Infinitymonkey.webp</image:loc></image:image>
         <image:image><image:loc>https://mythosbuilds.com/builds/InfinityBuilds/Infinitystarwars.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/SkullCastle.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/SkullCastleBackSide.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/SkullCastleFrontDetails.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/SkullCastleSide.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/SkullCastleImmersion.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/SkullCastleImmersion2.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/SkullCastleBackAerial.webp</image:loc></image:image>
     </url>
     <url>
         <loc>https://mythosbuilds.com/builders/magik.html</loc>
@@ -272,6 +351,13 @@
         <image:image><image:loc>https://mythosbuilds.com/builds/Jetblade3000/JetbladeMountain2.webp</image:loc></image:image>
         <image:image><image:loc>https://mythosbuilds.com/builds/Jetblade3000/JetbladeMountain3.webp</image:loc></image:image>
         <image:image><image:loc>https://mythosbuilds.com/builds/Jetblade3000/JetbladeSpace1.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/SkullCastle.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/SkullCastleBackSide.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/SkullCastleFrontDetails.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/SkullCastleSide.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/SkullCastleImmersion.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/SkullCastleImmersion2.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/SkullCastleBackAerial.webp</image:loc></image:image>
     </url>
     <url>
         <loc>https://mythosbuilds.com/builders/dampu.html</loc>
@@ -352,6 +438,7 @@
         <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/OrientalInterior.webp</image:loc></image:image>
         <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/OrientalInterior2.webp</image:loc></image:image>
         <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/OrientalInterior3.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/OrientalAerial.webp</image:loc></image:image>
     </url>
     <url>
         <loc>https://mythosbuilds.com/projects/skull-castle.html</loc>
@@ -361,6 +448,7 @@
         <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/SkullCastleSide.webp</image:loc></image:image>
         <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/SkullCastleImmersion.webp</image:loc></image:image>
         <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/SkullCastleImmersion2.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/SkullCastleBackAerial.webp</image:loc></image:image>
     </url>
     <url>
         <loc>https://mythosbuilds.com/projects/le-duc-chateau.html</loc>
@@ -462,6 +550,7 @@
         <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/XenosCastleImmersive.webp</image:loc></image:image>
         <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/XenosCastleImmersive2.webp</image:loc></image:image>
         <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/XenosCastleImmersive3.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/XenosCastleAerial.webp</image:loc></image:image>
     </url>
     <url>
         <loc>https://mythosbuilds.com/projects/palais-lumiere.html</loc>
@@ -512,6 +601,18 @@
         <image:image><image:loc>https://mythosbuilds.com/builds/donut_ish/donutevergreen.webp</image:loc></image:image>
     </url>
     <url>
+        <loc>https://mythosbuilds.com/projects/sci-fi-island.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/donut_ish/donutbighero.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/twilight-temple.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/donut_ish/Donutmood.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/sci-fi-spawn.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/donut_ish/donutspawn.webp</image:loc></image:image>
+    </url>
+    <url>
         <loc>https://mythosbuilds.com/projects/desert-palace.html</loc>
         <image:image><image:loc>https://mythosbuilds.com/builds/LiejumCas/desertpalacefinalreallyreal.webp</image:loc></image:image>
         <image:image><image:loc>https://mythosbuilds.com/builds/LiejumCas/desertpalaceimmersive.webp</image:loc></image:image>
@@ -520,5 +621,274 @@
         <image:image><image:loc>https://mythosbuilds.com/builds/LiejumCas/desertpalaceimmersive4.webp</image:loc></image:image>
         <image:image><image:loc>https://mythosbuilds.com/builds/LiejumCas/desertpalaceimmersive5.webp</image:loc></image:image>
         <image:image><image:loc>https://mythosbuilds.com/builds/LiejumCas/savanafinal.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/adventus-mortis.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/DeathAltar.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/monkey.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/InfinityBuilds/Infinitymonkey.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/jungle-build.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/InfinityBuilds/InfinityJungle.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/st-michael.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/creeper5777/michaelreal.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/dragon-head.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/magik/magikdragon.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/bird.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/magik/magikbird.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/sculpture.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/magik/magiksculpture.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/side-profile.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/magik/magikface.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/stare.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/magik/magikface2.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/portrait.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/magik/magikface3.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/reaper-mouse.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/magik/magikmouse.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/anime-pose.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/magik/magikanime.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/anime-pose-ii.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/magik/magikanime2.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/anime-pose-iii.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/magik/magikanime4.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/woman-organic.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/WomanOrganic.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/gothic-cathedral.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/creeper5777/creepgccathedral.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/cathedral-interior.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/creeper5777/creepinterior.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/garden-gate.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/magik/magikgate.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/space-cinematic.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/SpaceCinematic.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/front-ss.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/FrontSS.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/PathSS.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/forgotten-shrine.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/donut_ish/donutbigmood.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/deserted-tropics.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/donut_ish/donutmood2.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/forgotten-city.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/donut_ish/donutcollab.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/cyber-city.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/donut_ish/donutcyber.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/sci-fi-citadel.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/donut_ish/donutfuture.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/jungle-metropolis.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/donut_ish/donutjunglecity.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/light-tower.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/donut_ish/donutlighttower.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/sapphire-palace.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/donut_ish/donutsaphire.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/space-collab.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/donut_ish/donutspacecollab.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/haunted-manor.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/donut_ish/donutspooky.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/star-destroyer.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/donut_ish/donutstardestroyer.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/tree-temple.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/donut_ish/donuttreetemple.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/tropical-island.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/donut_ish/donutisland.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/island-paradise.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/donut_ish/donutisland2.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/island-scene.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/donut_ish/donutislandscene.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/cave-iii.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/donut_ish/donutcave3.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/world-city.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/donut_ish/WorldCity.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/bone-immersive.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/LiejumCas/CasBoneImmersive.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/LiejumCas/bonestrucreal.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/LiejumCas/CasBoneImmersive2.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/dampu-athion-showcase.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/Dampu/DampuAthion1.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/Dampu/DampuAthion2.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/Dampu/DampuAthion3.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/death-star.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/InfinityBuilds/Infinitystarwars.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/dwarven-outpost.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/Jetblade3000/JetbladeMountain1.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/Jetblade3000/JetbladeMountain2.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/Jetblade3000/JetbladeMountain3.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/alien-channel.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/Jetblade3000/JetbladeSpace1.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/blackthorn-hideout.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/LiejumCas/medievalhodge.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/LiejumCas/medievalhodgeimmersive.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/martian-outpost.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/creeper5777/creepermartian.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/space-time-continuum.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/donut_ish/donutcontest.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/clifftop-castle.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/donut_ish/donutcool.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/desert-coastal-palace.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/donut_ish/donutdesertcollab.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/donut_ish/donutdesertcollab2.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/donut_ish/donutdesertcollab3.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/donut_ish/donutdesertcollab4.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/industrial-towers.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/donut_ish/donutgear.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/luminous-forest.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/donut_ish/donuthalo.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/sunset-sea-arch.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/donut_ish/donutsun.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/nitric-palace.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/NitricPalace.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/NitricPalaceAngle.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/NitricPalaceDepth.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/armored-warrior.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/magik/magikaction.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/anime-fighter.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/magik/magikanime3.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/crimson-portrait.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/magik/magikblood.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/floral-skull.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/magik/magikflowers.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/mellow-summer-morning.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/nitm/Mellow%20Summer%20Morning.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/reflections.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/nitm/Reflections.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/services.html</loc>
+
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/services/commissions.html</loc>
+
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/services/content-creators.html</loc>
+
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/services/minecraft-servers.html</loc>
+
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/services/architecture.html</loc>
+
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/services/terrain-worldbuilding.html</loc>
+
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/services/organic-sculpture.html</loc>
+
     </url>
 </urlset>

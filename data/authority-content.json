@@ -1,0 +1,1157 @@
+{
+  "sources": {
+    "studio": {
+      "url": "https://mythosbuilds.com/about.html",
+      "title": "Mythos studio and services",
+      "type": "studio publication",
+      "checked": "2026-12-07",
+      "supports": "Studio name, roster, leadership and advertised architecture, creator, server and custom-world services.",
+      "limitations": "Existing experience totals, publication count and unnamed software developer are not independently supported."
+    },
+    "roster": {
+      "url": "https://mythosbuilds.com/builders.html",
+      "title": "Mythos team directory",
+      "type": "studio publication",
+      "checked": "2026-12-07",
+      "supports": "Ten member identities and existing external portfolio associations.",
+      "limitations": "A gallery is a selection, not a complete career record; shared folder does not prove sole authorship."
+    },
+    "kolanii": {
+      "url": "https://www.planetminecraft.com/project/kolanii-contract-advanced-civilization/",
+      "title": "Mythos: Kolanii Contract — Advanced Civilization",
+      "type": "studio project credits",
+      "checked": "2026-12-07",
+      "supports": "Mythos production for Kolanii; lakeshore5 build lead; creeper5777 architectural lead; seven named builders.",
+      "limitations": "No dimensions, schedule, budget or task allocation beyond the two leads published."
+    },
+    "kolanii-video": {
+      "url": "https://www.youtube.com/watch?v=0jBEwg9wXj0",
+      "title": "Kolanii: You Can’t Escape This SMP",
+      "type": "client publication",
+      "checked": "2026-12-07",
+      "supports": "December 6, 2026 video description credits Mythos for the final farlands build; other Guild builds credited to NecronMinecraft.",
+      "limitations": "Verified indexed YouTube description; direct automated fetch unavailable. Do not attribute the entire video or all builds to Mythos."
+    },
+    "lakeshore-about": {
+      "url": "https://www.lakeshore5.com/about.html",
+      "title": "lakeshore5: background and career",
+      "type": "builder account",
+      "checked": "2026-12-07",
+      "supports": "Building since 2012, professional work since 2016, Qubion training, Athion staff and reviews, Xenos co-ownership, prior Marketplace contributions.",
+      "limitations": "Self-reported. Conflicting owner/co-owner wording and founding history held for review; university and architectural award names absent."
+    },
+    "loriostrond": {
+      "url": "https://www.lakeshore5.com/articles/building-loriostrond-athion-case-study.html",
+      "title": "lakeshore5: building Loriostrond",
+      "type": "builder case study",
+      "checked": "2026-12-07",
+      "supports": "Solo Athion project; 1,225 × 1,225; approximately seven months in 2018–March 2019; WorldEdit and VoxelSniper; Grand Creator achievement; shadow-led terrain method.",
+      "limitations": "Community-wide invention/adoption and rarity claims not independently verified; not repeated."
+    },
+    "skull": {
+      "url": "https://www.lakeshore5.com/articles/building-skull-castle-axiom-case-study.html",
+      "title": "lakeshore5: building Skull Castle with Axiom",
+      "type": "builder case study",
+      "checked": "2026-12-07",
+      "supports": "Personal weekend collaboration, not a studio commission; lakeshore5 terrain, castle and skull; InfinityBuilds bones and some trees; Jetblade3000 window and plant detailing; Axiom; Akkala Citadel reference.",
+      "limitations": "No Reddit view totals repeated."
+    },
+    "cma": {
+      "url": "https://www.lakeshore5.com/projects/cma-world.html",
+      "title": "lakeshore5: CMA NFT World",
+      "type": "builder project record",
+      "checked": "2026-12-07",
+      "supports": "CMA client; Xenos Builds; lakeshore5 with creeper5777; multi-biome world, palace, villages, lakes, PvP and player plots; finished major interiors.",
+      "limitations": ""
+    },
+    "futurex": {
+      "url": "https://www.lakeshore5.com/projects/futurex.html",
+      "title": "lakeshore5: FutureX",
+      "type": "builder project record",
+      "checked": "2026-12-07",
+      "supports": "Xenos Builds RPG environment by lakeshore5 with creeper5777; connected city districts, laboratories, bastions and finished interiors.",
+      "limitations": ""
+    },
+    "aurelios": {
+      "url": "https://www.lakeshore5.com/projects/aurelios.html",
+      "title": "lakeshore5: Aurelios",
+      "type": "builder project record",
+      "checked": "2026-12-07",
+      "supports": "Personal Athion work by lakeshore5; 609 × 609; Java 1.12.2; WorldEdit and VoxelSniper; underwater terrain and classical city.",
+      "limitations": ""
+    },
+    "yuanhua": {
+      "url": "https://www.lakeshore5.com/projects/yuanhua-pagoda.html",
+      "title": "lakeshore5: Yuanhua Pagoda",
+      "type": "builder project record",
+      "checked": "2026-12-07",
+      "supports": "2024 personal work by lakeshore5 on The Bakery; 501 × 501; WorldEdit and VoxelSniper; fantasy East-Asian architecture, dragon and partially completed interiors.",
+      "limitations": ""
+    },
+    "creeper": {
+      "url": "https://www.planetminecraft.com/member/creeper5777/",
+      "title": "creeper5777: Planet Minecraft portfolio",
+      "type": "builder portfolio",
+      "checked": "2026-12-07",
+      "supports": "Public Minecraft cathedral portfolio.",
+      "limitations": "No real-world architecture portfolio, named awards, institution or publication list located."
+    },
+    "cathedral": {
+      "url": "https://www.planetminecraft.com/project/solitary-cathedral/",
+      "title": "creeper5777: Solitary Cathedral",
+      "type": "builder project record",
+      "checked": "2026-12-07",
+      "supports": "2024 Solitary structure competition entry, built over two weeks; Gothic, Baroque and Romanesque influences; renders by lakeshore5; exterior complete, interior about 85% structurally complete and unfurnished.",
+      "limitations": "Publication date is September 2026, not build year. Site completion badge conflicts with detailed description; use the description."
+    },
+    "refuge": {
+      "url": "https://www.planetminecraft.com/project/cathedral-of-our-lady-of-refuge-2019/",
+      "title": "creeper5777: Cathedral of Our Lady of Refuge",
+      "type": "builder project record",
+      "checked": "2026-12-07",
+      "supports": "2018–19 Athion cathedral; Reims, Ely and Amiens influences; Grand Creator progression; deliberate palette constraints.",
+      "limitations": "Rank rarity not repeated. No inference of university qualifications."
+    },
+    "cathedral-collection": {
+      "url": "https://www.planetminecraft.com/project/various-cathedrals/",
+      "title": "creeper5777: Various Cathedrals",
+      "type": "builder portfolio",
+      "checked": "2026-12-07",
+      "supports": "Work on Athion, CreativeFun and BuildersRefuge.",
+      "limitations": "Community participation is not employment."
+    },
+    "everfall": {
+      "url": "https://everfall-studios.com/about",
+      "title": "Everfall Studios: the studio",
+      "type": "external studio publication",
+      "checked": "2026-12-07",
+      "supports": "Two-person studio names cashewnoot123 and liejum_; fantasy/historical architecture, cities, terrain and landmarks.",
+      "limitations": "Read live HTML metadata, public app bundle and rendered /about page. Mythos uses Lixjum; equivalence with liejum_ needs confirmation. Do not assign joint totals or all Everfall projects to individuals."
+    },
+    "everfall-work": {
+      "url": "https://everfall-studios.com/work",
+      "title": "Everfall Studios: project collection",
+      "type": "external studio portfolio",
+      "checked": "2026-12-07",
+      "supports": "Broader portfolio than Mythos shared gallery.",
+      "limitations": "Do not silently rename Mythos projects to Everfall titles or infer individual tasks."
+    },
+    "infinity": {
+      "url": "https://www.infinitybuildsmc.com/",
+      "title": "InfinityBuilds: personal portfolio",
+      "type": "builder portfolio",
+      "checked": "2026-12-07",
+      "supports": "Elephant, Jungle Build, dinosaur and plant assets, Minotaur, Death Star and character sculptures.",
+      "limitations": "No tenure, employer history, awards or software list given. Similar-name unrelated sites excluded."
+    },
+    "magik": {
+      "url": "https://x.com/Magik_builds",
+      "title": "magik: linked X profile",
+      "type": "existing official profile",
+      "checked": "2026-12-07",
+      "supports": "Existing Mythos-linked identity.",
+      "limitations": "Direct social access blocked. Mirrors show collaborative work but do not establish awards; a retweeted award belongs to another creator and was excluded."
+    },
+    "dampu-showcase": {
+      "url": "https://www.planetminecraft.com/project/athion-builder-showcase---dampu/",
+      "title": "Athion: Dampu builder showcase",
+      "type": "previous studio publication",
+      "checked": "2026-12-07",
+      "supports": "December 2016 showcase and completed internship; scene assembled from two layers for the render.",
+      "limitations": "Historical Athion work, not Mythos production."
+    },
+    "dampu-client": {
+      "url": "https://www.athion.net/athion-bt/projects/greek-lobby.html",
+      "title": "Athion: Greek Lobby",
+      "type": "previous studio project credits",
+      "checked": "2026-12-07",
+      "supports": "CorinthMC lobby credits Cakeicing, Lefserull and Dampu.",
+      "limitations": "No sole authorship or Mythos client relationship."
+    },
+    "dampu-community": {
+      "url": "https://www.athion.net/community/articles/?page=3",
+      "title": "Athion: Welcome Our New Mods",
+      "type": "community announcement",
+      "checked": "2026-12-07",
+      "supports": "June 25, 2015 appointment of Dampu as moderator.",
+      "limitations": "Historical role; not evidence of current staff membership."
+    },
+    "nitm": {
+      "url": "https://x.com/grzemilia",
+      "title": "nitm: linked X profile",
+      "type": "existing official profile",
+      "checked": "2026-12-07",
+      "supports": "Existing Mythos-linked social identity.",
+      "limitations": "Direct access blocked; search mirror links the handle to nitm and named scenes but insufficient to add tenure, awards or new identity aliases."
+    },
+    "donut-about": {
+      "url": "https://donut-ish.neocities.org/about",
+      "title": "donut_ish: professional background",
+      "type": "builder account",
+      "checked": "2026-12-07",
+      "supports": "Professional since 2016; WorldEdit, Arceon, VoxelSniper; prior team experience including Athion, Everbloom, Vaeron, Shapescape; links to official Minecraft features.",
+      "limitations": "Prior studio history is self-reported; no claim these studios are Mythos clients."
+    },
+    "donut-hydro": {
+      "url": "https://www.minecraft.net/en-us/article/water-and-sky",
+      "title": "Minecraft.net: Water and Sky",
+      "type": "independent editorial",
+      "checked": "2026-12-07",
+      "supports": "Hydro feature credits Donut and describes transparent-block holograms.",
+      "limitations": "Recognition of individual earlier work, not Mythos."
+    },
+    "donut-sequoia": {
+      "url": "https://www.minecraft.net/en-us/article/temple-trees",
+      "title": "Minecraft.net: A Temple in the Trees",
+      "type": "independent editorial",
+      "checked": "2026-12-07",
+      "supports": "Sequoia feature credits Donut; concept art and sketches informed architecture and terrain.",
+      "limitations": "Do not equate Sequoia with the similarly named Sequoia image without confirmation."
+    },
+    "visual": {
+      "url": "https://mythosbuilds.com/portfolio.html",
+      "title": "Mythos artwork and authored image inventory",
+      "type": "visual evidence",
+      "checked": "2026-12-07",
+      "supports": "Subjects and composition in existing galleries, as documented in data/image-descriptions.json.",
+      "limitations": "Visual evidence cannot establish client, tools, chronology or sole authorship."
+    },
+    "everfall-blackmere-castle": {
+      "url": "https://everfall-studios.com/work/blackmere-castle",
+      "title": "Everfall Studios: Blackmere Castle",
+      "type": "builder studio portfolio",
+      "checked": "2026-12-07",
+      "supports": "Published title and matching artwork.",
+      "limitations": "Does not identify each contributor’s tasks or establish a Mythos commission."
+    },
+    "everfall-zahira-desert": {
+      "url": "https://everfall-studios.com/work/zahira-desert",
+      "title": "Everfall Studios: Zahira Desert",
+      "type": "builder studio portfolio",
+      "checked": "2026-12-07",
+      "supports": "Published title and matching artwork.",
+      "limitations": "Does not identify each contributor’s tasks or establish a Mythos commission."
+    },
+    "owner-project-credits": {
+      "url": "https://mythosbuilds.com/builders/creeper5777.html",
+      "title": "Project credits confirmed by the studio owner",
+      "type": "owner instruction",
+      "checked": "2026-12-08",
+      "supports": "creeper5777 contribution to CMA NFT World, FutureX, Xenos Castle, SkuxxVerse, Dragon Point Castle and Christmas 2231.",
+      "limitations": "Owner confirmation; individual task allocation not supplied."
+    }
+  },
+  "builders": {
+    "lakeshore5": {
+      "intro": "Owner of Mythos Creations and a professional Minecraft builder since 2016. His work spans architecture, terrain and sculpture, with a background in Athion portfolio reviews and the solo Loriostrond project that earned Grand Creator rank.",
+      "specialties": [
+        "Terrain composition",
+        "Fantasy architecture",
+        "Organic sculpture"
+      ],
+      "sections": [
+        {
+          "heading": "Practice and community",
+          "text": "lakeshore5’s professional background began in 2016, following earlier building and Qubion training. His personal account describes Athion staff work from 2018, including portfolio reviews and mentoring, followed by Xenos Builds co-ownership and contributions to Marketplace productions through other studios.",
+          "sources": [
+            "lakeshore-about"
+          ]
+        },
+        {
+          "heading": "Terrain and recognition",
+          "text": "His solo Loriostrond project earned Athion’s Grand Creator rank. The accompanying case study explains a terrain workflow built around rock formations and the placement of shadow, alongside early architectural massing.",
+          "sources": [
+            "loriostrond"
+          ]
+        },
+        {
+          "heading": "Leading collaborative work",
+          "text": "For Mythos’s Kolanii commission, the published credits identify lakeshore5 as build lead. His earlier portfolio also includes individual work and collaborations; the project notes below identify those separately.",
+          "sources": [
+            "kolanii"
+          ]
+        }
+      ],
+      "projects": [
+        "kolanii-project",
+        "loriostrond",
+        "cma-palace",
+        "aurelios-the-lost-city",
+        "skull-castle"
+      ],
+      "services": [
+        "commissions",
+        "terrain-worldbuilding",
+        "architecture"
+      ],
+      "identities": []
+    },
+    "creeper5777": {
+      "intro": "Architectural Lead at Mythos Creations, with a Minecraft portfolio spanning cathedral design, palaces and science-fiction cities.",
+      "specialties": [
+        "Cathedral design",
+        "Architectural composition",
+        "Interiors"
+      ],
+      "sections": [
+        {
+          "heading": "Architecture through building",
+          "text": "creeper5777’s Cathedral of Our Lady of Refuge draws on Reims, Ely and Amiens. Built on Athion in 2018–19, it explored changes in materials and detailing across an imagined building history and contributed to his Grand Creator progression.",
+          "sources": [
+            "refuge"
+          ]
+        },
+        {
+          "heading": "Personal and studio work",
+          "text": "His Solitary Cathedral combines Gothic, Baroque and Romanesque forms. Earlier Xenos collaborations with lakeshore5 include CMA and FutureX; Mythos’s Kolanii showcase names him as architectural lead.",
+          "sources": [
+            "cathedral",
+            "cma",
+            "futurex",
+            "kolanii"
+          ]
+        },
+        {
+          "heading": "Community portfolio",
+          "text": "His published cathedral collection includes work on Athion, CreativeFun and BuildersRefuge, extending beyond the selection shown here.",
+          "sources": [
+            "cathedral-collection"
+          ]
+        }
+      ],
+      "projects": [
+        "kolanii-project",
+        "solitary-cathedral",
+        "cma-palace",
+        "futurex-station"
+      ],
+      "services": [
+        "architecture",
+        "commissions"
+      ],
+      "identities": []
+    },
+    "Lixjum": {
+      "intro": "Minecraft builder at Mythos Creations, represented here by a shared architectural collection with cashewnoot123.",
+      "specialties": [
+        "Fantasy architecture",
+        "Castle composition",
+        "Landscaped environments"
+      ],
+      "sections": [
+        {
+          "heading": "Shared architectural portfolio",
+          "text": "Blackmere Castle and Zahira Desert present two different approaches to monumental architecture: pointed towers above a wooded settlement, and domed buildings framed by desert rock. This is a joint collection with cashewnoot123; individual design responsibilities are not separated in the published gallery.",
+          "sources": [
+            "visual",
+            "roster"
+          ]
+        },
+        {
+          "heading": "Collaboration and further work",
+          "text": "Lixjum is named in Mythos’s Kolanii contributor list. The studio’s existing profile also links to Everfall Studios for a broader architectural portfolio.",
+          "sources": [
+            "kolanii",
+            "roster"
+          ]
+        }
+      ],
+      "projects": [
+        "kolanii-project",
+        "gothic-castle",
+        "desert-palace"
+      ],
+      "services": [
+        "architecture",
+        "content-creators"
+      ],
+      "identities": []
+    },
+    "cashewnoot123": {
+      "intro": "Minecraft builder at Mythos Creations, with architectural work shared here with Lixjum and a wider portfolio at Everfall Studios.",
+      "specialties": [
+        "Palace design",
+        "Fantasy settings",
+        "Architecture and landscape"
+      ],
+      "sections": [
+        {
+          "heading": "Architecture in context",
+          "text": "The shared Zahira Desert gallery places turquoise domes and courtyards among large rock formations. Blackmere Castle offers a different setting, with vertical stone architecture above a wooded town. Both galleries credit the shared collection rather than assigning each structure to one builder.",
+          "sources": [
+            "visual",
+            "roster"
+          ]
+        },
+        {
+          "heading": "Beyond this collection",
+          "text": "Everfall’s public studio page names cashewnoot123 and describes work across cities, landmarks and terrain. Mythos separately credits cashewnoot123 on the Kolanii commission.",
+          "sources": [
+            "everfall",
+            "kolanii"
+          ]
+        }
+      ],
+      "projects": [
+        "kolanii-project",
+        "desert-palace",
+        "gothic-castle"
+      ],
+      "services": [
+        "architecture",
+        "content-creators"
+      ],
+      "identities": []
+    },
+    "InfinityBuilds": {
+      "intro": "Minecraft builder at Mythos Creations whose wider personal portfolio includes creature sculpture, character work and environmental assets.",
+      "specialties": [
+        "Creature sculpture",
+        "Plant assets",
+        "Organic forms"
+      ],
+      "sections": [
+        {
+          "heading": "A broader sculpture practice",
+          "text": "The personal portfolio extends beyond the Jungle Build and Monkey images shown here. It includes an elephant, dinosaur assets, a Minotaur, plant collections, character sculptures and a Death Star build.",
+          "sources": [
+            "infinity"
+          ]
+        },
+        {
+          "heading": "Collaborative contributions",
+          "text": "For the personal Skull Castle collaboration, lakeshore5 credits InfinityBuilds with bone assets and some trees. InfinityBuilds is also listed among the builders on Mythos’s Kolanii commission.",
+          "sources": [
+            "skull",
+            "kolanii"
+          ]
+        }
+      ],
+      "projects": [
+        "skull-castle",
+        "kolanii-project"
+      ],
+      "services": [
+        "organic-sculpture",
+        "terrain-worldbuilding"
+      ],
+      "identities": []
+    },
+    "magik": {
+      "intro": "Minecraft builder at Mythos Creations, with a portfolio centered on sculptural portraits, creatures and posed figures.",
+      "specialties": [
+        "Voxel portraits",
+        "Creature anatomy",
+        "Character poses"
+      ],
+      "sections": [
+        {
+          "heading": "Sculpture and expression",
+          "text": "The selection moves between a horned dragon, a feathered bird and close studies of faces, hair and eyes. Larger posed figures show how gesture and silhouette can carry a character across a block-based medium. Garden Gate adds an architectural scene to the collection.",
+          "sources": [
+            "visual"
+          ]
+        },
+        {
+          "heading": "Exploring the work",
+          "text": "Compare the profile and frontal portrait views with the full-body figures in the gallery. These images document a range of sculptural subjects; the linked social portfolio provides a route to further work and its individual collaboration credits.",
+          "sources": [
+            "visual",
+            "magik"
+          ]
+        }
+      ],
+      "projects": [],
+      "services": [
+        "organic-sculpture",
+        "commissions"
+      ],
+      "identities": []
+    },
+    "Jetblade3000": {
+      "intro": "Minecraft builder at Mythos Creations, with terrain studies and documented contributions to collaborative builds.",
+      "specialties": [
+        "Mountain terrain",
+        "Rock formations",
+        "Landscape detailing"
+      ],
+      "sections": [
+        {
+          "heading": "Terrain studies",
+          "text": "The gallery explores jagged mountain ridges, wooded slopes and rocky landscape forms. These views emphasize the shape of the land and its relationship to vegetation, rather than a single architectural landmark.",
+          "sources": [
+            "visual"
+          ]
+        },
+        {
+          "heading": "Work with other builders",
+          "text": "lakeshore5’s Skull Castle account credits Jetblade3000 with extending window details and plant work through the castle and landscape. Mythos also names Jetblade3000 in the Kolanii project’s contributor list.",
+          "sources": [
+            "skull",
+            "kolanii"
+          ]
+        }
+      ],
+      "projects": [
+        "skull-castle",
+        "kolanii-project"
+      ],
+      "services": [
+        "terrain-worldbuilding",
+        "commissions"
+      ],
+      "identities": []
+    },
+    "Dampu": {
+      "intro": "Minecraft builder at Mythos Creations with published Athion build-team and community experience.",
+      "specialties": [
+        "Architectural scenes",
+        "Color and composition",
+        "Environment design"
+      ],
+      "sections": [
+        {
+          "heading": "Athion work",
+          "text": "Athion’s 2016 Dampu showcase describes a composition assembled from two separate layers during rendering. Its project notes distinguish the rendered scene from an ordinary in-game screenshot. Athion’s Greek Lobby for CorinthMC also credits Dampu alongside Cakeicing and Lefserull.",
+          "sources": [
+            "dampu-showcase",
+            "dampu-client"
+          ]
+        },
+        {
+          "heading": "Community contribution",
+          "text": "Athion announced Dampu’s appointment as a moderator in June 2015. That community role and the earlier commissioned work form part of Dampu’s own background, separate from Mythos productions.",
+          "sources": [
+            "dampu-community"
+          ]
+        }
+      ],
+      "projects": [],
+      "services": [
+        "architecture",
+        "minecraft-servers"
+      ],
+      "identities": []
+    },
+    "nitm": {
+      "intro": "Minecraft builder at Mythos Creations, with landscape scenes focused on atmosphere and a credited role in the Kolanii collaboration.",
+      "specialties": [
+        "Landscape atmosphere",
+        "Forest scenes",
+        "Environmental composition"
+      ],
+      "sections": [
+        {
+          "heading": "Landscape and atmosphere",
+          "text": "Mellow Summer Morning and the other selected scenes use wooded terrain, distant structures and changes in light to establish a setting. The gallery is a small selection of work, not a measure of the builder’s full experience.",
+          "sources": [
+            "visual"
+          ]
+        },
+        {
+          "heading": "Studio collaboration",
+          "text": "Mythos’s published Kolanii credits include nitm among the project’s seven builders. The linked social profile is the external portfolio supplied by the studio.",
+          "sources": [
+            "kolanii",
+            "nitm"
+          ]
+        }
+      ],
+      "projects": [
+        "kolanii-project"
+      ],
+      "services": [
+        "terrain-worldbuilding",
+        "content-creators"
+      ],
+      "identities": []
+    },
+    "donut_ish": {
+      "intro": "Minecraft builder at Mythos Creations whose independent work has been featured by Minecraft.net.",
+      "specialties": [
+        "Atmospheric environments",
+        "Cavern architecture",
+        "Science-fiction worlds"
+      ],
+      "sections": [
+        {
+          "heading": "Professional background",
+          "text": "donut_ish’s own biography dates professional building to 2016 and lists earlier work with teams including Athion, Everbloom Studios, Team Vaeron and Shapescape. His stated tools include WorldEdit, Arceon and VoxelSniper, alongside modeling and rendering software.",
+          "sources": [
+            "donut-about"
+          ]
+        },
+        {
+          "heading": "Published recognition",
+          "text": "Minecraft.net featured his Hydro build in Water and Sky, examining its transparent-block holograms. A Temple in the Trees covers Sequoia and its use of concept art and sketches. These are features of donut_ish’s individual work before this Mythos portfolio.",
+          "sources": [
+            "donut-hydro",
+            "donut-sequoia"
+          ]
+        },
+        {
+          "heading": "Selected environments",
+          "text": "The gallery below ranges from cavern settlements and futuristic towers to forest scenes and spacecraft. His personal website links to a wider collection and further professional background.",
+          "sources": [
+            "visual",
+            "donut-about"
+          ]
+        }
+      ],
+      "projects": [
+        "gothic-cave-system",
+        "evergreen"
+      ],
+      "services": [
+        "terrain-worldbuilding",
+        "minecraft-servers"
+      ],
+      "identities": [
+        "https://donut-ish.neocities.org/about"
+      ]
+    }
+  },
+  "projects": {
+    "kolanii-project": {
+      "attribution": "Mythos Creations commission for Kolanii",
+      "creators": [],
+      "contributors": [
+        "lakeshore5",
+        "creeper5777",
+        "cashewnoot123",
+        "Lixjum",
+        "Jetblade3000",
+        "nitm",
+        "InfinityBuilds"
+      ],
+      "facts": [
+        [
+          "Client",
+          "Kolanii"
+        ],
+        [
+          "Production",
+          "Mythos Creations"
+        ],
+        [
+          "Build lead",
+          "lakeshore5"
+        ],
+        [
+          "Architectural lead",
+          "creeper5777"
+        ]
+      ],
+      "sections": [
+        {
+          "heading": "A setting for a scripted Minecraft story",
+          "text": "Mythos created the final “farlands” build for Kolanii’s You Can’t Escape This SMP, published December 6, 2026. The video description credits this contribution separately from NecronMinecraft’s Guild-related builds.",
+          "sources": [
+            "kolanii-video"
+          ]
+        },
+        {
+          "heading": "Architecture and setting",
+          "text": "The gallery shows an ornate castle with tall towers, layered rooflines and a landscaped approach. Wide renders establish its silhouette; ground-level views show the architecture at player scale.",
+          "sources": [
+            "visual"
+          ]
+        },
+        {
+          "heading": "Production credits",
+          "text": "The studio’s Advanced Civilization showcase lists lakeshore5, creeper5777, cashewnoot123, Lixjum, Jetblade3000, nitm and InfinityBuilds. It identifies the two leads above; further individual task assignments are not published.",
+          "sources": [
+            "kolanii"
+          ]
+        }
+      ],
+      "related": [
+        "solitary-cathedral",
+        "skull-castle"
+      ],
+      "services": [
+        "content-creators",
+        "architecture"
+      ],
+      "organization": "Mythos Creations"
+    },
+    "loriostrond": {
+      "attribution": "Personal solo project by lakeshore5 on Athion",
+      "creators": [
+        "lakeshore5"
+      ],
+      "contributors": [],
+      "facts": [
+        [
+          "Scope",
+          "1,225 × 1,225 blocks"
+        ],
+        [
+          "Build period",
+          "2018–March 2019; approximately seven months"
+        ],
+        [
+          "Tools",
+          "WorldEdit and VoxelSniper"
+        ],
+        [
+          "Setting",
+          "Athion; Java 1.12.2"
+        ]
+      ],
+      "sections": [
+        {
+          "heading": "An elven city shaped with its landscape",
+          "text": "Loriostrond places a Tolkien-inspired citadel among valleys, lakes, forests and outlying structures. It was a personal Athion project, completed before Mythos.",
+          "sources": [
+            "loriostrond"
+          ]
+        },
+        {
+          "heading": "Composition and terrain",
+          "text": "lakeshore5’s account describes blocking out architectural masses before detailing and shaping rock around formations and shadow. The project earned his Grand Creator rank. The full case study documents that process and the review history.",
+          "sources": [
+            "loriostrond"
+          ]
+        }
+      ],
+      "related": [
+        "aurelios-the-lost-city",
+        "yuanhua-pagoda"
+      ],
+      "services": [
+        "terrain-worldbuilding",
+        "architecture"
+      ],
+      "organization": null
+    },
+    "cma-palace": {
+      "attribution": "CMA commission produced through Xenos Builds",
+      "creators": [
+        "lakeshore5",
+        "creeper5777"
+      ],
+      "contributors": [],
+      "facts": [
+        [
+          "Client",
+          "CMA"
+        ],
+        [
+          "Production",
+          "Xenos Builds"
+        ],
+        [
+          "Scope",
+          "Multi-biome world with palace, villages, lakes, PvP areas and player plots"
+        ]
+      ],
+      "sections": [
+        {
+          "heading": "The palace within a larger world",
+          "text": "The CMA NFT World gallery is a selection from the wider CMA world. Its purpose was to connect multiple settlements and uses within one environment, rather than present a standalone palace.",
+          "sources": [
+            "cma"
+          ]
+        },
+        {
+          "heading": "Terrain, architecture and interiors",
+          "text": "lakeshore5’s project record credits collaboration with creeper5777 under Xenos Builds. It describes terrain transitions between districts and completed interiors in the major structures. This is earlier studio experience represented in the Mythos members’ portfolios.",
+          "sources": [
+            "cma"
+          ]
+        }
+      ],
+      "related": [
+        "futurex-station",
+        "skuxxverse"
+      ],
+      "services": [
+        "minecraft-servers",
+        "terrain-worldbuilding"
+      ],
+      "organization": "Xenos Builds"
+    },
+    "aurelios-the-lost-city": {
+      "attribution": "Personal project by lakeshore5 on Athion",
+      "creators": [
+        "lakeshore5"
+      ],
+      "contributors": [],
+      "facts": [
+        [
+          "Scope",
+          "609 × 609 blocks"
+        ],
+        [
+          "Setting",
+          "Athion; Java 1.12.2"
+        ],
+        [
+          "Tools",
+          "WorldEdit and VoxelSniper"
+        ]
+      ],
+      "sections": [
+        {
+          "heading": "Designing beneath the water",
+          "text": "Aurelios combines a classical city with a deliberately shaped seabed. Rock ridges, aquatic planting and open areas organize the architecture within the underwater setting.",
+          "sources": [
+            "aurelios"
+          ]
+        },
+        {
+          "heading": "A city at several scales",
+          "text": "Aerial views establish the relationship between the terrain and city. Closer views show colonnades, ruins and interior chambers. The personal project record describes finished major interiors and a palette intended to support the underwater atmosphere.",
+          "sources": [
+            "aurelios"
+          ]
+        }
+      ],
+      "related": [
+        "loriostrond",
+        "futurex-station"
+      ],
+      "services": [
+        "terrain-worldbuilding",
+        "architecture"
+      ],
+      "organization": null
+    },
+    "futurex-station": {
+      "attribution": "Earlier Xenos Builds collaboration",
+      "creators": [
+        "lakeshore5",
+        "creeper5777"
+      ],
+      "contributors": [],
+      "facts": [
+        [
+          "Production",
+          "Xenos Builds"
+        ],
+        [
+          "Purpose",
+          "Science-fiction RPG environment"
+        ],
+        [
+          "Scope",
+          "City districts, skyscrapers, laboratories and bastions"
+        ]
+      ],
+      "sections": [
+        {
+          "heading": "A city designed for movement",
+          "text": "FutureX links a futuristic skyline to connected districts at ground level. Its project account emphasizes sightlines and circulation through the city, alongside its architecture.",
+          "sources": [
+            "futurex"
+          ]
+        },
+        {
+          "heading": "Beyond the skyline",
+          "text": "lakeshore5 and creeper5777 produced the project under Xenos Builds. Their record describes finished interiors throughout the skyscrapers, laboratories and bastions. The gallery presents both broad city views and closer studies of these structures.",
+          "sources": [
+            "futurex"
+          ]
+        }
+      ],
+      "related": [
+        "cma-palace",
+        "aurelios-the-lost-city"
+      ],
+      "services": [
+        "minecraft-servers",
+        "terrain-worldbuilding"
+      ],
+      "organization": "Xenos Builds"
+    },
+    "yuanhua-pagoda": {
+      "attribution": "Personal project by lakeshore5",
+      "creators": [
+        "lakeshore5"
+      ],
+      "contributors": [],
+      "facts": [
+        [
+          "Year",
+          "2024"
+        ],
+        [
+          "Scope",
+          "501 × 501 blocks"
+        ],
+        [
+          "Setting",
+          "The Bakery"
+        ],
+        [
+          "Tools",
+          "WorldEdit and VoxelSniper"
+        ]
+      ],
+      "sections": [
+        {
+          "heading": "Pagoda, garden and dragon",
+          "text": "Yuanhua Pagoda is a fantasy interpretation of East-Asian architectural forms. Tiered roofs and timber framing establish the tower’s silhouette, while landscaped paths and a dragon sculpture connect it to the grounds.",
+          "sources": [
+            "yuanhua"
+          ]
+        },
+        {
+          "heading": "Interiors at different scales",
+          "text": "The personal project record describes ceremonial spaces and smaller furnished rooms. Interior work is partial: some rooms remain unfinished. The gallery retains views of both the exterior composition and the completed interior areas.",
+          "sources": [
+            "yuanhua"
+          ]
+        }
+      ],
+      "related": [
+        "loriostrond",
+        "skull-castle"
+      ],
+      "services": [
+        "architecture",
+        "organic-sculpture"
+      ],
+      "organization": null
+    },
+    "solitary-cathedral": {
+      "attribution": "Personal competition build by creeper5777",
+      "creators": [
+        "creeper5777"
+      ],
+      "contributors": [
+        "lakeshore5"
+      ],
+      "facts": [
+        [
+          "Event",
+          "2024 Solitary structure competition"
+        ],
+        [
+          "Build time",
+          "Two weeks"
+        ],
+        [
+          "Renders",
+          "lakeshore5"
+        ]
+      ],
+      "sections": [
+        {
+          "heading": "A synthesis of architectural influences",
+          "text": "creeper5777’s original showcase describes Gothic and Baroque influences with Romanesque elements. The cathedral was a solo entry for the 2024 competition; its Planet Minecraft publication followed in 2026.",
+          "sources": [
+            "cathedral"
+          ]
+        },
+        {
+          "heading": "Completed exterior and developing interior",
+          "text": "The creator records a finished exterior and an interior approximately 85% structurally complete but unfurnished. lakeshore5 is credited for renders, rather than as a co-builder. No competition placement is claimed.",
+          "sources": [
+            "cathedral"
+          ]
+        }
+      ],
+      "related": [
+        "le-duc-chateau",
+        "yuanhua-pagoda"
+      ],
+      "services": [
+        "architecture"
+      ],
+      "organization": null
+    },
+    "skull-castle": {
+      "attribution": "Personal collaboration; not a Mythos or Xenos commission",
+      "creators": [
+        "lakeshore5"
+      ],
+      "contributors": [
+        "InfinityBuilds",
+        "Jetblade3000"
+      ],
+      "facts": [
+        [
+          "Build time",
+          "One weekend"
+        ],
+        [
+          "Primary tool",
+          "Axiom"
+        ],
+        [
+          "Reference",
+          "Akkala Citadel Ruins, Breath of the Wild"
+        ]
+      ],
+      "sections": [
+        {
+          "heading": "One composition, three contributors",
+          "text": "lakeshore5 created the terrain, castle and central skull. InfinityBuilds contributed bone forms and some trees; Jetblade3000 extended window and planting details.",
+          "sources": [
+            "skull"
+          ]
+        },
+        {
+          "heading": "Sculpture integrated with stone",
+          "text": "The case study documents Axiom height, smoothing, shatter and autoshade passes. Architecture was arranged around the skull’s silhouette, bringing the fortress and rocky outcrop into a single composition.",
+          "sources": [
+            "skull"
+          ]
+        }
+      ],
+      "related": [
+        "loriostrond",
+        "yuanhua-pagoda"
+      ],
+      "services": [
+        "architecture",
+        "organic-sculpture"
+      ],
+      "organization": null
+    },
+    "gothic-castle": {
+      "attribution": "Shared Lixjum and cashewnoot123 portfolio collection",
+      "creators": [],
+      "contributors": [],
+      "facts": [],
+      "sections": [
+        {
+          "heading": "About this collection",
+          "text": "Everfall Studios publishes this project as Blackmere Castle. This gallery is shared by Lixjum and cashewnoot123 on Mythos. The available credits do not separate each builder’s tasks or establish this as a Mythos commission.",
+          "sources": [
+            "roster",
+            "everfall-blackmere-castle"
+          ]
+        }
+      ],
+      "related": [
+        "desert-palace"
+      ],
+      "services": [
+        "architecture"
+      ],
+      "organization": null
+    },
+    "desert-palace": {
+      "attribution": "Shared Lixjum and cashewnoot123 portfolio collection",
+      "creators": [],
+      "contributors": [],
+      "facts": [],
+      "sections": [
+        {
+          "heading": "About this collection",
+          "text": "Everfall Studios publishes this project as Zahira Desert. This gallery is shared by Lixjum and cashewnoot123 on Mythos. The available credits do not separate each builder’s tasks or establish this as a Mythos commission.",
+          "sources": [
+            "roster",
+            "everfall-zahira-desert"
+          ]
+        }
+      ],
+      "related": [
+        "gothic-castle"
+      ],
+      "services": [
+        "architecture"
+      ],
+      "organization": null
+    },
+    "christmas-2231": {
+      "attribution": "Earlier Xenos Builds project",
+      "creators": [
+        "lakeshore5"
+      ],
+      "contributors": [
+        "creeper5777"
+      ],
+      "facts": [],
+      "sections": [
+        {
+          "heading": "Project credits",
+          "text": "This project includes work by lakeshore5 and creeper5777.",
+          "sources": [
+            "owner-project-credits"
+          ]
+        }
+      ],
+      "related": [],
+      "services": [
+        "architecture"
+      ],
+      "organization": "Xenos Builds"
+    },
+    "xenos-castle": {
+      "attribution": "Earlier Xenos Builds project",
+      "creators": [
+        "lakeshore5"
+      ],
+      "contributors": [
+        "creeper5777"
+      ],
+      "facts": [],
+      "sections": [
+        {
+          "heading": "Project credits",
+          "text": "This project includes work by lakeshore5 and creeper5777.",
+          "sources": [
+            "owner-project-credits"
+          ]
+        }
+      ],
+      "related": [],
+      "services": [
+        "architecture"
+      ],
+      "organization": "Xenos Builds"
+    },
+    "skuxxverse": {
+      "attribution": "Earlier Xenos Builds project",
+      "creators": [
+        "lakeshore5"
+      ],
+      "contributors": [
+        "creeper5777"
+      ],
+      "facts": [],
+      "sections": [
+        {
+          "heading": "Project credits",
+          "text": "This project includes work by lakeshore5 and creeper5777.",
+          "sources": [
+            "owner-project-credits"
+          ]
+        }
+      ],
+      "related": [],
+      "services": [
+        "architecture"
+      ],
+      "organization": "Xenos Builds"
+    },
+    "dragon-point": {
+      "attribution": "Earlier Xenos Builds project",
+      "creators": [
+        "lakeshore5"
+      ],
+      "contributors": [
+        "creeper5777"
+      ],
+      "facts": [],
+      "sections": [
+        {
+          "heading": "Project credits",
+          "text": "This project includes work by lakeshore5 and creeper5777.",
+          "sources": [
+            "owner-project-credits"
+          ]
+        }
+      ],
+      "related": [],
+      "services": [
+        "architecture"
+      ],
+      "organization": "Xenos Builds"
+    }
+  }
+}

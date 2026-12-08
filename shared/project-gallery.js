@@ -60,7 +60,12 @@ function createProjectGallery() {
                 button.className = 'modal-gallery-item';
                 button.setAttribute('aria-label', 'View image ' + (i + 1));
                 const image = document.createElement('img');
-                image.src = imageURL(file);
+                const thumbnail = project.thumbnails?.[i];
+                image.src = thumbnail?.url || imageURL(file);
+                if (thumbnail) {
+                    image.width = thumbnail.width;
+                    image.height = thumbnail.height;
+                }
                 image.alt = project.alts?.[i] || project.name + ' view ' + (i + 1);
                 image.loading = 'lazy';
                 image.decoding = 'async';

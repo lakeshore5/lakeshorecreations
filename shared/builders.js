@@ -1,7 +1,7 @@
 // One roster for the homepage, directory, and individual portfolio template.
 window.Builders = [
     { name: 'lakeshore5', role: 'Owner', description: 'Owner of Mythos Creations, also known as Mythos Builds, and a professional Minecraft builder.', folder: 'lakeshore5', cover: 'LoriostrondNew.webp', link: { url: 'https://lakeshore5.com', platform: 'website' } },
-    { name: 'creeper5777', role: 'Architectural Lead', description: 'Published, award-winning Architectural Designer and Architectural Lead at Mythos Creations.', folder: 'creeper5777', cover: 'creepergcfinal.webp', link: { url: 'https://www.planetminecraft.com/member/creeper5777/', platform: 'planetminecraft' } },
+    { name: 'creeper5777', role: 'Architectural Lead', description: 'Architectural Lead at Mythos Creations, with a portfolio of cathedrals, palaces and collaborative Minecraft worlds.', folder: 'creeper5777', cover: 'creepergcfinal.webp', link: { url: 'https://www.planetminecraft.com/member/creeper5777/', platform: 'planetminecraft' } },
     { name: 'Lixjum', folder: 'LiejumCas', cover: 'gothicclean.webp', link: { url: 'https://everfall-studios.com/', platform: 'website' } },
     { name: 'cashewnoot123', folder: 'LiejumCas', cover: 'desertpalacefinalreallyreal.webp', link: { url: 'https://everfall-studios.com/', platform: 'website' } },
     { name: 'InfinityBuilds', folder: 'InfinityBuilds', cover: 'InfinityJungle.webp', link: { url: 'https://www.infinitybuildsmc.com/', platform: 'website' } },

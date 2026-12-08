@@ -1,0 +1,232 @@
+[
+  {
+    "id": "commissions",
+    "name": "Custom Minecraft Build Commissions",
+    "summary": "Commission a Minecraft setting around your own brief, from a single architectural centerpiece to a connected world.",
+    "audience": "For private clients, creative teams and studios that need a build made for a particular purpose. A commission can begin with a visual reference, a story, an existing world or a functional layout. The useful first decision is how the space will be experienced: explored by players, filmed for a video, or presented as artwork.",
+    "scope": "Mythos brings together architecture, landscape and organic sculpture. These can form one integrated environment or a focused contribution to a larger production. The portfolio includes studio commissions alongside members’ personal and earlier studio work; each case study explains that distinction. Choose references for their design qualities, then tell us which parts matter to your project.",
+    "brief": [
+      "What the build will be used for and who will use it",
+      "Minecraft edition and version, map boundaries and any existing world files",
+      "Style references, desired interiors and the main views or routes",
+      "Budget range, preferred deadline and required delivery format",
+      "Ownership, usage permissions and any confidentiality needs to discuss"
+    ],
+    "process": [
+      [
+        "Define the brief",
+        "Start with the purpose and essential spaces. Separate required features from ideas that could be added if the scope allows."
+      ],
+      [
+        "Agree the scope",
+        "Discuss dimensions, interiors, technical constraints, deliverables and schedule with the studio before work begins. Review stages and revision expectations should be part of that agreement."
+      ],
+      [
+        "Plan the handover",
+        "Specify how you will import, inspect or film the finished build. Confirm the target version and any dependencies as part of the brief."
+      ]
+    ],
+    "projects": [
+      "kolanii-project",
+      "yuanhua-pagoda",
+      "cma-palace"
+    ],
+    "builders": [
+      "lakeshore5",
+      "creeper5777"
+    ]
+  },
+  {
+    "id": "content-creators",
+    "name": "Minecraft Builds for Content Creators",
+    "summary": "Minecraft environments for videos and scripted stories, with a visual direction shaped around the scene.",
+    "audience": "For YouTubers, filmmakers and content teams planning a Minecraft production. A set needs to work in the shots that tell the story: an approach, a reveal, a conversation space or a wide establishing view can each place different demands on the build. Share the intended sequences early so the architectural and landscape brief can support them.",
+    "scope": "Mythos’s Kolanii commission provides a documented example: the studio is credited for the final farlands build in You Can’t Escape This SMP. Its gallery pairs an overall castle silhouette with views from within the setting. The case study links to the original video and names the credited contributors. It is a useful starting point for discussing your own scene, rather than a fixed template to reproduce.",
+    "brief": [
+      "Video concept, scene outline and key reveals",
+      "Camera routes, viewing distances and accessible interiors",
+      "Any existing server or map the setting must fit",
+      "Minecraft version, resource pack or capture setup",
+      "Filming deadline, release plans and credit requirements"
+    ],
+    "process": [
+      [
+        "Map the scenes",
+        "Identify the places the audience must recognize and the movement needed between them. Note which areas need close detail and which serve as distant background."
+      ],
+      [
+        "Set the visual direction",
+        "Use reference images and portfolio examples to discuss silhouette, palette, atmosphere and the relationship between terrain and architecture."
+      ],
+      [
+        "Define filming requirements",
+        "Discuss access routes, set boundaries and handover timing before agreeing the production scope. Any scripting, plugins or gameplay systems need their own explicit agreement."
+      ]
+    ],
+    "projects": [
+      "kolanii-project",
+      "skull-castle"
+    ],
+    "builders": [
+      "lakeshore5",
+      "creeper5777",
+      "Lixjum",
+      "cashewnoot123",
+      "nitm"
+    ]
+  },
+  {
+    "id": "minecraft-servers",
+    "name": "Minecraft Server Builds",
+    "summary": "Custom architecture and environments for server communities, from arrival spaces to connected districts.",
+    "audience": "For server owners and community teams who need a setting that players can navigate and recognize. Explain the role of the build within your server: an arrival point, a social area, a district or a larger environment. Player routes, sightlines, entrances and the relationship between destinations are as useful to the brief as the visual theme.",
+    "scope": "Members’ earlier Xenos projects show different approaches to a complete environment. CMA combines settlements, a palace and activity areas across several biomes. FutureX organizes a science-fiction city into connected districts with interiors. These projects demonstrate relevant individual experience; they were produced through Xenos Builds, not as Mythos commissions. Dampu also has a separately credited Athion lobby collaboration.",
+    "brief": [
+      "Server purpose, player routes and required destinations",
+      "Build boundaries, spawn location and entrances",
+      "Edition, version, existing terrain and available build height",
+      "Plugin-related spaces or dimensions your technical team requires",
+      "Interior requirements, import format and launch schedule"
+    ],
+    "process": [
+      [
+        "Start with movement",
+        "List where players arrive, where they need to go and which landmarks should help them find their way. Identify important views from the ground, not just from above."
+      ],
+      [
+        "Connect form and use",
+        "Discuss architectural theme, terrain transitions and required rooms together. A large skyline and a legible player route are different design requirements that should both be in the brief."
+      ],
+      [
+        "Agree technical boundaries",
+        "Confirm how the build will be installed and reviewed on your server. Plugin configuration, hosting and custom code are separate requirements to discuss, not assumed parts of a building commission."
+      ]
+    ],
+    "projects": [
+      "cma-palace",
+      "futurex-station"
+    ],
+    "builders": [
+      "lakeshore5",
+      "creeper5777",
+      "Dampu",
+      "donut_ish"
+    ]
+  },
+  {
+    "id": "architecture",
+    "name": "Minecraft Architecture and Castle Design",
+    "summary": "Castles, palaces and architectural landmarks designed as part of a coherent Minecraft setting.",
+    "audience": "For clients seeking a recognizable landmark, an explorable architectural setting or a detailed centerpiece. Architectural references can describe proportions, rooflines, materials or atmosphere without requiring an exact reconstruction. Tell us whether the priority is a distant silhouette, a sequence of rooms, a player-scale street or a combination of these.",
+    "scope": "The team’s portfolios cover several approaches. Solitary Cathedral combines historical architectural influences in creeper5777’s personal competition work. Yuanhua Pagoda brings a tower, gardens and dragon sculpture together in lakeshore5’s personal project. Lixjum and cashewnoot123’s shared galleries explore Gothic and desert palace settings. These examples make it easier to discuss a specific design direction than a list of style labels alone.",
+    "brief": [
+      "Architectural references and the features you want to carry across",
+      "Scale, site boundaries and surrounding terrain",
+      "Rooms, entrances, stairs and other interior requirements",
+      "Whether the build is for exploration, filming or a distant backdrop",
+      "Minecraft version and any block or palette restrictions"
+    ],
+    "process": [
+      [
+        "Establish the composition",
+        "Discuss the main masses, height changes and relationship to the landscape before smaller ornaments. A castle on a ridge calls for different decisions from a palace within a formal garden."
+      ],
+      [
+        "Resolve the experience",
+        "Define which interiors must be finished and how they connect. Exterior completeness does not automatically imply furnished rooms; include those requirements explicitly."
+      ],
+      [
+        "Refine the details",
+        "Use selected portfolio views to discuss density of detail, material contrast and lighting. Agree the review points and intended delivery before production."
+      ]
+    ],
+    "projects": [
+      "solitary-cathedral",
+      "yuanhua-pagoda",
+      "skull-castle",
+      "gothic-castle"
+    ],
+    "builders": [
+      "creeper5777",
+      "lakeshore5",
+      "Lixjum",
+      "cashewnoot123"
+    ]
+  },
+  {
+    "id": "terrain-worldbuilding",
+    "name": "Minecraft Terraforming and Worldbuilding",
+    "summary": "Custom terrain and connected environments that give architecture, vegetation and routes a shared setting.",
+    "audience": "For creators, server teams and private clients planning a landscape or a larger world. Terrain can organize a build long before structures are detailed: ridgelines frame a skyline, valleys direct movement, and water or vegetation helps distinguish one region from another. Bring the desired scale and the experience you want players or viewers to have.",
+    "scope": "lakeshore5’s Loriostrond case study documents a large personal terrain-and-city composition; Aurelios applies landscape design beneath the water. Jetblade3000’s selected work studies mountain forms, while donut_ish’s portfolio explores atmosphere through cavern, forest and futuristic settings. The examples span different purposes and production histories, which are explained on the linked pages.",
+    "brief": [
+      "Map dimensions, build height and any existing terrain",
+      "Required biomes or landscape types and how they should connect",
+      "Important landmarks, travel routes and playable areas",
+      "Block palette, Minecraft edition/version and resource-pack assumptions",
+      "Whether the brief includes architecture, vegetation or interiors"
+    ],
+    "process": [
+      [
+        "Define the world’s structure",
+        "Start with the broad landforms and the relationship between destinations. Identify the viewpoints and movement paths that matter most."
+      ],
+      [
+        "Develop terrain with the setting",
+        "Discuss how cliffs, water, vegetation and architecture should meet. Include transitions and boundaries in the brief so the world reads continuously."
+      ],
+      [
+        "Agree detail and delivery",
+        "A cinematic landscape and a world intended for exploration may need different detailing and technical checks. Discuss those needs, the target version and the handover format before production."
+      ]
+    ],
+    "projects": [
+      "loriostrond",
+      "aurelios-the-lost-city",
+      "futurex-station"
+    ],
+    "builders": [
+      "lakeshore5",
+      "Jetblade3000",
+      "donut_ish",
+      "nitm"
+    ]
+  },
+  {
+    "id": "organic-sculpture",
+    "name": "Minecraft Organic Sculpture",
+    "summary": "Creature, character and natural forms for custom Minecraft compositions.",
+    "audience": "For clients who need a sculptural focal point or organic elements within a larger environment. In Minecraft building, organic work includes forms such as faces, figures, creatures, bones, plants and trees. The intended viewing distance and pose matter: an expressive portrait and a creature integrated into terrain need different kinds of references.",
+    "scope": "magik’s selection explores portraits, eyes, hair and posed figures. InfinityBuilds’ personal portfolio includes animal and character sculpture as well as plant assets. Skull Castle documents how sculpture can be integrated into architecture: lakeshore5 made the central skull and InfinityBuilds contributed bone forms and some trees. That project was a personal collaboration, presented here as an example of the builders’ work.",
+    "brief": [
+      "Subject, pose and reference material you have permission to use",
+      "Approximate dimensions and intended viewing distances",
+      "Whether the piece stands alone or connects to a building or landscape",
+      "Palette, version and any existing map or resource pack",
+      "Required variations, delivery format and deadline"
+    ],
+    "process": [
+      [
+        "Define the silhouette",
+        "Identify the essential gesture and the views from which the subject must read. Include profile and rear references where those angles matter."
+      ],
+      [
+        "Place it in context",
+        "Discuss how the sculpture meets its base, terrain or surrounding structures. Scale should be considered against the full composition."
+      ],
+      [
+        "Set the deliverables",
+        "Clarify whether the brief is one finished sculpture, a collection of assets or an integrated scene. Animation, custom models and textures require a separate scope discussion."
+      ]
+    ],
+    "projects": [
+      "skull-castle",
+      "yuanhua-pagoda"
+    ],
+    "builders": [
+      "magik",
+      "InfinityBuilds",
+      "lakeshore5"
+    ]
+  }
+]

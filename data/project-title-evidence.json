@@ -1,0 +1,1526 @@
+{
+  "kolanii-project": {
+    "project_id": "kolanii-project",
+    "previous_label": "Kolanii Project",
+    "current_label": "Kolanii Farlands Build",
+    "status": "owner confirmed",
+    "source_url": "https://www.planetminecraft.com/project/kolanii-contract-advanced-civilization/",
+    "image_check": "Owner requested the display name Kolanii Farlands Build. The linked original showcase was published as Kolanii Contract — Advanced Civilization.",
+    "checked": "2026-12-08",
+    "research_urls": [
+      "https://www.planetminecraft.com/project/kolanii-contract-advanced-civilization/"
+    ],
+    "images": [
+      "builds/KolaniiProject/KolaniiRender15.webp",
+      "builds/KolaniiProject/2026-12-01_14.39.57.webp",
+      "builds/KolaniiProject/2026-12-01_14.40.28.webp",
+      "builds/KolaniiProject/2026-12-01_14.41.53.webp",
+      "builds/KolaniiProject/2026-12-01_14.42.13.webp",
+      "builds/KolaniiProject/2026-12-01_14.42.32.webp",
+      "builds/KolaniiProject/2026-12-01_14.43.52.webp",
+      "builds/KolaniiProject/2026-12-01_14.44.09.webp",
+      "builds/KolaniiProject/2026-12-01_14.46.24.webp",
+      "builds/KolaniiProject/2026-12-01_14.49.22.webp"
+    ]
+  },
+  "yuanhua-pagoda": {
+    "project_id": "yuanhua-pagoda",
+    "previous_label": "Yuanhua Pagoda",
+    "current_label": "Yuanhua Pagoda",
+    "status": "verified",
+    "source_url": "https://www.lakeshore5.com/projects/yuanhua-pagoda.html",
+    "image_check": "Published title and matching project artwork in builder portfolio.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://www.lakeshore5.com/"
+    ],
+    "images": [
+      "builds/lakeshore5/OrientalCinematic.webp",
+      "builds/lakeshore5/OrientalBuild.webp",
+      "builds/lakeshore5/OrientalDragon.webp",
+      "builds/lakeshore5/OrientalImmersive1.webp",
+      "builds/lakeshore5/OrientalImmersive2.webp",
+      "builds/lakeshore5/OrientalInterior.webp",
+      "builds/lakeshore5/OrientalInterior2.webp",
+      "builds/lakeshore5/OrientalInterior3.webp",
+      "builds/lakeshore5/OrientalAerial.webp"
+    ]
+  },
+  "skull-castle": {
+    "project_id": "skull-castle",
+    "previous_label": "Skull Castle",
+    "current_label": "Skull Castle",
+    "status": "verified",
+    "source_url": "https://www.lakeshore5.com/projects/skull-castle.html",
+    "image_check": "Published title and matching project artwork in builder portfolio.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://www.lakeshore5.com/"
+    ],
+    "images": [
+      "builds/lakeshore5/SkullCastle.webp",
+      "builds/lakeshore5/SkullCastleBackSide.webp",
+      "builds/lakeshore5/SkullCastleFrontDetails.webp",
+      "builds/lakeshore5/SkullCastleSide.webp",
+      "builds/lakeshore5/SkullCastleImmersion.webp",
+      "builds/lakeshore5/SkullCastleImmersion2.webp",
+      "builds/lakeshore5/SkullCastleBackAerial.webp"
+    ]
+  },
+  "le-duc-chateau": {
+    "project_id": "le-duc-chateau",
+    "previous_label": "Le-Duc Chateau",
+    "current_label": "Le-Duc Chateau",
+    "status": "needs builder confirmation",
+    "source_url": "",
+    "image_check": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://www.planetminecraft.com/member/creeper5777/"
+    ],
+    "images": [
+      "builds/creeper5777/creepergcfinal.webp",
+      "builds/creeper5777/creepergcaerial.webp",
+      "builds/creeper5777/creepergcback.webp",
+      "builds/creeper5777/creepergccitadel.webp",
+      "builds/creeper5777/creepergccliffs.webp",
+      "builds/creeper5777/creepergcdistance.webp",
+      "builds/creeper5777/creepergcmood.webp",
+      "builds/creeper5777/creepergcnight.webp",
+      "builds/creeper5777/creepergcterra.webp"
+    ]
+  },
+  "christmas-2231": {
+    "project_id": "christmas-2231",
+    "previous_label": "Christmas 2231",
+    "current_label": "Christmas 2231",
+    "status": "verified",
+    "source_url": "https://www.lakeshore5.com/projects/christmas-2231.html",
+    "image_check": "Published title and matching project artwork in builder portfolio.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://www.lakeshore5.com/"
+    ],
+    "images": [
+      "builds/lakeshore5/SpaceChristmas.webp",
+      "builds/lakeshore5/SpaceChristmasAngle.webp",
+      "builds/lakeshore5/SpaceChristmasBack.webp",
+      "builds/lakeshore5/SpaceChristmasCandy.webp",
+      "builds/lakeshore5/SpaceChristmasCinematic.webp",
+      "builds/lakeshore5/SpaceChristmasDetail.webp",
+      "builds/lakeshore5/SpaceChristmasFacade.webp",
+      "builds/lakeshore5/SpaceChristmasIslands.webp",
+      "builds/lakeshore5/SpaceChristmasShip.webp",
+      "builds/lakeshore5/SpaceChristmasImmersive.webp",
+      "builds/lakeshore5/SpaceChristmasImmersive2.webp",
+      "builds/lakeshore5/SpaceChristmasImmersive3.webp"
+    ]
+  },
+  "cma-palace": {
+    "project_id": "cma-palace",
+    "previous_label": "CMA Palace",
+    "current_label": "CMA NFT World",
+    "status": "verified",
+    "source_url": "https://www.lakeshore5.com/projects/cma-world.html",
+    "image_check": "Published title and matching project artwork in builder portfolio.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://www.lakeshore5.com/"
+    ],
+    "images": [
+      "builds/lakeshore5/CMACinematic.webp",
+      "builds/lakeshore5/CMAAerial.webp",
+      "builds/lakeshore5/CMAClose.webp",
+      "builds/lakeshore5/CMAImmersive.webp",
+      "builds/lakeshore5/CMALake.webp",
+      "builds/lakeshore5/CMAPVP.webp",
+      "builds/lakeshore5/CMAPalace.webp",
+      "builds/lakeshore5/CMASide.webp",
+      "builds/lakeshore5/CMATerra.webp",
+      "builds/lakeshore5/CMAVillage.webp",
+      "builds/lakeshore5/CMAImmersive2.webp"
+    ]
+  },
+  "solitary-cathedral": {
+    "project_id": "solitary-cathedral",
+    "previous_label": "Solitary Cathedral",
+    "current_label": "Solitary Cathedral",
+    "status": "verified",
+    "source_url": "https://www.planetminecraft.com/project/solitary-cathedral/",
+    "image_check": "Original builder project record and studio portfolio attribution.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://www.planetminecraft.com/member/creeper5777/"
+    ],
+    "images": [
+      "builds/creeper5777/creepcathedralhighres.webp",
+      "builds/creeper5777/creepcathedralfarhighres.webp",
+      "builds/creeper5777/creepcathedralsidehighres.webp",
+      "builds/creeper5777/creepcathedralhighresimmersive.webp",
+      "builds/creeper5777/creepcathedralhighresimmersive2.webp"
+    ]
+  },
+  "loriostrond": {
+    "project_id": "loriostrond",
+    "previous_label": "Loriostrond",
+    "current_label": "Loriostrond",
+    "status": "verified",
+    "source_url": "https://www.lakeshore5.com/projects/loriostrond.html",
+    "image_check": "Published title and matching project artwork in builder portfolio.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://www.lakeshore5.com/"
+    ],
+    "images": [
+      "builds/lakeshore5/LoriostrondNew.webp",
+      "builds/lakeshore5/LoriostrondNewAerial.webp",
+      "builds/lakeshore5/LoriostrondNewCliffs.webp",
+      "builds/lakeshore5/LoriostrondNewGarden.webp",
+      "builds/lakeshore5/LoriostrondNewTerra.webp",
+      "builds/lakeshore5/LoriostrondNewTerraSide.webp",
+      "builds/lakeshore5/LoriostrondImmersion.webp",
+      "builds/lakeshore5/LoriostrondImmersion2.webp",
+      "builds/lakeshore5/LoriostrondImmersion3.webp"
+    ]
+  },
+  "futurex-station": {
+    "project_id": "futurex-station",
+    "previous_label": "FutureX Station",
+    "current_label": "FutureX",
+    "status": "verified",
+    "source_url": "https://www.lakeshore5.com/projects/futurex.html",
+    "image_check": "Published title and matching project artwork in builder portfolio.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://www.lakeshore5.com/"
+    ],
+    "images": [
+      "builds/lakeshore5/FutureX.webp",
+      "builds/lakeshore5/FutureXAerial.webp",
+      "builds/lakeshore5/FutureXBastion.webp",
+      "builds/lakeshore5/FutureXCity.webp",
+      "builds/lakeshore5/FutureXClose.webp",
+      "builds/lakeshore5/FutureXLab.webp",
+      "builds/lakeshore5/FutureXImmersive.webp",
+      "builds/lakeshore5/FutureXImmersive2.webp"
+    ]
+  },
+  "gothic-castle": {
+    "project_id": "gothic-castle",
+    "previous_label": "Gothic Castle",
+    "current_label": "Blackmere Castle",
+    "status": "verified",
+    "source_url": "https://everfall-studios.com/work/blackmere-castle",
+    "image_check": "Matched architecture and published gallery; Blackmere cover matches directly, Zahira views show same horn forms, domes and layout.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://everfall-studios.com/work"
+    ],
+    "images": [
+      "builds/LiejumCas/gothicclean.webp",
+      "builds/LiejumCas/gothiccleanimmersive.webp",
+      "builds/LiejumCas/gothiccleanimmersive2.webp",
+      "builds/LiejumCas/gothiccleanimmersive3.webp",
+      "builds/LiejumCas/gothiccleanimmersive4.webp"
+    ]
+  },
+  "aurelios-the-lost-city": {
+    "project_id": "aurelios-the-lost-city",
+    "previous_label": "Aurelios: The Lost City",
+    "current_label": "Aurelios",
+    "status": "verified",
+    "source_url": "https://www.lakeshore5.com/projects/aurelios.html",
+    "image_check": "Published title and matching project artwork in builder portfolio.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://www.lakeshore5.com/"
+    ],
+    "images": [
+      "builds/lakeshore5/Atlantis.webp",
+      "builds/lakeshore5/AtlantisAerial.webp",
+      "builds/lakeshore5/AtlantisCity.webp",
+      "builds/lakeshore5/AtlantisInterior.webp",
+      "builds/lakeshore5/AtlantisTerra.webp",
+      "builds/lakeshore5/AtlantisImmersive.webp",
+      "builds/lakeshore5/AtlantisImmersive2.webp",
+      "builds/lakeshore5/AtlantisImmersive3.webp"
+    ]
+  },
+  "xenos-castle": {
+    "project_id": "xenos-castle",
+    "previous_label": "Xenos Castle",
+    "current_label": "Xenos Castle",
+    "status": "verified",
+    "source_url": "https://www.lakeshore5.com/projects/xenos-castle.html",
+    "image_check": "Published title and matching project artwork in builder portfolio.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://www.lakeshore5.com/"
+    ],
+    "images": [
+      "builds/lakeshore5/XenosCastle.webp",
+      "builds/lakeshore5/XenosCastleGround.webp",
+      "builds/lakeshore5/XenosCastleInside.webp",
+      "builds/lakeshore5/XenosCastleOut.webp",
+      "builds/lakeshore5/XenosCastleImmersive.webp",
+      "builds/lakeshore5/XenosCastleImmersive2.webp",
+      "builds/lakeshore5/XenosCastleImmersive3.webp",
+      "builds/lakeshore5/XenosCastleAerial.webp"
+    ]
+  },
+  "palais-lumiere": {
+    "project_id": "palais-lumiere",
+    "previous_label": "Palais Lumiere",
+    "current_label": "Palais Lumière",
+    "status": "verified",
+    "source_url": "https://www.lakeshore5.com/projects/palais-lumiere.html",
+    "image_check": "Published title and matching project artwork in builder portfolio.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://www.lakeshore5.com/"
+    ],
+    "images": [
+      "builds/lakeshore5/LumCard.webp",
+      "builds/lakeshore5/LumAerial.webp",
+      "builds/lakeshore5/LumAngle.webp",
+      "builds/lakeshore5/LumSide.webp",
+      "builds/lakeshore5/LumArch.webp",
+      "builds/lakeshore5/LumFount.webp"
+    ]
+  },
+  "skuxxverse": {
+    "project_id": "skuxxverse",
+    "previous_label": "SkuxxVerse",
+    "current_label": "SkuxxVerse",
+    "status": "verified",
+    "source_url": "https://www.lakeshore5.com/projects/skuxxverse.html",
+    "image_check": "Published title and matching project artwork in builder portfolio.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://www.lakeshore5.com/"
+    ],
+    "images": [
+      "builds/lakeshore5/SkuxxVerse.webp",
+      "builds/lakeshore5/SkuxxverseAerial.webp",
+      "builds/lakeshore5/SkuxxVerse1.webp",
+      "builds/lakeshore5/SkuxxVerse2.webp",
+      "builds/lakeshore5/SkuxxVerse3.webp",
+      "builds/lakeshore5/SkuxxVerse4.webp",
+      "builds/lakeshore5/SkuxxVerse5.webp",
+      "builds/lakeshore5/SkuxxVerse6.webp",
+      "builds/lakeshore5/SkuxxVerse7.webp"
+    ]
+  },
+  "dragon-point": {
+    "project_id": "dragon-point",
+    "previous_label": "Dragon Point",
+    "current_label": "Dragon Point Castle",
+    "status": "verified",
+    "source_url": "https://www.lakeshore5.com/projects/dragon-point-castle.html",
+    "image_check": "Published title and matching project artwork in builder portfolio.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://www.lakeshore5.com/"
+    ],
+    "images": [
+      "builds/lakeshore5/DragonPoint.webp",
+      "builds/lakeshore5/DragonPointBack.webp",
+      "builds/lakeshore5/DragonPointDragon.webp",
+      "builds/lakeshore5/DragonPointGround.webp",
+      "builds/lakeshore5/DragonPointVillage.webp"
+    ]
+  },
+  "gothic-cave-system": {
+    "project_id": "gothic-cave-system",
+    "previous_label": "Gothic Cave System",
+    "current_label": "Gothic Cave System",
+    "status": "needs builder confirmation",
+    "source_url": "",
+    "image_check": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://donut-ish.neocities.org/",
+      "https://donut-ish.neocities.org/Gallery_1.html",
+      "https://donut-ish.neocities.org/Gallery_2.html",
+      "https://donut-ish.neocities.org/Gallery_3.html",
+      "https://donut-ish.neocities.org/Gallery_4.html",
+      "https://www.planetminecraft.com/member/donut_ish/",
+      "https://x.com/donut_ish"
+    ],
+    "images": [
+      "builds/donut_ish/donutcavehero.webp",
+      "builds/donut_ish/donutcave0.webp",
+      "builds/donut_ish/donutcave1.webp",
+      "builds/donut_ish/donutcave.webp",
+      "builds/donut_ish/donutcave2.webp",
+      "builds/donut_ish/Donutfuturecave.webp",
+      "builds/donut_ish/donutcaveheroimmersive1.webp",
+      "builds/donut_ish/donutcaveheroimmersive2.webp",
+      "builds/donut_ish/donutcaveheroimmersive3.webp",
+      "builds/donut_ish/donutcaveheroimmersive4.webp",
+      "builds/donut_ish/donutcaveheroimmersive5.webp"
+    ]
+  },
+  "evergreen": {
+    "project_id": "evergreen",
+    "previous_label": "Evergreen",
+    "current_label": "Evergreen",
+    "status": "needs builder confirmation",
+    "source_url": "",
+    "image_check": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://donut-ish.neocities.org/",
+      "https://donut-ish.neocities.org/Gallery_1.html",
+      "https://donut-ish.neocities.org/Gallery_2.html",
+      "https://donut-ish.neocities.org/Gallery_3.html",
+      "https://donut-ish.neocities.org/Gallery_4.html",
+      "https://www.planetminecraft.com/member/donut_ish/",
+      "https://x.com/donut_ish"
+    ],
+    "images": [
+      "builds/donut_ish/donutevergreenhero.webp",
+      "builds/donut_ish/donutevergreen.webp"
+    ]
+  },
+  "sci-fi-island": {
+    "project_id": "sci-fi-island",
+    "previous_label": "Sci-Fi Island",
+    "current_label": "Sci-Fi Island",
+    "status": "needs builder confirmation",
+    "source_url": "",
+    "image_check": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://donut-ish.neocities.org/",
+      "https://donut-ish.neocities.org/Gallery_1.html",
+      "https://donut-ish.neocities.org/Gallery_2.html",
+      "https://donut-ish.neocities.org/Gallery_3.html",
+      "https://donut-ish.neocities.org/Gallery_4.html",
+      "https://www.planetminecraft.com/member/donut_ish/",
+      "https://x.com/donut_ish"
+    ],
+    "images": [
+      "builds/donut_ish/donutbighero.webp"
+    ]
+  },
+  "twilight-temple": {
+    "project_id": "twilight-temple",
+    "previous_label": "Twilight Temple",
+    "current_label": "Twilight Temple",
+    "status": "needs builder confirmation",
+    "source_url": "",
+    "image_check": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://donut-ish.neocities.org/",
+      "https://donut-ish.neocities.org/Gallery_1.html",
+      "https://donut-ish.neocities.org/Gallery_2.html",
+      "https://donut-ish.neocities.org/Gallery_3.html",
+      "https://donut-ish.neocities.org/Gallery_4.html",
+      "https://www.planetminecraft.com/member/donut_ish/",
+      "https://x.com/donut_ish"
+    ],
+    "images": [
+      "builds/donut_ish/Donutmood.webp"
+    ]
+  },
+  "sci-fi-spawn": {
+    "project_id": "sci-fi-spawn",
+    "previous_label": "Sci-Fi Spawn",
+    "current_label": "Sci-Fi Spawn",
+    "status": "needs builder confirmation",
+    "source_url": "",
+    "image_check": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://donut-ish.neocities.org/",
+      "https://donut-ish.neocities.org/Gallery_1.html",
+      "https://donut-ish.neocities.org/Gallery_2.html",
+      "https://donut-ish.neocities.org/Gallery_3.html",
+      "https://donut-ish.neocities.org/Gallery_4.html",
+      "https://www.planetminecraft.com/member/donut_ish/",
+      "https://x.com/donut_ish"
+    ],
+    "images": [
+      "builds/donut_ish/donutspawn.webp"
+    ]
+  },
+  "desert-palace": {
+    "project_id": "desert-palace",
+    "previous_label": "Desert Palace",
+    "current_label": "Zahira Desert",
+    "status": "verified",
+    "source_url": "https://everfall-studios.com/work/zahira-desert",
+    "image_check": "Matched architecture and published gallery; Blackmere cover matches directly, Zahira views show same horn forms, domes and layout.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://everfall-studios.com/work"
+    ],
+    "images": [
+      "builds/LiejumCas/desertpalacefinalreallyreal.webp",
+      "builds/LiejumCas/desertpalaceimmersive.webp",
+      "builds/LiejumCas/desertpalaceimmersive2.webp",
+      "builds/LiejumCas/desertpalaceimmersive3.webp",
+      "builds/LiejumCas/desertpalaceimmersive4.webp",
+      "builds/LiejumCas/desertpalaceimmersive5.webp",
+      "builds/LiejumCas/savanafinal.webp"
+    ]
+  },
+  "adventus-mortis": {
+    "project_id": "adventus-mortis",
+    "previous_label": "Adventus Mortis",
+    "current_label": "Adventus Mortis",
+    "status": "verified",
+    "source_url": "https://www.lakeshore5.com/projects/adventus-mortis.html",
+    "image_check": "Published title and matching project artwork in builder portfolio.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://www.lakeshore5.com/"
+    ],
+    "images": [
+      "builds/lakeshore5/DeathAltar.webp"
+    ]
+  },
+  "monkey": {
+    "project_id": "monkey",
+    "previous_label": "Monkey",
+    "current_label": "Monkey",
+    "status": "needs builder confirmation",
+    "source_url": "",
+    "image_check": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://www.infinitybuildsmc.com/"
+    ],
+    "images": [
+      "builds/InfinityBuilds/Infinitymonkey.webp"
+    ]
+  },
+  "jungle-build": {
+    "project_id": "jungle-build",
+    "previous_label": "Jungle Build",
+    "current_label": "Jungle Build",
+    "status": "verified",
+    "source_url": "https://www.infinitybuildsmc.com/",
+    "image_check": "Exact image match to builder portfolio Jungle Build card.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://www.infinitybuildsmc.com/"
+    ],
+    "images": [
+      "builds/InfinityBuilds/InfinityJungle.webp"
+    ]
+  },
+  "st-michael": {
+    "project_id": "st-michael",
+    "previous_label": "St. Michael",
+    "current_label": "St. Michael",
+    "status": "needs builder confirmation",
+    "source_url": "",
+    "image_check": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://www.planetminecraft.com/member/creeper5777/"
+    ],
+    "images": [
+      "builds/creeper5777/michaelreal.webp"
+    ]
+  },
+  "dragon-head": {
+    "project_id": "dragon-head",
+    "previous_label": "Dragon Head",
+    "current_label": "Banana Bread",
+    "status": "owner confirmed",
+    "source_url": "",
+    "image_check": "Title supplied explicitly by the owner on December 8, 2026.",
+    "checked": "2026-12-08",
+    "research_urls": [
+      "https://x.com/Magik_builds",
+      "https://instalker.org/Magik_builds",
+      "https://www.twstalker.com/Magik_builds",
+      "https://www.reddit.com/r/Minecraft/comments/1pipxs5/zoom_in_to_see_details/"
+    ],
+    "images": [
+      "builds/magik/magikdragon.webp"
+    ]
+  },
+  "bird": {
+    "project_id": "bird",
+    "previous_label": "Bird",
+    "current_label": "Raptor",
+    "status": "owner confirmed",
+    "source_url": "",
+    "image_check": "Title supplied explicitly by the owner on December 8, 2026.",
+    "checked": "2026-12-08",
+    "research_urls": [
+      "https://x.com/Magik_builds",
+      "https://instalker.org/Magik_builds",
+      "https://www.twstalker.com/Magik_builds",
+      "https://www.reddit.com/r/Minecraft/comments/1pipxs5/zoom_in_to_see_details/"
+    ],
+    "images": [
+      "builds/magik/magikbird.webp"
+    ]
+  },
+  "sculpture": {
+    "project_id": "sculpture",
+    "previous_label": "Sculpture",
+    "current_label": "Neon Sculpture",
+    "status": "owner confirmed",
+    "source_url": "",
+    "image_check": "Title supplied explicitly by the owner on December 8, 2026.",
+    "checked": "2026-12-08",
+    "research_urls": [
+      "https://x.com/Magik_builds",
+      "https://instalker.org/Magik_builds",
+      "https://www.twstalker.com/Magik_builds",
+      "https://www.reddit.com/r/Minecraft/comments/1pipxs5/zoom_in_to_see_details/"
+    ],
+    "images": [
+      "builds/magik/magiksculpture.webp"
+    ]
+  },
+  "side-profile": {
+    "project_id": "side-profile",
+    "previous_label": "Side Profile",
+    "current_label": "God’s Gaze",
+    "status": "owner confirmed",
+    "source_url": "",
+    "image_check": "Title supplied explicitly by the owner on December 8, 2026.",
+    "checked": "2026-12-08",
+    "research_urls": [
+      "https://x.com/Magik_builds",
+      "https://instalker.org/Magik_builds",
+      "https://www.twstalker.com/Magik_builds",
+      "https://www.reddit.com/r/Minecraft/comments/1pipxs5/zoom_in_to_see_details/"
+    ],
+    "images": [
+      "builds/magik/magikface.webp"
+    ]
+  },
+  "stare": {
+    "project_id": "stare",
+    "previous_label": "Stare",
+    "current_label": "Geisha",
+    "status": "owner confirmed",
+    "source_url": "",
+    "image_check": "Title supplied explicitly by the owner on December 8, 2026.",
+    "checked": "2026-12-08",
+    "research_urls": [
+      "https://x.com/Magik_builds",
+      "https://instalker.org/Magik_builds",
+      "https://www.twstalker.com/Magik_builds",
+      "https://www.reddit.com/r/Minecraft/comments/1pipxs5/zoom_in_to_see_details/"
+    ],
+    "images": [
+      "builds/magik/magikface2.webp"
+    ]
+  },
+  "portrait": {
+    "project_id": "portrait",
+    "previous_label": "Portrait",
+    "current_label": "Portrait",
+    "status": "needs builder confirmation",
+    "source_url": "",
+    "image_check": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://x.com/Magik_builds",
+      "https://instalker.org/Magik_builds",
+      "https://www.twstalker.com/Magik_builds",
+      "https://www.reddit.com/r/Minecraft/comments/1pipxs5/zoom_in_to_see_details/"
+    ],
+    "images": [
+      "builds/magik/magikface3.webp"
+    ]
+  },
+  "reaper-mouse": {
+    "project_id": "reaper-mouse",
+    "previous_label": "Reaper Mouse",
+    "current_label": "Reaper Mouse",
+    "status": "needs builder confirmation",
+    "source_url": "",
+    "image_check": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://x.com/Magik_builds",
+      "https://instalker.org/Magik_builds",
+      "https://www.twstalker.com/Magik_builds",
+      "https://www.reddit.com/r/Minecraft/comments/1pipxs5/zoom_in_to_see_details/"
+    ],
+    "images": [
+      "builds/magik/magikmouse.webp"
+    ]
+  },
+  "anime-pose": {
+    "project_id": "anime-pose",
+    "previous_label": "Anime Pose",
+    "current_label": "Bat Hat",
+    "status": "owner confirmed",
+    "source_url": "",
+    "image_check": "Title supplied explicitly by the owner on December 8, 2026.",
+    "checked": "2026-12-08",
+    "research_urls": [
+      "https://x.com/Magik_builds",
+      "https://instalker.org/Magik_builds",
+      "https://www.twstalker.com/Magik_builds",
+      "https://www.reddit.com/r/Minecraft/comments/1pipxs5/zoom_in_to_see_details/"
+    ],
+    "images": [
+      "builds/magik/magikanime.webp"
+    ]
+  },
+  "anime-pose-ii": {
+    "project_id": "anime-pose-ii",
+    "previous_label": "Anime Pose II",
+    "current_label": "OC Adjustment",
+    "status": "owner confirmed",
+    "source_url": "",
+    "image_check": "Title supplied explicitly by the owner on December 8, 2026.",
+    "checked": "2026-12-08",
+    "research_urls": [
+      "https://x.com/Magik_builds",
+      "https://instalker.org/Magik_builds",
+      "https://www.twstalker.com/Magik_builds",
+      "https://www.reddit.com/r/Minecraft/comments/1pipxs5/zoom_in_to_see_details/"
+    ],
+    "images": [
+      "builds/magik/magikanime2.webp"
+    ]
+  },
+  "anime-pose-iii": {
+    "project_id": "anime-pose-iii",
+    "previous_label": "Anime Pose III",
+    "current_label": "Anime Pose",
+    "status": "owner confirmed",
+    "source_url": "",
+    "image_check": "Title supplied explicitly by the owner on December 8, 2026.",
+    "checked": "2026-12-08",
+    "research_urls": [
+      "https://x.com/Magik_builds",
+      "https://instalker.org/Magik_builds",
+      "https://www.twstalker.com/Magik_builds",
+      "https://www.reddit.com/r/Minecraft/comments/1pipxs5/zoom_in_to_see_details/"
+    ],
+    "images": [
+      "builds/magik/magikanime4.webp"
+    ]
+  },
+  "woman-organic": {
+    "project_id": "woman-organic",
+    "previous_label": "Woman Organic",
+    "current_label": "Helen of Troy",
+    "status": "verified",
+    "source_url": "https://www.lakeshore5.com/projects/helen-of-troy.html",
+    "image_check": "Published title and matching project artwork in builder portfolio.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://www.lakeshore5.com/"
+    ],
+    "images": [
+      "builds/lakeshore5/WomanOrganic.webp"
+    ]
+  },
+  "gothic-cathedral": {
+    "project_id": "gothic-cathedral",
+    "previous_label": "Gothic Cathedral",
+    "current_label": "Gothic Cathedral",
+    "status": "needs builder confirmation",
+    "source_url": "",
+    "image_check": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://www.planetminecraft.com/member/creeper5777/"
+    ],
+    "images": [
+      "builds/creeper5777/creepgccathedral.webp"
+    ]
+  },
+  "cathedral-interior": {
+    "project_id": "cathedral-interior",
+    "previous_label": "Cathedral Interior",
+    "current_label": "Cathedral Interior",
+    "status": "needs builder confirmation",
+    "source_url": "",
+    "image_check": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://www.planetminecraft.com/member/creeper5777/"
+    ],
+    "images": [
+      "builds/creeper5777/creepinterior.webp"
+    ]
+  },
+  "garden-gate": {
+    "project_id": "garden-gate",
+    "previous_label": "Garden Gate",
+    "current_label": "Garden Gate",
+    "status": "needs builder confirmation",
+    "source_url": "",
+    "image_check": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://x.com/Magik_builds",
+      "https://instalker.org/Magik_builds",
+      "https://www.twstalker.com/Magik_builds",
+      "https://www.reddit.com/r/Minecraft/comments/1pipxs5/zoom_in_to_see_details/"
+    ],
+    "images": [
+      "builds/magik/magikgate.webp"
+    ]
+  },
+  "space-cinematic": {
+    "project_id": "space-cinematic",
+    "previous_label": "Space Cinematic",
+    "current_label": "Heliox Station",
+    "status": "verified",
+    "source_url": "https://www.lakeshore5.com/projects/heliox-station.html",
+    "image_check": "Published title and matching project artwork in builder portfolio.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://www.lakeshore5.com/"
+    ],
+    "images": [
+      "builds/lakeshore5/SpaceCinematic.webp"
+    ]
+  },
+  "front-ss": {
+    "project_id": "front-ss",
+    "previous_label": "Front SS",
+    "current_label": "Sunset Isle",
+    "status": "verified",
+    "source_url": "https://www.lakeshore5.com/projects/sunset-isle.html",
+    "image_check": "Both FrontSS and PathSS exactly match the published gallery. Used the title only; retained artwork-based description where source prose differs.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://www.lakeshore5.com/"
+    ],
+    "images": [
+      "builds/lakeshore5/FrontSS.webp",
+      "builds/lakeshore5/PathSS.webp"
+    ]
+  },
+  "forgotten-shrine": {
+    "project_id": "forgotten-shrine",
+    "previous_label": "Forgotten Shrine",
+    "current_label": "Forgotten Shrine",
+    "status": "needs builder confirmation",
+    "source_url": "",
+    "image_check": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://donut-ish.neocities.org/",
+      "https://donut-ish.neocities.org/Gallery_1.html",
+      "https://donut-ish.neocities.org/Gallery_2.html",
+      "https://donut-ish.neocities.org/Gallery_3.html",
+      "https://donut-ish.neocities.org/Gallery_4.html",
+      "https://www.planetminecraft.com/member/donut_ish/",
+      "https://x.com/donut_ish"
+    ],
+    "images": [
+      "builds/donut_ish/donutbigmood.webp"
+    ]
+  },
+  "deserted-tropics": {
+    "project_id": "deserted-tropics",
+    "previous_label": "Deserted Tropics",
+    "current_label": "Deserted Tropics",
+    "status": "needs builder confirmation",
+    "source_url": "",
+    "image_check": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://donut-ish.neocities.org/",
+      "https://donut-ish.neocities.org/Gallery_1.html",
+      "https://donut-ish.neocities.org/Gallery_2.html",
+      "https://donut-ish.neocities.org/Gallery_3.html",
+      "https://donut-ish.neocities.org/Gallery_4.html",
+      "https://www.planetminecraft.com/member/donut_ish/",
+      "https://x.com/donut_ish"
+    ],
+    "images": [
+      "builds/donut_ish/donutmood2.webp"
+    ]
+  },
+  "forgotten-city": {
+    "project_id": "forgotten-city",
+    "previous_label": "Forgotten City",
+    "current_label": "Forgotten City",
+    "status": "needs builder confirmation",
+    "source_url": "",
+    "image_check": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://donut-ish.neocities.org/",
+      "https://donut-ish.neocities.org/Gallery_1.html",
+      "https://donut-ish.neocities.org/Gallery_2.html",
+      "https://donut-ish.neocities.org/Gallery_3.html",
+      "https://donut-ish.neocities.org/Gallery_4.html",
+      "https://www.planetminecraft.com/member/donut_ish/",
+      "https://x.com/donut_ish"
+    ],
+    "images": [
+      "builds/donut_ish/donutcollab.webp"
+    ]
+  },
+  "cyber-city": {
+    "project_id": "cyber-city",
+    "previous_label": "Cyber City",
+    "current_label": "Cyberpunk Skyline",
+    "status": "verified",
+    "source_url": "https://donut-ish.neocities.org/Gallery_4.html",
+    "image_check": "Same city layout, colored skyscrapers and curving elevated roads as the published Cyberpunk Skyline image; camera angles differ.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://donut-ish.neocities.org/",
+      "https://donut-ish.neocities.org/Gallery_1.html",
+      "https://donut-ish.neocities.org/Gallery_2.html",
+      "https://donut-ish.neocities.org/Gallery_3.html",
+      "https://donut-ish.neocities.org/Gallery_4.html",
+      "https://www.planetminecraft.com/member/donut_ish/",
+      "https://x.com/donut_ish"
+    ],
+    "images": [
+      "builds/donut_ish/donutcyber.webp"
+    ]
+  },
+  "sci-fi-citadel": {
+    "project_id": "sci-fi-citadel",
+    "previous_label": "Sci-Fi Citadel",
+    "current_label": "Sci-Fi Citadel",
+    "status": "needs builder confirmation",
+    "source_url": "",
+    "image_check": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://donut-ish.neocities.org/",
+      "https://donut-ish.neocities.org/Gallery_1.html",
+      "https://donut-ish.neocities.org/Gallery_2.html",
+      "https://donut-ish.neocities.org/Gallery_3.html",
+      "https://donut-ish.neocities.org/Gallery_4.html",
+      "https://www.planetminecraft.com/member/donut_ish/",
+      "https://x.com/donut_ish"
+    ],
+    "images": [
+      "builds/donut_ish/donutfuture.webp"
+    ]
+  },
+  "jungle-metropolis": {
+    "project_id": "jungle-metropolis",
+    "previous_label": "Jungle Metropolis",
+    "current_label": "Jungle Metropolis",
+    "status": "needs builder confirmation",
+    "source_url": "",
+    "image_check": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://donut-ish.neocities.org/",
+      "https://donut-ish.neocities.org/Gallery_1.html",
+      "https://donut-ish.neocities.org/Gallery_2.html",
+      "https://donut-ish.neocities.org/Gallery_3.html",
+      "https://donut-ish.neocities.org/Gallery_4.html",
+      "https://www.planetminecraft.com/member/donut_ish/",
+      "https://x.com/donut_ish"
+    ],
+    "images": [
+      "builds/donut_ish/donutjunglecity.webp"
+    ]
+  },
+  "light-tower": {
+    "project_id": "light-tower",
+    "previous_label": "Light Tower",
+    "current_label": "Light Tower",
+    "status": "needs builder confirmation",
+    "source_url": "",
+    "image_check": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://donut-ish.neocities.org/",
+      "https://donut-ish.neocities.org/Gallery_1.html",
+      "https://donut-ish.neocities.org/Gallery_2.html",
+      "https://donut-ish.neocities.org/Gallery_3.html",
+      "https://donut-ish.neocities.org/Gallery_4.html",
+      "https://www.planetminecraft.com/member/donut_ish/",
+      "https://x.com/donut_ish"
+    ],
+    "images": [
+      "builds/donut_ish/donutlighttower.webp"
+    ]
+  },
+  "sapphire-palace": {
+    "project_id": "sapphire-palace",
+    "previous_label": "Sapphire Palace",
+    "current_label": "Sapphire Palace",
+    "status": "needs builder confirmation",
+    "source_url": "",
+    "image_check": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://donut-ish.neocities.org/",
+      "https://donut-ish.neocities.org/Gallery_1.html",
+      "https://donut-ish.neocities.org/Gallery_2.html",
+      "https://donut-ish.neocities.org/Gallery_3.html",
+      "https://donut-ish.neocities.org/Gallery_4.html",
+      "https://www.planetminecraft.com/member/donut_ish/",
+      "https://x.com/donut_ish"
+    ],
+    "images": [
+      "builds/donut_ish/donutsaphire.webp"
+    ]
+  },
+  "space-collab": {
+    "project_id": "space-collab",
+    "previous_label": "Space Collab",
+    "current_label": "Space Collab",
+    "status": "needs builder confirmation",
+    "source_url": "",
+    "image_check": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://donut-ish.neocities.org/",
+      "https://donut-ish.neocities.org/Gallery_1.html",
+      "https://donut-ish.neocities.org/Gallery_2.html",
+      "https://donut-ish.neocities.org/Gallery_3.html",
+      "https://donut-ish.neocities.org/Gallery_4.html",
+      "https://www.planetminecraft.com/member/donut_ish/",
+      "https://x.com/donut_ish"
+    ],
+    "images": [
+      "builds/donut_ish/donutspacecollab.webp"
+    ]
+  },
+  "haunted-manor": {
+    "project_id": "haunted-manor",
+    "previous_label": "Haunted Manor",
+    "current_label": "Haunted Manor",
+    "status": "needs builder confirmation",
+    "source_url": "",
+    "image_check": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://donut-ish.neocities.org/",
+      "https://donut-ish.neocities.org/Gallery_1.html",
+      "https://donut-ish.neocities.org/Gallery_2.html",
+      "https://donut-ish.neocities.org/Gallery_3.html",
+      "https://donut-ish.neocities.org/Gallery_4.html",
+      "https://www.planetminecraft.com/member/donut_ish/",
+      "https://x.com/donut_ish"
+    ],
+    "images": [
+      "builds/donut_ish/donutspooky.webp"
+    ]
+  },
+  "star-destroyer": {
+    "project_id": "star-destroyer",
+    "previous_label": "Star Destroyer",
+    "current_label": "Star Destroyer",
+    "status": "needs builder confirmation",
+    "source_url": "",
+    "image_check": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://donut-ish.neocities.org/",
+      "https://donut-ish.neocities.org/Gallery_1.html",
+      "https://donut-ish.neocities.org/Gallery_2.html",
+      "https://donut-ish.neocities.org/Gallery_3.html",
+      "https://donut-ish.neocities.org/Gallery_4.html",
+      "https://www.planetminecraft.com/member/donut_ish/",
+      "https://x.com/donut_ish"
+    ],
+    "images": [
+      "builds/donut_ish/donutstardestroyer.webp"
+    ]
+  },
+  "tree-temple": {
+    "project_id": "tree-temple",
+    "previous_label": "Tree Temple",
+    "current_label": "Sequoia",
+    "status": "verified",
+    "source_url": "https://www.minecraft.net/en-us/article/temple-trees",
+    "image_check": "Artwork matches the publication’s distinctive segmented cylindrical temples, multicolored pines and crystalline cliffs.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://donut-ish.neocities.org/",
+      "https://donut-ish.neocities.org/Gallery_1.html",
+      "https://donut-ish.neocities.org/Gallery_2.html",
+      "https://donut-ish.neocities.org/Gallery_3.html",
+      "https://donut-ish.neocities.org/Gallery_4.html",
+      "https://www.planetminecraft.com/member/donut_ish/",
+      "https://x.com/donut_ish"
+    ],
+    "images": [
+      "builds/donut_ish/donuttreetemple.webp"
+    ]
+  },
+  "tropical-island": {
+    "project_id": "tropical-island",
+    "previous_label": "Tropical Island",
+    "current_label": "Tropical Island",
+    "status": "needs builder confirmation",
+    "source_url": "",
+    "image_check": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://donut-ish.neocities.org/",
+      "https://donut-ish.neocities.org/Gallery_1.html",
+      "https://donut-ish.neocities.org/Gallery_2.html",
+      "https://donut-ish.neocities.org/Gallery_3.html",
+      "https://donut-ish.neocities.org/Gallery_4.html",
+      "https://www.planetminecraft.com/member/donut_ish/",
+      "https://x.com/donut_ish"
+    ],
+    "images": [
+      "builds/donut_ish/donutisland.webp"
+    ]
+  },
+  "island-paradise": {
+    "project_id": "island-paradise",
+    "previous_label": "Island Paradise",
+    "current_label": "Island Paradise",
+    "status": "needs builder confirmation",
+    "source_url": "",
+    "image_check": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://donut-ish.neocities.org/",
+      "https://donut-ish.neocities.org/Gallery_1.html",
+      "https://donut-ish.neocities.org/Gallery_2.html",
+      "https://donut-ish.neocities.org/Gallery_3.html",
+      "https://donut-ish.neocities.org/Gallery_4.html",
+      "https://www.planetminecraft.com/member/donut_ish/",
+      "https://x.com/donut_ish"
+    ],
+    "images": [
+      "builds/donut_ish/donutisland2.webp"
+    ]
+  },
+  "island-scene": {
+    "project_id": "island-scene",
+    "previous_label": "Island Scene",
+    "current_label": "Island Scene",
+    "status": "needs builder confirmation",
+    "source_url": "",
+    "image_check": "Original published title not conclusively matched; retain existing descriptive label pending builder confirmation.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://donut-ish.neocities.org/",
+      "https://donut-ish.neocities.org/Gallery_1.html",
+      "https://donut-ish.neocities.org/Gallery_2.html",
+      "https://donut-ish.neocities.org/Gallery_3.html",
+      "https://donut-ish.neocities.org/Gallery_4.html",
+      "https://www.planetminecraft.com/member/donut_ish/",
+      "https://x.com/donut_ish"
+    ],
+    "images": [
+      "builds/donut_ish/donutislandscene.webp"
+    ]
+  },
+  "cave-iii": {
+    "project_id": "cave-iii",
+    "previous_label": "Cave III",
+    "current_label": "Cave Cathedral B",
+    "status": "verified",
+    "source_url": "https://donut-ish.neocities.org/",
+    "image_check": "Same red-roofed Gothic cathedral and cavern silhouette as Cave Cathedral B; lighting and angle differ.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://donut-ish.neocities.org/",
+      "https://donut-ish.neocities.org/Gallery_1.html",
+      "https://donut-ish.neocities.org/Gallery_2.html",
+      "https://donut-ish.neocities.org/Gallery_3.html",
+      "https://donut-ish.neocities.org/Gallery_4.html",
+      "https://www.planetminecraft.com/member/donut_ish/",
+      "https://x.com/donut_ish"
+    ],
+    "images": [
+      "builds/donut_ish/donutcave3.webp"
+    ]
+  },
+  "world-city": {
+    "project_id": "world-city",
+    "previous_label": "World City",
+    "current_label": "Hydro",
+    "status": "verified",
+    "source_url": "https://www.minecraft.net/en-us/article/water-and-sky",
+    "image_check": "Near-identical image in builder’s Gallery_4; Minecraft.net names the two-island hologram city Hydro.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://donut-ish.neocities.org/",
+      "https://donut-ish.neocities.org/Gallery_1.html",
+      "https://donut-ish.neocities.org/Gallery_2.html",
+      "https://donut-ish.neocities.org/Gallery_3.html",
+      "https://donut-ish.neocities.org/Gallery_4.html",
+      "https://www.planetminecraft.com/member/donut_ish/",
+      "https://x.com/donut_ish"
+    ],
+    "images": [
+      "builds/donut_ish/WorldCity.webp"
+    ]
+  },
+  "bone-immersive": {
+    "project_id": "bone-immersive",
+    "previous_label": "Bone Immersive",
+    "current_label": "Orc City",
+    "status": "verified",
+    "source_url": "https://everfall-studios.com/work/orc-city",
+    "image_check": "Exact image match for CasBoneImmersive2; same roofs, giant bones and rock formations in other views.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://everfall-studios.com/work"
+    ],
+    "images": [
+      "builds/LiejumCas/CasBoneImmersive.webp",
+      "builds/LiejumCas/bonestrucreal.webp",
+      "builds/LiejumCas/CasBoneImmersive2.webp"
+    ]
+  },
+  "dampu-athion-showcase": {
+    "project_id": "dampu-athion-showcase",
+    "previous_label": "",
+    "current_label": "Dampu Athion Showcase",
+    "status": "needs builder confirmation",
+    "source_url": "",
+    "image_check": "Descriptive label based on the existing artwork; an original titled post has not been conclusively matched.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://www.planetminecraft.com/project/athion-builder-showcase---dampu/",
+      "https://x.com/AmsterDampu"
+    ],
+    "images": [
+      "builds/Dampu/DampuAthion1.webp",
+      "builds/Dampu/DampuAthion2.webp",
+      "builds/Dampu/DampuAthion3.webp"
+    ]
+  },
+  "death-star": {
+    "project_id": "death-star",
+    "previous_label": "",
+    "current_label": "Death Star",
+    "status": "verified",
+    "source_url": "https://www.infinitybuildsmc.com/",
+    "image_check": "Exact image match to the Death Star portfolio card.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://www.infinitybuildsmc.com/"
+    ],
+    "images": [
+      "builds/InfinityBuilds/Infinitystarwars.webp"
+    ]
+  },
+  "alien-channel": {
+    "project_id": "alien-channel",
+    "previous_label": "",
+    "current_label": "Alien Channel",
+    "status": "needs builder confirmation",
+    "source_url": "",
+    "image_check": "Descriptive label based on the existing artwork; an original titled post has not been conclusively matched.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://www.lakeshore5.com/articles/building-skull-castle-axiom-case-study.html",
+      "https://www.planetminecraft.com/project/kolanii-contract-advanced-civilization/"
+    ],
+    "images": [
+      "builds/Jetblade3000/JetbladeSpace1.webp"
+    ]
+  },
+  "blackthorn-hideout": {
+    "project_id": "blackthorn-hideout",
+    "previous_label": "",
+    "current_label": "Blackthorn Hideout",
+    "status": "verified",
+    "source_url": "https://everfall-studios.com/work/blackthorn-hideout",
+    "image_check": "Matched cover render and published street/interior views.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://everfall-studios.com/work"
+    ],
+    "images": [
+      "builds/LiejumCas/medievalhodge.webp",
+      "builds/LiejumCas/medievalhodgeimmersive.webp"
+    ]
+  },
+  "martian-outpost": {
+    "project_id": "martian-outpost",
+    "previous_label": "",
+    "current_label": "Martian Outpost",
+    "status": "needs builder confirmation",
+    "source_url": "",
+    "image_check": "Descriptive label based on the existing artwork; an original titled post has not been conclusively matched.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://www.planetminecraft.com/member/creeper5777/"
+    ],
+    "images": [
+      "builds/creeper5777/creepermartian.webp"
+    ]
+  },
+  "space-time-continuum": {
+    "project_id": "space-time-continuum",
+    "previous_label": "",
+    "current_label": "Space-time Continuum Contest Submission",
+    "status": "verified",
+    "source_url": "https://donut-ish.neocities.org/Gallery_4.html",
+    "image_check": "Near-identical render and original descriptive caption; this is a published caption rather than an inferred formal title.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://donut-ish.neocities.org/",
+      "https://donut-ish.neocities.org/Gallery_1.html",
+      "https://donut-ish.neocities.org/Gallery_2.html",
+      "https://donut-ish.neocities.org/Gallery_3.html",
+      "https://donut-ish.neocities.org/Gallery_4.html",
+      "https://www.planetminecraft.com/member/donut_ish/",
+      "https://x.com/donut_ish"
+    ],
+    "images": [
+      "builds/donut_ish/donutcontest.webp"
+    ]
+  },
+  "clifftop-castle": {
+    "project_id": "clifftop-castle",
+    "previous_label": "",
+    "current_label": "Clifftop Castle",
+    "status": "needs builder confirmation",
+    "source_url": "",
+    "image_check": "Descriptive label based on the existing artwork; an original titled post has not been conclusively matched.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://donut-ish.neocities.org/",
+      "https://donut-ish.neocities.org/Gallery_1.html",
+      "https://donut-ish.neocities.org/Gallery_2.html",
+      "https://donut-ish.neocities.org/Gallery_3.html",
+      "https://donut-ish.neocities.org/Gallery_4.html",
+      "https://www.planetminecraft.com/member/donut_ish/",
+      "https://x.com/donut_ish"
+    ],
+    "images": [
+      "builds/donut_ish/donutcool.webp"
+    ]
+  },
+  "desert-coastal-palace": {
+    "project_id": "desert-coastal-palace",
+    "previous_label": "",
+    "current_label": "Desert Coastal Palace",
+    "status": "needs builder confirmation",
+    "source_url": "",
+    "image_check": "Descriptive label based on the existing artwork; an original titled post has not been conclusively matched.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://donut-ish.neocities.org/",
+      "https://donut-ish.neocities.org/Gallery_1.html",
+      "https://donut-ish.neocities.org/Gallery_2.html",
+      "https://donut-ish.neocities.org/Gallery_3.html",
+      "https://donut-ish.neocities.org/Gallery_4.html",
+      "https://www.planetminecraft.com/member/donut_ish/",
+      "https://x.com/donut_ish"
+    ],
+    "images": [
+      "builds/donut_ish/donutdesertcollab.webp",
+      "builds/donut_ish/donutdesertcollab2.webp",
+      "builds/donut_ish/donutdesertcollab3.webp",
+      "builds/donut_ish/donutdesertcollab4.webp"
+    ]
+  },
+  "industrial-towers": {
+    "project_id": "industrial-towers",
+    "previous_label": "",
+    "current_label": "Industrial Towers",
+    "status": "needs builder confirmation",
+    "source_url": "",
+    "image_check": "Descriptive label based on the existing artwork; an original titled post has not been conclusively matched.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://donut-ish.neocities.org/",
+      "https://donut-ish.neocities.org/Gallery_1.html",
+      "https://donut-ish.neocities.org/Gallery_2.html",
+      "https://donut-ish.neocities.org/Gallery_3.html",
+      "https://donut-ish.neocities.org/Gallery_4.html",
+      "https://www.planetminecraft.com/member/donut_ish/",
+      "https://x.com/donut_ish"
+    ],
+    "images": [
+      "builds/donut_ish/donutgear.webp"
+    ]
+  },
+  "luminous-forest": {
+    "project_id": "luminous-forest",
+    "previous_label": "",
+    "current_label": "Luminous Forest",
+    "status": "needs builder confirmation",
+    "source_url": "",
+    "image_check": "Descriptive label based on the existing artwork; an original titled post has not been conclusively matched.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://donut-ish.neocities.org/",
+      "https://donut-ish.neocities.org/Gallery_1.html",
+      "https://donut-ish.neocities.org/Gallery_2.html",
+      "https://donut-ish.neocities.org/Gallery_3.html",
+      "https://donut-ish.neocities.org/Gallery_4.html",
+      "https://www.planetminecraft.com/member/donut_ish/",
+      "https://x.com/donut_ish"
+    ],
+    "images": [
+      "builds/donut_ish/donuthalo.webp"
+    ]
+  },
+  "sunset-sea-arch": {
+    "project_id": "sunset-sea-arch",
+    "previous_label": "",
+    "current_label": "Sunset Sea Arch",
+    "status": "needs builder confirmation",
+    "source_url": "",
+    "image_check": "Descriptive label based on the existing artwork; an original titled post has not been conclusively matched.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://donut-ish.neocities.org/",
+      "https://donut-ish.neocities.org/Gallery_1.html",
+      "https://donut-ish.neocities.org/Gallery_2.html",
+      "https://donut-ish.neocities.org/Gallery_3.html",
+      "https://donut-ish.neocities.org/Gallery_4.html",
+      "https://www.planetminecraft.com/member/donut_ish/",
+      "https://x.com/donut_ish"
+    ],
+    "images": [
+      "builds/donut_ish/donutsun.webp"
+    ]
+  },
+  "nitric-palace": {
+    "project_id": "nitric-palace",
+    "previous_label": "",
+    "current_label": "Nitric Palace",
+    "status": "verified",
+    "source_url": "https://www.lakeshore5.com/",
+    "image_check": "Named Nitric Palace card and exact primary image; matching palace layout in remaining views.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://www.lakeshore5.com/"
+    ],
+    "images": [
+      "builds/lakeshore5/NitricPalace.webp",
+      "builds/lakeshore5/NitricPalaceAngle.webp",
+      "builds/lakeshore5/NitricPalaceDepth.webp"
+    ]
+  },
+  "armored-warrior": {
+    "project_id": "armored-warrior",
+    "previous_label": "",
+    "current_label": "Dragon Slayer",
+    "status": "owner confirmed",
+    "source_url": "",
+    "image_check": "Title supplied explicitly by the owner on December 8, 2026.",
+    "checked": "2026-12-08",
+    "research_urls": [
+      "https://x.com/Magik_builds",
+      "https://instalker.org/Magik_builds",
+      "https://www.twstalker.com/Magik_builds",
+      "https://www.reddit.com/r/Minecraft/comments/1pipxs5/zoom_in_to_see_details/"
+    ],
+    "images": [
+      "builds/magik/magikaction.webp"
+    ]
+  },
+  "anime-fighter": {
+    "project_id": "anime-fighter",
+    "previous_label": "",
+    "current_label": "Ribbit",
+    "status": "owner confirmed",
+    "source_url": "",
+    "image_check": "Title supplied explicitly by the owner on December 8, 2026.",
+    "checked": "2026-12-08",
+    "research_urls": [
+      "https://x.com/Magik_builds",
+      "https://instalker.org/Magik_builds",
+      "https://www.twstalker.com/Magik_builds",
+      "https://www.reddit.com/r/Minecraft/comments/1pipxs5/zoom_in_to_see_details/"
+    ],
+    "images": [
+      "builds/magik/magikanime3.webp"
+    ]
+  },
+  "crimson-portrait": {
+    "project_id": "crimson-portrait",
+    "previous_label": "",
+    "current_label": "Crimson Portrait",
+    "status": "needs builder confirmation",
+    "source_url": "",
+    "image_check": "Descriptive label based on the existing artwork; an original titled post has not been conclusively matched.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://x.com/Magik_builds",
+      "https://instalker.org/Magik_builds",
+      "https://www.twstalker.com/Magik_builds",
+      "https://www.reddit.com/r/Minecraft/comments/1pipxs5/zoom_in_to_see_details/"
+    ],
+    "images": [
+      "builds/magik/magikblood.webp"
+    ]
+  },
+  "floral-skull": {
+    "project_id": "floral-skull",
+    "previous_label": "",
+    "current_label": "Flowers",
+    "status": "owner confirmed",
+    "source_url": "",
+    "image_check": "Title supplied explicitly by the owner on December 8, 2026.",
+    "checked": "2026-12-08",
+    "research_urls": [
+      "https://x.com/Magik_builds",
+      "https://instalker.org/Magik_builds",
+      "https://www.twstalker.com/Magik_builds",
+      "https://www.reddit.com/r/Minecraft/comments/1pipxs5/zoom_in_to_see_details/"
+    ],
+    "images": [
+      "builds/magik/magikflowers.webp"
+    ]
+  },
+  "mellow-summer-morning": {
+    "project_id": "mellow-summer-morning",
+    "previous_label": "",
+    "current_label": "mellow summer morning",
+    "status": "verified",
+    "source_url": "https://x.com/grzemilia/status/2060849742695870907",
+    "image_check": "Near-identical original pbs.twimg.com image. Title and original post URL read through public mirror xitter.gq/grzemilia; direct X page unavailable.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://x.com/grzemilia",
+      "https://xitter.gq/grzemilia"
+    ],
+    "images": [
+      "builds/nitm/Mellow Summer Morning.webp"
+    ]
+  },
+  "reflections": {
+    "project_id": "reflections",
+    "previous_label": "",
+    "current_label": "reflections",
+    "status": "verified",
+    "source_url": "https://x.com/grzemilia/status/2063792505284432126",
+    "image_check": "Near-identical original pbs.twimg.com image. Title and original post URL read through public mirror xitter.gq/grzemilia; direct X page unavailable.",
+    "checked": "2026-12-07",
+    "research_urls": [
+      "https://x.com/grzemilia",
+      "https://xitter.gq/grzemilia"
+    ],
+    "images": [
+      "builds/nitm/Reflections.webp"
+    ]
+  },
+  "dwarven-outpost": {
+    "project_id": "dwarven-outpost",
+    "previous_label": "Mountain Ridge / Rocky Canyon / Riverside Gorge",
+    "current_label": "Dwarven Outpost",
+    "status": "owner confirmed",
+    "source_url": "",
+    "image_check": "Owner confirmed these three views belong to Dwarven Outpost.",
+    "checked": "2026-12-08",
+    "research_urls": [
+      "https://www.lakeshore5.com/articles/building-skull-castle-axiom-case-study.html",
+      "https://www.planetminecraft.com/project/kolanii-contract-advanced-civilization/"
+    ],
+    "images": [
+      "builds/Jetblade3000/JetbladeMountain1.webp",
+      "builds/Jetblade3000/JetbladeMountain2.webp",
+      "builds/Jetblade3000/JetbladeMountain3.webp"
+    ]
+  }
+}

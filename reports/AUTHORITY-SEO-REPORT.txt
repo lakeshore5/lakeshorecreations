@@ -1,0 +1,122 @@
+MYTHOS CREATIONS — IMPLEMENTATION AND EVIDENCE REPORT
+Review date: December 7, 2026 (America/New_York)
+Status: Implemented in the local repository. Not committed, pushed or deployed.
+
+OUTCOME AND SCOPE
+
+The site now explains the studio’s services, its ten builders’ documented experience and the provenance of important projects while retaining the existing black-and-gold presentation, Cinzel/Inter fonts, cinematic Kolanii background, animations and artwork. All 214 original build images are byte-for-byte unchanged. Existing HTML routes remain present. Forty public indexable pages now include six distinct service guides and a services hub; five utility/compatibility pages remain noindex.
+
+The latest requested interaction is implemented: all 18 portfolio cards with project pages navigate directly to their HTML pages. Loriostrond opens projects/loriostrond.html. Image viewers remain available inside case studies and for single-image entries. Hero back links have been removed from the shared detail template. The requested phrases “professional Minecraft build team”, “Minecraft build team” and “Minecraft build teams” appear naturally in prominent copy and metadata; no hidden keyword lists or repeated doorway pages were added.
+
+INITIAL FINDINGS
+
+The existing site already had canonical URLs, static crawlable pages, responsive WebP artwork, social cards, self-hosted fonts, a sitemap and an accessible image viewer. The main deficiencies were thin builder context, little service explanation, gallery-only project pages, incomplete provenance and unsupported aggregate/credential claims. The portfolio intercepted project links to show the viewer. Several descriptive labels differed from published project names. Mobile artwork transfer and modal thumbnail sizing offered performance opportunities.
+
+IMPLEMENTED CHANGELOG
+
+1. Homepage and studio information
+- Preserved “Mythic Worlds for Modern Stories.” and the original hero composition.
+- Added compact service, featured-project and documented-experience sections with links to builders, case studies and commission guidance.
+- Explained audiences: content creators, server communities and private commission clients.
+- Replaced unverified combined-experience/publication totals with factual capabilities. The ten-person roster remains identified as builders.
+- Distinguished individual careers and prior studios from Mythos production. Removed unsupported software-developer and fixed response-time claims.
+- Improved About accordion state and JavaScript-disabled access.
+
+2. Services and conversion
+- Added services.html and six substantial guides: custom commissions, creator builds, server builds, architecture, terrain/worldbuilding, and organic sculpture.
+- Each guide explains audiences, capabilities, planning, relevant examples, specialties and information needed for an inquiry.
+- Added contextual commission links to builder and project pages, with existing contact methods preserved.
+- Added Services to static and enhanced navigation/footer.
+- Did not create a Marketplace offering or partner claim: earlier individual Marketplace work does not establish current Mythos services or partner status. Large-scale worldbuilding is integrated into terrain guidance to avoid near-duplicate pages.
+
+3. All ten builder profiles
+- lakeshore5: documented career dates, Qubion/Athion history, mentoring/reviews, Xenos experience, terrain methods and Loriostrond’s Grand Creator account.
+- creeper5777: architectural leadership, cathedral design, dated project history and credited rendering relationships. Unverified education, awards and bibliography are withheld.
+- Lixjum and cashewnoot123: shared architecture collection, Everfall connection and Kolanii credits, without assigning unsupported individual task divisions or conflating an individual with a shared studio.
+- InfinityBuilds: original portfolio specialties and verified Skull Castle/Kolanii contributions.
+- magik: portrait, creature and figure specialties supported by the actual gallery; no achievements copied from retweets.
+- Jetblade3000: terrain portfolio and named Skull Castle/Kolanii contributions; no invented external portfolio.
+- Dampu: historical Athion community/team evidence and credited Greek Lobby work.
+- nitm: environment specialties and confirmed Kolanii participation, without invented tenure or affiliations.
+- donut_ish: self-reported professional history and tools, plus independent Minecraft.net coverage of Hydro and Sequoia.
+The amount of defensible biography varies with the public evidence. A small Mythos gallery is never treated as the whole career.
+
+4. Project writing, names and attribution
+- Expanded the eight priority case studies: Kolanii, Loriostrond, CMA NFT World, Aurelios, FutureX, Yuanhua Pagoda, Solitary Cathedral and Skull Castle.
+- Kolanii links the original video and official showcase, records seven contributors and two leads, and attributes only the credited final farlands build to Mythos.
+- CMA and FutureX retain earlier Xenos production context. Solitary Cathedral separates creeper5777’s building from lakeshore5’s rendering. Skull Castle identifies a personal collaboration and its named contributions.
+- Other project pages receive conservative portfolio context, captions and inquiry links without fabricated dimensions, clients, tools or timelines.
+- Published-name corrections: Kolanii Project → Kolanii Contract — Advanced Civilization; CMA Palace → CMA NFT World; FutureX Station → FutureX; Gothic Castle → Blackmere Castle; Desert Palace → Zahira Desert; Palais Lumiere → Palais Lumière; Dragon Point → Dragon Point Castle; Woman Organic → Helen of Troy; Space Cinematic → Heliox Station; World City → Hydro; Tree Temple → Sequoia; Aurelios: The Lost City → Aurelios.
+- Titles, headings, cards, alt text, metadata and schema use the corrected names. Original URL slugs and image paths remain stable.
+- Twenty-one of 59 entry titles now have a conclusive source match. Thirty-eight remaining labels need original builder links or confirmation; they are explicitly marked in authority-project-names.csv. Broadly similar artwork or a filename is not treated as proof of an official title. Gothic Cave System may relate to donut_ish’s Nausicaä, but its image correspondence could not be verified and it was not renamed on that inference.
+
+5. Technical SEO and structured data
+- Generated unique titles/descriptions, canonicals and sharing metadata from a 40-page intent map.
+- Preserved static navigation and server-delivered biographies, case studies, galleries and service information.
+- Maintained Organization/WebSite identity, alternate name Mythos Builds, Person/ProfilePage nodes, CreativeWork credits, ImageObject records and breadcrumbs; added Service nodes matching visible content.
+- Used explicit creator/contributor records, not folder ownership. Earlier studios and personal work are not assigned to Mythos.
+- Preserved robots.txt exactly and changed generation to retain owner crawler directives.
+- Updated sitemap to 40 indexable URLs and retained coverage of all 214 original portfolio images. Utility routes remain excluded.
+- Preserved every existing URL. No new redirects are required; legacy builder query routing remains functional.
+- No ratings, reviews, unsupported founding date, invented awards, manipulative AI instructions or hidden keywords were added. Schema.org types do not themselves guarantee Google rich results. No VideoObject was added to a non-watch-page link to an external video.
+
+6. Images and performance
+- Added three portrait WebP crops of the existing hero for viewport-appropriate delivery. The cropped sides were already outside the portrait viewport; desktop and original files are unchanged.
+- Kept high hero priority, responsive sources, dimensions and lazy loading for offscreen art.
+- Modal thumbnail strips now use small responsive images; expanded artwork still uses originals.
+- Added descriptive visible project captions and synchronized corrected names across image descriptions.
+- Retained WebP compatibility; did not introduce an unmeasured AVIF conversion or rename established image URLs.
+
+VALIDATION
+
+Static validation: PASS — 45 public HTML pages, unique metadata, local links and images, JSON-LD syntax/entity relationships, JavaScript syntax, 40 sitemap URLs, 59 project records and complete authored descriptions for 214 images. Six services and all ten biographies have matching visible/schema content.
+
+Browser validation: PASS — all 40 indexable routes at 390, 820 and 1440px (120 route/viewport checks), HTTP 200, one H1/main, no horizontal overflow, no detected broken loaded images or JavaScript errors. Also checked 18 direct project links, Loriostrond navigation, single-image viewer, absence of hero back links, gallery keyboard advance/Escape/focus restoration, mobile menu, legacy builder routing, and static navigation/case-study content without JavaScript. Browser checks do not constitute a full manual assistive-technology audit.
+
+Preservation: all 214 original build files unchanged; original HTML files present; fonts and robots unchanged. Screenshots saved for homepage, profile, project and service layouts and a before/after hero comparison. The existing artwork, gold/black palette, typography and animations are retained.
+
+Live read-only audit: authority-live-checks.json records the previously published site and evidence links, not deployment of the new pages. Of 59 checked URLs, 55 returned 200 and four Planet Minecraft URLs blocked automated requests with 403; these are not proved broken. The live host identifies as GitHub Pages with max-age=600. HTTPS was reachable. No blanket TLS/security certification is implied. New services require a post-deployment live check.
+
+External structured-data submission was NOT completed. Automatic approval review rejected sending four unpublished local HTML pages to validator.schema.org because it exports unpublished site content and needs explicit authorization for that payload/destination. The user was asked; no approval has arrived. Local validation passed. An external Schema.org result or Google rich-result eligibility is not claimed.
+
+PERFORMANCE: BEFORE / FINAL
+
+Lighthouse 13.7.0, local Chrome, identical local HTTP-server setup for baseline and final pages; one audit per page/device. Mobile uses Lighthouse simulated throttling; desktop uses 1440×900, 40ms RTT, 10240Kbps and CPU factor 1. Results are estimates, not production field measurements. Complete numbers and method are in authority-performance.json/.csv.
+
+Page                Mobile score    Mobile LCP       Desktop score   Desktop LCP
+Homepage             75 → 75         12.68 → 8.25s     89 → 89          2.19 → 2.18s
+Portfolio            74 → 74         12.30 → 8.55s     93 → 93          1.72 → 1.76s
+lakeshore5           98 → 97          1.95 → 2.10s     92 → 95          1.89 → 1.50s
+Kolanii             100 → 80          1.50 → 5.33s     97 → 97          1.22 → 1.20s
+
+All sampled final runs: Lighthouse accessibility 100, SEO 100, CLS 0 and TBT 0ms. Automated scores are not proof of full accessibility or rankings. Mobile transferred bytes fell roughly 19% on home, 6% on portfolio, 49% on the profile and 54% on Kolanii. Desktop portfolio/project transfers rose slightly with added text.
+
+The corrected, longer Kolanii title became the mobile LCP text candidate and regressed in the throttled run despite lower image transfer. Its published title and existing entrance animation are retained. Further critical-font/CSS scheduling work is needed. Home and portfolio also remain over the good LCP target. No universal performance improvement or Core Web Vitals pass is claimed. Field INP has not been measured; TBT is only a lab responsiveness indicator. Production compression, CDN behavior and field data may differ.
+
+REMAINING OWNER EVIDENCE
+
+authority-owner-review.csv tracks ownership versus co-ownership/founding history, creeper5777’s professional identity/education/awards/publications, exact shared-project credits and the Lixjum/liejum_ alias, unverified career details, remaining project provenance, Marketplace scope and commercial terms. authority-project-names.csv lists every unresolved label individually. Current cautious copy is publishable without asserting those missing claims; stronger claims require actual source records.
+
+EXTERNAL ACCOUNT / POST-DEPLOYMENT WORK — NOT IMPLEMENTED
+
+- Deploy through the established hosting workflow when authorized; then test all 40 canonical URLs, redirects, sitemap and robots on the live domain. GitHub Pages does not apply Apache .htaccess or Netlify _headers rules; do not claim custom caching from those files.
+- Verify the Domain property in Google Search Console, submit sitemap.xml and inspect representative home/service/profile/project URLs. Monitor indexing and reported canonical selection. Official guidance: https://developers.google.com/search/docs/monitor-debug/search-console-start/ and https://support.google.com/webmasters/answer/12482179 .
+- Establish search baselines by page/query/device, separating branded searches from “Minecraft build team”, “professional Minecraft build team”, commission and service intents. Compare 28-day periods and review image-search discovery. Search volumes, positions, traffic gains and AI citations have not been invented or measured here.
+- With the owner’s chosen analytics property and privacy configuration, measure project-to-service/contact paths and inquiry actions. Treat email/Discord clicks as intent events, not completed leads. Use generate_lead only for a confirmed request submission. Official event definitions: https://support.google.com/analytics/answer/9267735 and https://developers.google.com/analytics/devguides/collection/ga4/reference/events . No tracking ID or account settings were fabricated.
+- Use Search Console/CrUX or an approved real-user measurement setup to assess LCP, INP and CLS at the 75th percentile, separately for mobile and desktop. Current good targets are LCP ≤2.5s, INP ≤200ms and CLS ≤0.1. https://web.dev/articles/vitals . Prioritize the three slow mobile templates, inspect font/CSS scheduling and retest on the production host before further visual compromises.
+- After deployment or explicit permission to submit unpublished HTML, run Schema.org validation and applicable Google rich-result tests. Fix reported issues without adding irrelevant schema merely to pursue a badge.
+- Review source links and roster quarterly; add named, source-backed case studies when substantial new work is published. Ask builders to link accurate Mythos profiles from their own portfolios where they choose. Maintain original attribution when showcasing earlier work. No outreach messages or social posts were sent.
+
+FILES AND MAINTENANCE
+
+Authored data: data/authority-content.json, data/services.json, data/projects.json, data/seo-strategy.json, data/project-semantics.json, data/image-descriptions.json.
+Rendering: scripts/build-seo.cjs, scripts/authority-content.cjs, scripts/templates/builder.html.template, assets/css/editorial.css.
+Interaction: assets/js/portfolio-page.js, shared/project-gallery.js, shared/navbar.js, shared/footer.js; About accordion behavior.
+Assets: assets/images/responsive/KolaniiProject/hero-portrait-{480,960,1280}.webp.
+Generated output: main HTML pages, ten profiles, eighteen project pages, services hub/six guides, data/seo-pages.json, sitemap.xml and shared static fragments.
+Evidence: authority-sources.csv (29 registered sources), authority-claims.csv (42 sourced summaries), authority-research-coverage.csv (ten builders), authority-project-names.csv (59 entries), authority-owner-review.csv.
+Planning: authority-keyword-map.csv (40 intents; no fabricated volume/rank data).
+Validation: authority-browser-checks.json, authority-live-checks.json, authority-preservation.json, authority-performance.json/.csv, authority-screenshots/ and authority-generation-check.json.
+Reproduction: README.md documents generation; scripts/validate-seo.py, scripts/check-authority-browser.cjs and scripts/audit-performance.cjs reproduce the checks. Optional browser/image dependencies were installed outside the repository.
+
+Historical reports from the earlier December 4 implementation remain historical records. Use this report and the authority-* files for current research, implementation status and final measurements.

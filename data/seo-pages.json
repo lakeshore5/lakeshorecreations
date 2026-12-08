@@ -76,8 +76,8 @@
   },
   {
     "url": "projects/kolanii-project.html",
-    "title": "Kolanii Project | Minecraft Ornate Castle | Mythos",
-    "name": "Kolanii Project"
+    "title": "Kolanii Farlands Build | Minecraft Ornate Castle | Mythos",
+    "name": "Kolanii Farlands Build"
   },
   {
     "url": "projects/yuanhua-pagoda.html",
@@ -101,8 +101,8 @@
   },
   {
     "url": "projects/cma-palace.html",
-    "title": "CMA Palace | Minecraft Palace & Mountain Landscape",
-    "name": "CMA Palace"
+    "title": "CMA NFT World | Minecraft Palace & Mountain Landscape",
+    "name": "CMA NFT World"
   },
   {
     "url": "projects/solitary-cathedral.html",
@@ -116,18 +116,18 @@
   },
   {
     "url": "projects/futurex-station.html",
-    "title": "FutureX Station | Minecraft Sci-Fi City & Space Islands",
-    "name": "FutureX Station"
+    "title": "FutureX | Minecraft Sci-Fi City & Space Islands",
+    "name": "FutureX"
   },
   {
     "url": "projects/gothic-castle.html",
-    "title": "Gothic Castle & Town | Minecraft Portfolio — Mythos",
-    "name": "Gothic Castle"
+    "title": "Blackmere Castle & Town | Minecraft Portfolio — Mythos",
+    "name": "Blackmere Castle"
   },
   {
     "url": "projects/aurelios-the-lost-city.html",
-    "title": "Aurelios: The Lost City | Minecraft Underwater City",
-    "name": "Aurelios: The Lost City"
+    "title": "Aurelios | Minecraft Underwater City",
+    "name": "Aurelios"
   },
   {
     "url": "projects/xenos-castle.html",
@@ -136,8 +136,8 @@
   },
   {
     "url": "projects/palais-lumiere.html",
-    "title": "Palais Lumiere | Minecraft Palace & Formal Gardens",
-    "name": "Palais Lumiere"
+    "title": "Palais Lumière | Minecraft Palace & Formal Gardens",
+    "name": "Palais Lumière"
   },
   {
     "url": "projects/skuxxverse.html",
@@ -146,8 +146,8 @@
   },
   {
     "url": "projects/dragon-point.html",
-    "title": "Dragon Point | Minecraft Dragon & Snow Castle | Mythos",
-    "name": "Dragon Point"
+    "title": "Dragon Point Castle | Minecraft Dragon & Snow Castle | Mythos",
+    "name": "Dragon Point Castle"
   },
   {
     "url": "projects/gothic-cave-system.html",
@@ -161,7 +161,342 @@
   },
   {
     "url": "projects/desert-palace.html",
-    "title": "Desert Palace & Oasis | Minecraft Portfolio — Mythos",
-    "name": "Desert Palace"
+    "title": "Zahira Desert & Oasis | Minecraft Portfolio — Mythos",
+    "name": "Zahira Desert"
+  },
+  {
+    "url": "services/commissions.html",
+    "title": "Custom Minecraft Build Commissions | Mythos",
+    "name": "Custom Minecraft Build Commissions"
+  },
+  {
+    "url": "services/content-creators.html",
+    "title": "Minecraft Builds for Content Creators | Mythos",
+    "name": "Minecraft Builds for Content Creators"
+  },
+  {
+    "url": "services/minecraft-servers.html",
+    "title": "Minecraft Server Builds | Mythos",
+    "name": "Minecraft Server Builds"
+  },
+  {
+    "url": "services/architecture.html",
+    "title": "Minecraft Architecture and Castle Design | Mythos",
+    "name": "Minecraft Architecture and Castle Design"
+  },
+  {
+    "url": "services/terrain-worldbuilding.html",
+    "title": "Minecraft Terraforming and Worldbuilding | Mythos",
+    "name": "Minecraft Terraforming and Worldbuilding"
+  },
+  {
+    "url": "services/organic-sculpture.html",
+    "title": "Minecraft Organic Sculpture | Mythos",
+    "name": "Minecraft Organic Sculpture"
+  },
+  {
+    "url": "services.html",
+    "title": "Minecraft Building Services | Mythos Creations",
+    "name": "Minecraft Building Services"
+  },
+  {
+    "url": "projects/sci-fi-island.html",
+    "title": "Sci-Fi Island | Minecraft Build | Mythos",
+    "name": "Sci-Fi Island"
+  },
+  {
+    "url": "projects/twilight-temple.html",
+    "title": "Twilight Temple | Minecraft Build | Mythos",
+    "name": "Twilight Temple"
+  },
+  {
+    "url": "projects/sci-fi-spawn.html",
+    "title": "Sci-Fi Spawn | Minecraft Build | Mythos",
+    "name": "Sci-Fi Spawn"
+  },
+  {
+    "url": "projects/adventus-mortis.html",
+    "title": "Adventus Mortis | Minecraft Sculpture | Mythos",
+    "name": "Adventus Mortis"
+  },
+  {
+    "url": "projects/monkey.html",
+    "title": "Monkey | Minecraft Sculpture | Mythos",
+    "name": "Monkey"
+  },
+  {
+    "url": "projects/jungle-build.html",
+    "title": "Jungle Build | Minecraft Sculpture | Mythos",
+    "name": "Jungle Build"
+  },
+  {
+    "url": "projects/st-michael.html",
+    "title": "St. Michael | Minecraft Sculpture | Mythos",
+    "name": "St. Michael"
+  },
+  {
+    "url": "projects/dragon-head.html",
+    "title": "Banana Bread | Minecraft Sculpture | Mythos",
+    "name": "Banana Bread"
+  },
+  {
+    "url": "projects/bird.html",
+    "title": "Raptor | Minecraft Sculpture | Mythos",
+    "name": "Raptor"
+  },
+  {
+    "url": "projects/sculpture.html",
+    "title": "Neon Sculpture | Minecraft Neon Sculpture | Mythos",
+    "name": "Neon Sculpture"
+  },
+  {
+    "url": "projects/side-profile.html",
+    "title": "God’s Gaze | Minecraft Sculpture | Mythos",
+    "name": "God’s Gaze"
+  },
+  {
+    "url": "projects/stare.html",
+    "title": "Geisha | Minecraft Sculpture | Mythos",
+    "name": "Geisha"
+  },
+  {
+    "url": "projects/portrait.html",
+    "title": "Portrait | Minecraft Sculpture | Mythos",
+    "name": "Portrait"
+  },
+  {
+    "url": "projects/reaper-mouse.html",
+    "title": "Reaper Mouse | Minecraft Sculpture | Mythos",
+    "name": "Reaper Mouse"
+  },
+  {
+    "url": "projects/anime-pose.html",
+    "title": "Bat Hat | Minecraft Sculpture | Mythos",
+    "name": "Bat Hat"
+  },
+  {
+    "url": "projects/anime-pose-ii.html",
+    "title": "OC Adjustment | Minecraft Sculpture | Mythos",
+    "name": "OC Adjustment"
+  },
+  {
+    "url": "projects/anime-pose-iii.html",
+    "title": "Anime Pose | Minecraft Sculpture | Mythos",
+    "name": "Anime Pose"
+  },
+  {
+    "url": "projects/woman-organic.html",
+    "title": "Helen of Troy | Minecraft Sculpture | Mythos",
+    "name": "Helen of Troy"
+  },
+  {
+    "url": "projects/gothic-cathedral.html",
+    "title": "Gothic Cathedral | Minecraft Build | Mythos",
+    "name": "Gothic Cathedral"
+  },
+  {
+    "url": "projects/cathedral-interior.html",
+    "title": "Cathedral Interior | Minecraft Build | Mythos",
+    "name": "Cathedral Interior"
+  },
+  {
+    "url": "projects/garden-gate.html",
+    "title": "Garden Gate | Minecraft Build | Mythos",
+    "name": "Garden Gate"
+  },
+  {
+    "url": "projects/space-cinematic.html",
+    "title": "Heliox Station | Minecraft Build | Mythos",
+    "name": "Heliox Station"
+  },
+  {
+    "url": "projects/front-ss.html",
+    "title": "Sunset Isle | Minecraft Build | Mythos",
+    "name": "Sunset Isle"
+  },
+  {
+    "url": "projects/forgotten-shrine.html",
+    "title": "Forgotten Shrine | Minecraft Build | Mythos",
+    "name": "Forgotten Shrine"
+  },
+  {
+    "url": "projects/deserted-tropics.html",
+    "title": "Deserted Tropics | Minecraft Build | Mythos",
+    "name": "Deserted Tropics"
+  },
+  {
+    "url": "projects/forgotten-city.html",
+    "title": "Forgotten City | Minecraft Build | Mythos",
+    "name": "Forgotten City"
+  },
+  {
+    "url": "projects/cyber-city.html",
+    "title": "Cyberpunk Skyline | Minecraft Build | Mythos",
+    "name": "Cyberpunk Skyline"
+  },
+  {
+    "url": "projects/sci-fi-citadel.html",
+    "title": "Sci-Fi Citadel | Minecraft Build | Mythos",
+    "name": "Sci-Fi Citadel"
+  },
+  {
+    "url": "projects/jungle-metropolis.html",
+    "title": "Jungle Metropolis | Minecraft Build | Mythos",
+    "name": "Jungle Metropolis"
+  },
+  {
+    "url": "projects/light-tower.html",
+    "title": "Light Tower | Minecraft Build | Mythos",
+    "name": "Light Tower"
+  },
+  {
+    "url": "projects/sapphire-palace.html",
+    "title": "Sapphire Palace | Minecraft Build | Mythos",
+    "name": "Sapphire Palace"
+  },
+  {
+    "url": "projects/space-collab.html",
+    "title": "Space Collab | Minecraft Build | Mythos",
+    "name": "Space Collab"
+  },
+  {
+    "url": "projects/haunted-manor.html",
+    "title": "Haunted Manor | Minecraft Build | Mythos",
+    "name": "Haunted Manor"
+  },
+  {
+    "url": "projects/star-destroyer.html",
+    "title": "Star Destroyer | Minecraft Build | Mythos",
+    "name": "Star Destroyer"
+  },
+  {
+    "url": "projects/tree-temple.html",
+    "title": "Sequoia | Minecraft Build | Mythos",
+    "name": "Sequoia"
+  },
+  {
+    "url": "projects/tropical-island.html",
+    "title": "Tropical Island | Minecraft Build | Mythos",
+    "name": "Tropical Island"
+  },
+  {
+    "url": "projects/island-paradise.html",
+    "title": "Island Paradise | Minecraft Build | Mythos",
+    "name": "Island Paradise"
+  },
+  {
+    "url": "projects/island-scene.html",
+    "title": "Island Scene | Minecraft Build | Mythos",
+    "name": "Island Scene"
+  },
+  {
+    "url": "projects/cave-iii.html",
+    "title": "Cave Cathedral B | Minecraft Build | Mythos",
+    "name": "Cave Cathedral B"
+  },
+  {
+    "url": "projects/world-city.html",
+    "title": "Hydro | Minecraft Build | Mythos",
+    "name": "Hydro"
+  },
+  {
+    "url": "projects/bone-immersive.html",
+    "title": "Orc City | Minecraft Build | Mythos",
+    "name": "Orc City"
+  },
+  {
+    "url": "projects/dampu-athion-showcase.html",
+    "title": "Dampu Athion Showcase | Minecraft Build | Mythos",
+    "name": "Dampu Athion Showcase"
+  },
+  {
+    "url": "projects/death-star.html",
+    "title": "Death Star | Minecraft Build | Mythos",
+    "name": "Death Star"
+  },
+  {
+    "url": "projects/alien-channel.html",
+    "title": "Alien Channel | Minecraft Build | Mythos",
+    "name": "Alien Channel"
+  },
+  {
+    "url": "projects/blackthorn-hideout.html",
+    "title": "Blackthorn Hideout | Minecraft Build | Mythos",
+    "name": "Blackthorn Hideout"
+  },
+  {
+    "url": "projects/martian-outpost.html",
+    "title": "Martian Outpost | Minecraft Build | Mythos",
+    "name": "Martian Outpost"
+  },
+  {
+    "url": "projects/space-time-continuum.html",
+    "title": "Space-time Continuum Contest Submission | Minecraft Build | Mythos",
+    "name": "Space-time Continuum Contest Submission"
+  },
+  {
+    "url": "projects/clifftop-castle.html",
+    "title": "Clifftop Castle | Minecraft Build | Mythos",
+    "name": "Clifftop Castle"
+  },
+  {
+    "url": "projects/desert-coastal-palace.html",
+    "title": "Desert Coastal Palace | Minecraft Build | Mythos",
+    "name": "Desert Coastal Palace"
+  },
+  {
+    "url": "projects/industrial-towers.html",
+    "title": "Industrial Towers | Minecraft Build | Mythos",
+    "name": "Industrial Towers"
+  },
+  {
+    "url": "projects/luminous-forest.html",
+    "title": "Luminous Forest | Minecraft Build | Mythos",
+    "name": "Luminous Forest"
+  },
+  {
+    "url": "projects/sunset-sea-arch.html",
+    "title": "Sunset Sea Arch | Minecraft Build | Mythos",
+    "name": "Sunset Sea Arch"
+  },
+  {
+    "url": "projects/nitric-palace.html",
+    "title": "Nitric Palace | Minecraft Build | Mythos",
+    "name": "Nitric Palace"
+  },
+  {
+    "url": "projects/armored-warrior.html",
+    "title": "Dragon Slayer | Minecraft Sculpture | Mythos",
+    "name": "Dragon Slayer"
+  },
+  {
+    "url": "projects/anime-fighter.html",
+    "title": "Ribbit | Minecraft Sculpture | Mythos",
+    "name": "Ribbit"
+  },
+  {
+    "url": "projects/crimson-portrait.html",
+    "title": "Crimson Portrait | Minecraft Sculpture | Mythos",
+    "name": "Crimson Portrait"
+  },
+  {
+    "url": "projects/floral-skull.html",
+    "title": "Flowers | Minecraft Sculpture | Mythos",
+    "name": "Flowers"
+  },
+  {
+    "url": "projects/mellow-summer-morning.html",
+    "title": "mellow summer morning | Minecraft Build | Mythos",
+    "name": "mellow summer morning"
+  },
+  {
+    "url": "projects/reflections.html",
+    "title": "reflections | Minecraft Build | Mythos",
+    "name": "reflections"
+  },
+  {
+    "url": "projects/dwarven-outpost.html",
+    "title": "Dwarven Outpost | Minecraft Build | Mythos",
+    "name": "Dwarven Outpost"
   }
 ]

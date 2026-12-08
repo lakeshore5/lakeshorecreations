@@ -116,8 +116,8 @@ window.PortfolioAssets = {
     },
     {
       "file": "CasBoneImmersive.webp",
-      "width": 1920,
-      "height": 1081
+      "width": 3840,
+      "height": 2160
     },
     {
       "file": "CasBoneImmersive2.webp",
@@ -126,7 +126,7 @@ window.PortfolioAssets = {
     },
     {
       "file": "desertpalacefinalreallyreal.webp",
-      "width": 4096,
+      "width": 3840,
       "height": 2160
     },
     {

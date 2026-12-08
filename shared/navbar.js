@@ -22,6 +22,9 @@ function loadNavbar(activePage) {
                     </ul>
                 </li>
                 <li class="nav-item">
+                    <a href="services.html" class="nav-link" data-page="services">Services</a>
+                </li>
+                <li class="nav-item">
                     <a href="builders.html" class="nav-link" data-page="builders">Builders</a>
                 </li>
                 <li class="nav-item">

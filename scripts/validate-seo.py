@@ -10,6 +10,7 @@ import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
 ORIGIN = 'https://' + (ROOT / 'CNAME').read_text().strip()
+REDIRECTS = json.loads((ROOT/'data/project-redirects.json').read_text())
 SOCIAL_URLS = {p['url'] for p in json.loads((ROOT / 'data/social-profiles.json').read_text())}
 
 class Page(HTMLParser):
@@ -28,6 +29,7 @@ class Page(HTMLParser):
         self.scripts = []
         self.images = []
         self.galleries = []
+        self.project_links = []
         self.collect = None
         self.buffer = ''
         self.feed(path.read_text())
@@ -40,6 +42,7 @@ class Page(HTMLParser):
         if tag == 'base':
             self.base = urljoin(self.url, a['href'])
         if tag == 'h1': self.h1s += 1
+        if tag == 'a' and a.get('data-project'): self.project_links.append((a['data-project'], a['href']))
         if tag == 'meta': self.metadata[a.get('name') or a.get('property')] = a.get('content')
         if tag == 'link' and a.get('rel') == 'canonical': self.canonicals.append(a['href'])
         if tag in ('a', 'img', 'script', 'link'):
@@ -65,7 +68,7 @@ class Page(HTMLParser):
             else: self.scripts.append(self.buffer)
             self.collect = None
 
-pages = {p: Page(p) for p in list(ROOT.glob('*.html')) + list((ROOT/'builders').glob('*.html')) + list((ROOT/'projects').glob('*.html'))}
+pages = {p: Page(p) for p in list(ROOT.glob('*.html')) + list((ROOT/'builders').glob('*.html')) + list((ROOT/'projects').glob('*.html')) + list((ROOT/'services').glob('*.html'))}
 
 def check_local(url):
     parsed = urlparse(url)
@@ -92,6 +95,7 @@ for path, page in pages.items():
     assert 'keywords' not in page.metadata, f'Deprecated keywords tag: {path}'
     assert len(page.canonicals) == 1
     canonical = ORIGIN + ('/' if path.name == 'index.html' else '/' + path.relative_to(ROOT).as_posix())
+    canonical = ORIGIN+'/'+REDIRECTS[path.relative_to(ROOT).as_posix()] if path.relative_to(ROOT).as_posix() in REDIRECTS else canonical
     assert page.canonicals[0] == canonical, f'Incorrect canonical: {path}'
     assert page.metadata.get('og:url') == canonical
     assert page.metadata.get('twitter:card') == 'summary_large_image'
@@ -109,7 +113,8 @@ for path, page in pages.items():
     owner = next(n for n in nodes if n.get('name') == 'lakeshore5')
     assert owner['jobTitle'] == 'Owner' and 'https://lakeshore5.com' in owner['sameAs']
     lead = next(n for n in nodes if n.get('name') == 'creeper5777')
-    assert 'award-winning Architectural Designer' in lead['description']
+    assert lead['jobTitle'] == 'Architectural Lead'
+    assert 'Architectural Lead' in lead['description']
     for ref in page.links: check_local(urljoin(page.base, ref))
     for script in page.scripts:
         subprocess.run(['node', '--check'], input=script, text=True, check=True, capture_output=True)
@@ -143,6 +148,29 @@ assert len({p['primary'].lower() for p in strategy}) == len(strategy), 'Competin
 assert set(captions) == {p.relative_to(ROOT).as_posix() for p in (ROOT/'builds').rglob('*.webp')}
 assert len(set(captions.values())) == len(captions), 'Duplicate image descriptions'
 assert set(semantics) == {p['id'] for p in projects}
+project_ids = {p['id'] for p in projects}
+assert {p.stem for p in (ROOT/'projects').glob('*.html') if p.relative_to(ROOT).as_posix() not in REDIRECTS} == project_ids, 'Every build needs exactly one project page'
+assert set(json.loads((ROOT/'data/project-title-evidence.json').read_text())) == project_ids
+artwork_destinations = {}
+for project in projects:
+    project_path = ROOT/'projects'/(project['id']+'.html')
+    page = pages[project_path]
+    work = next(n for n in page.schema[0]['@graph'] if n.get('@type') == 'CreativeWork')
+    assert work['name'] == project['name']
+    assert len(work['image']) == len(project['images'])
+    for file in project['images']:
+        key = 'builds/'+project['folder']+'/'+file
+        assert key not in artwork_destinations, 'Artwork assigned to multiple builds: '+key
+        artwork_destinations[key] = project['id']
+assert set(artwork_destinations) == set(captions), 'Artwork missing a project page'
+assert dict(pages[ROOT/'portfolio.html'].project_links) == {p['id']:'projects/'+p['id']+'.html' for p in projects}
+for page in pages.values():
+    if 'noindex' in page.metadata['robots']: continue
+    if page.path.parent.name != 'projects':
+        assert 'shared/project-gallery.js' not in page.links, 'Preview must only load on project pages'
+    assert 'assets/js/portfolio-page.js' not in page.links
+    for project_id, href in page.project_links:
+        assert project_id in project_ids and href == 'projects/'+project_id+'.html'
 for plan in strategy:
     page = pages[ROOT/(plan['url'] or 'index.html')]
     assert 3 <= len(plan['secondary']) <= 8
@@ -162,3 +190,38 @@ for plan in strategy:
                 assert 'sameAs' not in node, 'Shared studio is not a person identity alias'
 print(f'PASS: {len(pages)} public HTML pages; unique metadata; local links and images; JSON-LD relationships; JavaScript syntax; {len(urls)} sitemap URLs covering all {len(active_images)} portfolio images.')
 print(f'PASS: {len(strategy)} distinct search targets; {len(semantics)} project records; complete authored alt text in HTML, schema sources and gallery data.')
+print(f'PASS: all {len(projects)} builds have dedicated pages; all {len(artwork_destinations)} images map to one build; image previews confined to project pages.')
+
+authority = json.loads((ROOT/'data/authority-content.json').read_text())
+services = json.loads((ROOT/'data/services.json').read_text())
+assert len(authority['builders']) == 10
+for name, record in authority['builders'].items():
+    page = pages[ROOT/'builders'/(name.lower()+'.html')]
+    assert record['intro'] in unescape(page.path.read_text())
+    for section in record['sections']:
+        assert section['text'] in unescape(page.path.read_text())
+        assert section['sources']
+        for source in section['sources']: assert source in authority['sources']
+for slug, record in authority['projects'].items():
+    page = pages[ROOT/'projects'/(slug+'.html')]
+    work = next(n for n in page.schema[0]['@graph'] if n.get('@type') == 'CreativeWork')
+    assert work['creditText'] == record['attribution']
+    for section in record['sections']:
+        assert section['text'] in unescape(page.path.read_text())
+        for source in section['sources']: assert source in authority['sources']
+    if record['organization'] == 'Mythos Creations':
+        assert work['creator']['@id'] == ORIGIN+'/#organization'
+    else:
+        assert ORIGIN+'/#organization' not in json.dumps(work.get('creator', [])), 'Earlier work attributed to Mythos'
+    for relation, names in [('creator', record['creators']), ('contributor', record['contributors'])]:
+        if names:
+            assert {r['@id'] for r in work[relation]} == {ORIGIN+'/builders/'+n.lower()+'.html#person' for n in names}
+for service in services:
+    page = pages[ROOT/'services'/(service['id']+'.html')]
+    node = next(n for n in page.schema[0]['@graph'] if n.get('@type') == 'Service')
+    assert node['provider']['@id'] == ORIGIN+'/#organization'
+    assert node['name'] == service['name'] and node['description'] == service['summary']
+    assert service['scope'] in unescape(page.path.read_text())
+    assert 'contact.html' in page.links
+    for project in service['projects']: assert 'projects/'+project+'.html' in page.links
+print('PASS: sourced biographies for all ten builders; project authorship and contribution relationships; six distinct services with visible matching schema.')

@@ -1,0 +1,13 @@
+Complete project rollout — December 8, 2026
+
+80 dedicated project pages cover all 214 original artwork files. All portfolio cards, builder gallery images and homepage showcase links navigate to project pages. Popup scripts are no longer loaded. Original artwork remains available through native image links. Existing URL slugs are preserved.
+
+62 new pages and sharing previews were added. Published names and unresolved descriptive labels are recorded in data/project-title-evidence.json and reports/authority-project-names.csv. Owner-supplied naming corrections take precedence over earlier labels. Names without conclusive public evidence remain descriptive labels, not verified official titles.
+
+Owner instructions on December 8 supplied eleven title corrections and confirmed six creeper5777 collaborations. Those six projects now appear in his gallery; Skull Castle also appears in Jetblade3000 and InfinityBuilds galleries.
+
+Static validation covers 107 HTML pages, 102 indexable URLs, all local links, metadata, image assignments and project schema. Prior performance measurements predate this rollout. No deployment performed.
+
+Title research: 31 entries have matched public sources and 11 additional titles are owner-confirmed. Remaining entries retain descriptive labels pending conclusive source matching. Public X pages and some Planet Minecraft images blocked automated access; no unsupported title was invented.
+
+Latest gallery correction: shared projects display their complete image sets inside each builder’s Selected portfolio gallery. Every builder uses the same image layout and native full-resolution image links. Portfolio cards continue to navigate to project pages.

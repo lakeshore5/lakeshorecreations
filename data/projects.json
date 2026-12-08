@@ -1,6 +1,6 @@
 [
   {
-    "name": "Kolanii Project",
+    "name": "Kolanii Farlands Build",
     "folder": "KolaniiProject",
     "mainImage": "KolaniiRender15.webp",
     "images": [
@@ -30,7 +30,8 @@
       "OrientalImmersive2.webp",
       "OrientalInterior.webp",
       "OrientalInterior2.webp",
-      "OrientalInterior3.webp"
+      "OrientalInterior3.webp",
+      "OrientalAerial.webp"
     ],
     "id": "yuanhua-pagoda",
     "category": "immersiveWorlds"
@@ -45,10 +46,15 @@
       "SkullCastleFrontDetails.webp",
       "SkullCastleSide.webp",
       "SkullCastleImmersion.webp",
-      "SkullCastleImmersion2.webp"
+      "SkullCastleImmersion2.webp",
+      "SkullCastleBackAerial.webp"
     ],
     "id": "skull-castle",
-    "category": "immersiveWorlds"
+    "category": "immersiveWorlds",
+    "additionalBuilders": [
+      "Jetblade3000",
+      "InfinityBuilds"
+    ]
   },
   {
     "name": "Le-Duc Chateau",
@@ -87,10 +93,13 @@
       "SpaceChristmasImmersive3.webp"
     ],
     "id": "christmas-2231",
-    "category": "immersiveWorlds"
+    "category": "immersiveWorlds",
+    "additionalBuilders": [
+      "creeper5777"
+    ]
   },
   {
-    "name": "CMA Palace",
+    "name": "CMA NFT World",
     "folder": "lakeshore5",
     "mainImage": "CMACinematic.webp",
     "images": [
@@ -107,7 +116,10 @@
       "CMAImmersive2.webp"
     ],
     "id": "cma-palace",
-    "category": "immersiveWorlds"
+    "category": "immersiveWorlds",
+    "additionalBuilders": [
+      "creeper5777"
+    ]
   },
   {
     "name": "Solitary Cathedral",
@@ -142,7 +154,7 @@
     "category": "immersiveWorlds"
   },
   {
-    "name": "FutureX Station",
+    "name": "FutureX",
     "folder": "lakeshore5",
     "mainImage": "FutureX.webp",
     "images": [
@@ -156,10 +168,13 @@
       "FutureXImmersive2.webp"
     ],
     "id": "futurex-station",
-    "category": "immersiveWorlds"
+    "category": "immersiveWorlds",
+    "additionalBuilders": [
+      "creeper5777"
+    ]
   },
   {
-    "name": "Gothic Castle",
+    "name": "Blackmere Castle",
     "folder": "LiejumCas",
     "mainImage": "gothicclean.webp",
     "images": [
@@ -173,7 +188,7 @@
     "category": "immersiveWorlds"
   },
   {
-    "name": "Aurelios: The Lost City",
+    "name": "Aurelios",
     "folder": "lakeshore5",
     "mainImage": "Atlantis.webp",
     "images": [
@@ -200,13 +215,17 @@
       "XenosCastleOut.webp",
       "XenosCastleImmersive.webp",
       "XenosCastleImmersive2.webp",
-      "XenosCastleImmersive3.webp"
+      "XenosCastleImmersive3.webp",
+      "XenosCastleAerial.webp"
     ],
     "id": "xenos-castle",
-    "category": "immersiveWorlds"
+    "category": "immersiveWorlds",
+    "additionalBuilders": [
+      "creeper5777"
+    ]
   },
   {
-    "name": "Palais Lumiere",
+    "name": "Palais Lumière",
     "folder": "lakeshore5",
     "mainImage": "LumCard.webp",
     "images": [
@@ -236,10 +255,13 @@
       "SkuxxVerse7.webp"
     ],
     "id": "skuxxverse",
-    "category": "immersiveWorlds"
+    "category": "immersiveWorlds",
+    "additionalBuilders": [
+      "creeper5777"
+    ]
   },
   {
-    "name": "Dragon Point",
+    "name": "Dragon Point Castle",
     "folder": "lakeshore5",
     "mainImage": "DragonPoint.webp",
     "images": [
@@ -250,7 +272,10 @@
       "DragonPointVillage.webp"
     ],
     "id": "dragon-point",
-    "category": "immersiveWorlds"
+    "category": "immersiveWorlds",
+    "additionalBuilders": [
+      "creeper5777"
+    ]
   },
   {
     "name": "Gothic Cave System",
@@ -314,7 +339,7 @@
     "category": "immersiveWorlds"
   },
   {
-    "name": "Desert Palace",
+    "name": "Zahira Desert",
     "folder": "LiejumCas",
     "mainImage": "desertpalacefinalreallyreal.webp",
     "images": [
@@ -374,7 +399,7 @@
     ]
   },
   {
-    "name": "Dragon Head",
+    "name": "Banana Bread",
     "folder": "magik",
     "image": "magikdragon.webp",
     "id": "dragon-head",
@@ -385,7 +410,7 @@
     ]
   },
   {
-    "name": "Bird",
+    "name": "Raptor",
     "folder": "magik",
     "image": "magikbird.webp",
     "id": "bird",
@@ -396,7 +421,7 @@
     ]
   },
   {
-    "name": "Sculpture",
+    "name": "Neon Sculpture",
     "folder": "magik",
     "image": "magiksculpture.webp",
     "id": "sculpture",
@@ -407,7 +432,7 @@
     ]
   },
   {
-    "name": "Side Profile",
+    "name": "God’s Gaze",
     "folder": "magik",
     "image": "magikface.webp",
     "id": "side-profile",
@@ -418,7 +443,7 @@
     ]
   },
   {
-    "name": "Stare",
+    "name": "Geisha",
     "folder": "magik",
     "image": "magikface2.webp",
     "id": "stare",
@@ -451,7 +476,7 @@
     ]
   },
   {
-    "name": "Anime Pose",
+    "name": "Bat Hat",
     "folder": "magik",
     "image": "magikanime.webp",
     "id": "anime-pose",
@@ -462,7 +487,7 @@
     ]
   },
   {
-    "name": "Anime Pose II",
+    "name": "OC Adjustment",
     "folder": "magik",
     "image": "magikanime2.webp",
     "id": "anime-pose-ii",
@@ -473,7 +498,7 @@
     ]
   },
   {
-    "name": "Anime Pose III",
+    "name": "Anime Pose",
     "folder": "magik",
     "image": "magikanime4.webp",
     "id": "anime-pose-iii",
@@ -484,7 +509,7 @@
     ]
   },
   {
-    "name": "Woman Organic",
+    "name": "Helen of Troy",
     "folder": "lakeshore5",
     "image": "WomanOrganic.webp",
     "id": "woman-organic",
@@ -528,7 +553,7 @@
     ]
   },
   {
-    "name": "Space Cinematic",
+    "name": "Heliox Station",
     "folder": "lakeshore5",
     "image": "SpaceCinematic.webp",
     "id": "space-cinematic",
@@ -539,14 +564,15 @@
     ]
   },
   {
-    "name": "Front SS",
+    "name": "Sunset Isle",
     "folder": "lakeshore5",
     "image": "FrontSS.webp",
     "id": "front-ss",
     "category": "miscBuilds",
     "mainImage": "FrontSS.webp",
     "images": [
-      "FrontSS.webp"
+      "FrontSS.webp",
+      "PathSS.webp"
     ]
   },
   {
@@ -583,7 +609,7 @@
     ]
   },
   {
-    "name": "Cyber City",
+    "name": "Cyberpunk Skyline",
     "folder": "donut_ish",
     "image": "donutcyber.webp",
     "id": "cyber-city",
@@ -671,7 +697,7 @@
     ]
   },
   {
-    "name": "Tree Temple",
+    "name": "Sequoia",
     "folder": "donut_ish",
     "image": "donuttreetemple.webp",
     "id": "tree-temple",
@@ -715,7 +741,7 @@
     ]
   },
   {
-    "name": "Cave III",
+    "name": "Cave Cathedral B",
     "folder": "donut_ish",
     "image": "donutcave3.webp",
     "id": "cave-iii",
@@ -726,7 +752,7 @@
     ]
   },
   {
-    "name": "World City",
+    "name": "Hydro",
     "folder": "donut_ish",
     "image": "WorldCity.webp",
     "id": "world-city",
@@ -737,14 +763,216 @@
     ]
   },
   {
-    "name": "Bone Immersive",
+    "name": "Orc City",
     "folder": "LiejumCas",
     "image": "CasBoneImmersive.webp",
     "id": "bone-immersive",
     "category": "miscBuilds",
     "mainImage": "CasBoneImmersive.webp",
     "images": [
-      "CasBoneImmersive.webp"
+      "CasBoneImmersive.webp",
+      "bonestrucreal.webp",
+      "CasBoneImmersive2.webp"
     ]
+  },
+  {
+    "id": "dampu-athion-showcase",
+    "name": "Dampu Athion Showcase",
+    "folder": "Dampu",
+    "mainImage": "DampuAthion1.webp",
+    "images": [
+      "DampuAthion1.webp",
+      "DampuAthion2.webp",
+      "DampuAthion3.webp"
+    ],
+    "category": "miscBuilds"
+  },
+  {
+    "id": "death-star",
+    "name": "Death Star",
+    "folder": "InfinityBuilds",
+    "mainImage": "Infinitystarwars.webp",
+    "images": [
+      "Infinitystarwars.webp"
+    ],
+    "category": "miscBuilds"
+  },
+  {
+    "id": "dwarven-outpost",
+    "name": "Dwarven Outpost",
+    "folder": "Jetblade3000",
+    "mainImage": "JetbladeMountain1.webp",
+    "images": [
+      "JetbladeMountain1.webp",
+      "JetbladeMountain2.webp",
+      "JetbladeMountain3.webp"
+    ],
+    "category": "miscBuilds"
+  },
+  {
+    "id": "alien-channel",
+    "name": "Alien Channel",
+    "folder": "Jetblade3000",
+    "mainImage": "JetbladeSpace1.webp",
+    "images": [
+      "JetbladeSpace1.webp"
+    ],
+    "category": "miscBuilds"
+  },
+  {
+    "id": "blackthorn-hideout",
+    "name": "Blackthorn Hideout",
+    "folder": "LiejumCas",
+    "mainImage": "medievalhodge.webp",
+    "images": [
+      "medievalhodge.webp",
+      "medievalhodgeimmersive.webp"
+    ],
+    "category": "miscBuilds"
+  },
+  {
+    "id": "martian-outpost",
+    "name": "Martian Outpost",
+    "folder": "creeper5777",
+    "mainImage": "creepermartian.webp",
+    "images": [
+      "creepermartian.webp"
+    ],
+    "category": "miscBuilds"
+  },
+  {
+    "id": "space-time-continuum",
+    "name": "Space-time Continuum Contest Submission",
+    "folder": "donut_ish",
+    "mainImage": "donutcontest.webp",
+    "images": [
+      "donutcontest.webp"
+    ],
+    "category": "miscBuilds"
+  },
+  {
+    "id": "clifftop-castle",
+    "name": "Clifftop Castle",
+    "folder": "donut_ish",
+    "mainImage": "donutcool.webp",
+    "images": [
+      "donutcool.webp"
+    ],
+    "category": "miscBuilds"
+  },
+  {
+    "id": "desert-coastal-palace",
+    "name": "Desert Coastal Palace",
+    "folder": "donut_ish",
+    "mainImage": "donutdesertcollab.webp",
+    "images": [
+      "donutdesertcollab.webp",
+      "donutdesertcollab2.webp",
+      "donutdesertcollab3.webp",
+      "donutdesertcollab4.webp"
+    ],
+    "category": "miscBuilds"
+  },
+  {
+    "id": "industrial-towers",
+    "name": "Industrial Towers",
+    "folder": "donut_ish",
+    "mainImage": "donutgear.webp",
+    "images": [
+      "donutgear.webp"
+    ],
+    "category": "miscBuilds"
+  },
+  {
+    "id": "luminous-forest",
+    "name": "Luminous Forest",
+    "folder": "donut_ish",
+    "mainImage": "donuthalo.webp",
+    "images": [
+      "donuthalo.webp"
+    ],
+    "category": "miscBuilds"
+  },
+  {
+    "id": "sunset-sea-arch",
+    "name": "Sunset Sea Arch",
+    "folder": "donut_ish",
+    "mainImage": "donutsun.webp",
+    "images": [
+      "donutsun.webp"
+    ],
+    "category": "miscBuilds"
+  },
+  {
+    "id": "nitric-palace",
+    "name": "Nitric Palace",
+    "folder": "lakeshore5",
+    "mainImage": "NitricPalace.webp",
+    "images": [
+      "NitricPalace.webp",
+      "NitricPalaceAngle.webp",
+      "NitricPalaceDepth.webp"
+    ],
+    "category": "miscBuilds"
+  },
+  {
+    "id": "armored-warrior",
+    "name": "Dragon Slayer",
+    "folder": "magik",
+    "mainImage": "magikaction.webp",
+    "images": [
+      "magikaction.webp"
+    ],
+    "category": "organics"
+  },
+  {
+    "id": "anime-fighter",
+    "name": "Ribbit",
+    "folder": "magik",
+    "mainImage": "magikanime3.webp",
+    "images": [
+      "magikanime3.webp"
+    ],
+    "category": "organics"
+  },
+  {
+    "id": "crimson-portrait",
+    "name": "Crimson Portrait",
+    "folder": "magik",
+    "mainImage": "magikblood.webp",
+    "images": [
+      "magikblood.webp"
+    ],
+    "category": "organics"
+  },
+  {
+    "id": "floral-skull",
+    "name": "Flowers",
+    "folder": "magik",
+    "mainImage": "magikflowers.webp",
+    "images": [
+      "magikflowers.webp"
+    ],
+    "category": "organics"
+  },
+  {
+    "id": "mellow-summer-morning",
+    "name": "mellow summer morning",
+    "folder": "nitm",
+    "mainImage": "Mellow Summer Morning.webp",
+    "images": [
+      "Mellow Summer Morning.webp"
+    ],
+    "category": "miscBuilds"
+  },
+  {
+    "id": "reflections",
+    "name": "reflections",
+    "folder": "nitm",
+    "mainImage": "Reflections.webp",
+    "images": [
+      "Reflections.webp"
+    ],
+    "category": "miscBuilds"
   }
 ]

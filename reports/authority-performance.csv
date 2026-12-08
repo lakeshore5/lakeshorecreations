@@ -1,0 +1,9 @@
+device,page,performance_before,performance_after,LCP_before_ms,LCP_after_ms,bytes_before,bytes_after,CLS_before,CLS_after,TBT_before_ms,TBT_after_ms,accessibility_after,SEO_after
+mobile,home,75,75,12679,8252,4488091,3639290,0,0,0,0,100,100
+mobile,portfolio,74,74,12304,8554,3388900,3183590,0,0,0,0,100,100
+mobile,builder,98,97,1954,2104,3708782,1875678,0,0,0,0,100,100
+mobile,project,100,80,1504,5328,2294652,1053814,0,0,0,0,100,100
+desktop,home,89,89,2186,2185,4497721,4066138,0,0,0,0,100,100
+desktop,portfolio,93,93,1724,1764,2328373,2353827,0,0,0,0,100,100
+desktop,builder,92,95,1885,1505,2638819,1823406,0,0,0,0,100,100
+desktop,project,97,97,1224,1204,1275617,1288932,0,0,0,0,100,100

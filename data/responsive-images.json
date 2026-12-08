@@ -265,16 +265,16 @@
   ],
   "builds/LiejumCas/CasBoneImmersive.webp": [
     {
-      "path": "assets/images/responsive/LiejumCas/CasBoneImmersive-640.webp",
+      "path": "assets/images/responsive/LiejumCas/CasBoneImmersive-2b9ecbcb431d-640.webp",
       "width": 640
     },
     {
-      "path": "assets/images/responsive/LiejumCas/CasBoneImmersive-1280.webp",
+      "path": "assets/images/responsive/LiejumCas/CasBoneImmersive-2b9ecbcb431d-1280.webp",
       "width": 1280
     },
     {
       "path": "builds/LiejumCas/CasBoneImmersive.webp",
-      "width": 1920
+      "width": 3840
     }
   ],
   "builds/LiejumCas/CasBoneImmersive2.webp": [
@@ -307,16 +307,16 @@
   ],
   "builds/LiejumCas/desertpalacefinalreallyreal.webp": [
     {
-      "path": "assets/images/responsive/LiejumCas/desertpalacefinalreallyreal-640.webp",
+      "path": "assets/images/responsive/LiejumCas/desertpalacefinalreallyreal-01593254cdc3-640.webp",
       "width": 640
     },
     {
-      "path": "assets/images/responsive/LiejumCas/desertpalacefinalreallyreal-1280.webp",
+      "path": "assets/images/responsive/LiejumCas/desertpalacefinalreallyreal-01593254cdc3-1280.webp",
       "width": 1280
     },
     {
       "path": "builds/LiejumCas/desertpalacefinalreallyreal.webp",
-      "width": 4096
+      "width": 3840
     }
   ],
   "builds/LiejumCas/desertpalaceimmersive.webp": [

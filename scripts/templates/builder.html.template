@@ -23,7 +23,6 @@
     <section class="hero-section">
         <div class="container">
             <header class="hero-content builder-intro">
-                <a class="team-back" href="builders.html"><span aria-hidden="true">←</span> Meet the Team</a>
                 <p class="builder-role" id="builderRole"></p>
                 <h1 class="portfolio-title" id="builderName">Builder Portfolio</h1>
                 <p class="section-text" id="builderSummary"></p>
