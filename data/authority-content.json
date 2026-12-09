@@ -1152,6 +1152,31 @@
         "architecture"
       ],
       "organization": "Xenos Builds"
+    },
+    "grogu-shrine": {
+      "attribution": "Grogu Shrine by lakeshore5",
+      "creators": [
+        "lakeshore5"
+      ],
+      "contributors": [],
+      "facts": [],
+      "sections": [
+        {
+          "heading": "Sculpture and shrine",
+          "text": "A Minecraft sculpture of Grogu in flowing robes, surrounded by purple spires beneath a gold-rimmed spiral, with a circular stone shrine base.",
+          "sources": [
+            "visual"
+          ]
+        }
+      ],
+      "related": [
+        "adventus-mortis",
+        "floral-skull"
+      ],
+      "services": [
+        "organic-sculpture"
+      ],
+      "organization": ""
     }
   }
 }

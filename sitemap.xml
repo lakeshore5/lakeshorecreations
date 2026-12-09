@@ -82,6 +82,7 @@
         <image:image><image:loc>https://mythosbuilds.com/builds/magik/magikanime3.webp</image:loc></image:image>
         <image:image><image:loc>https://mythosbuilds.com/builds/magik/magikblood.webp</image:loc></image:image>
         <image:image><image:loc>https://mythosbuilds.com/builds/magik/magikflowers.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/GroguShrine.webp</image:loc></image:image>
         <image:image><image:loc>https://mythosbuilds.com/builds/nitm/Mellow%20Summer%20Morning.webp</image:loc></image:image>
         <image:image><image:loc>https://mythosbuilds.com/builds/nitm/Reflections.webp</image:loc></image:image>
     </url>
@@ -134,6 +135,9 @@
         <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/FutureXImmersive.webp</image:loc></image:image>
         <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/FutureXImmersive2.webp</image:loc></image:image>
         <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/FutureXLab.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/GroguShrine.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/GroguShrine2.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/GroguShrine3.webp</image:loc></image:image>
         <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/LoriostrondImmersion.webp</image:loc></image:image>
         <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/LoriostrondImmersion2.webp</image:loc></image:image>
         <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/LoriostrondImmersion3.webp</image:loc></image:image>
@@ -854,6 +858,12 @@
     <url>
         <loc>https://mythosbuilds.com/projects/floral-skull.html</loc>
         <image:image><image:loc>https://mythosbuilds.com/builds/magik/magikflowers.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://mythosbuilds.com/projects/grogu-shrine.html</loc>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/GroguShrine.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/GroguShrine2.webp</image:loc></image:image>
+        <image:image><image:loc>https://mythosbuilds.com/builds/lakeshore5/GroguShrine3.webp</image:loc></image:image>
     </url>
     <url>
         <loc>https://mythosbuilds.com/projects/mellow-summer-morning.html</loc>

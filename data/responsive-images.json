@@ -2862,5 +2862,47 @@
       "path": "builds/nitm/Reflections.webp",
       "width": 781
     }
+  ],
+  "builds/lakeshore5/GroguShrine.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/GroguShrine-80ca48edf44b-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/GroguShrine-80ca48edf44b-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/GroguShrine.webp",
+      "width": 3840
+    }
+  ],
+  "builds/lakeshore5/GroguShrine2.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/GroguShrine2-6c2c53a2d666-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/GroguShrine2-6c2c53a2d666-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/GroguShrine2.webp",
+      "width": 3840
+    }
+  ],
+  "builds/lakeshore5/GroguShrine3.webp": [
+    {
+      "path": "assets/images/responsive/lakeshore5/GroguShrine3-599ddf0c39af-640.webp",
+      "width": 640
+    },
+    {
+      "path": "assets/images/responsive/lakeshore5/GroguShrine3-599ddf0c39af-1280.webp",
+      "width": 1280
+    },
+    {
+      "path": "builds/lakeshore5/GroguShrine3.webp",
+      "width": 3840
+    }
   ]
 }

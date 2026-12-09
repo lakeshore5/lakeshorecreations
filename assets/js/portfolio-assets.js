@@ -671,6 +671,21 @@ window.PortfolioAssets = {
       "height": 2160
     },
     {
+      "file": "GroguShrine.webp",
+      "width": 3840,
+      "height": 2160
+    },
+    {
+      "file": "GroguShrine2.webp",
+      "width": 3840,
+      "height": 2160
+    },
+    {
+      "file": "GroguShrine3.webp",
+      "width": 3840,
+      "height": 2160
+    },
+    {
       "file": "LoriostrondImmersion.webp",
       "width": 1360,
       "height": 768

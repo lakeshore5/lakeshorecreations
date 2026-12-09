@@ -1522,5 +1522,20 @@
       "builds/Jetblade3000/JetbladeMountain2.webp",
       "builds/Jetblade3000/JetbladeMountain3.webp"
     ]
+  },
+  "grogu-shrine": {
+    "project_id": "grogu-shrine",
+    "previous_label": "",
+    "current_label": "Grogu Shrine",
+    "status": "owner confirmed",
+    "source_url": "",
+    "image_check": "Title, lakeshore5 builder credit and grouping supplied by the owner on December 9, 2026. The three supplied files are GroguShrine.webp, GroguShrine2.webp and GroguShrine3.webp; no GroguShrine1 file is present.",
+    "checked": "2026-12-09",
+    "research_urls": [],
+    "images": [
+      "builds/lakeshore5/GroguShrine.webp",
+      "builds/lakeshore5/GroguShrine2.webp",
+      "builds/lakeshore5/GroguShrine3.webp"
+    ]
   }
 }

@@ -956,6 +956,18 @@
     "category": "organics"
   },
   {
+    "id": "grogu-shrine",
+    "name": "Grogu Shrine",
+    "folder": "lakeshore5",
+    "mainImage": "GroguShrine.webp",
+    "images": [
+      "GroguShrine.webp",
+      "GroguShrine2.webp",
+      "GroguShrine3.webp"
+    ],
+    "category": "organics"
+  },
+  {
     "id": "mellow-summer-morning",
     "name": "mellow summer morning",
     "folder": "nitm",

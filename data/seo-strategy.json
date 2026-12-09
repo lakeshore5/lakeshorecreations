@@ -3223,5 +3223,35 @@
     ],
     "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
     "cannibalization": "Owns the Dwarven Outpost project query."
+  },
+  {
+    "url": "projects/grogu-shrine.html",
+    "intent": "visual research: Grogu Shrine",
+    "primary": "Grogu Shrine Minecraft sculpture",
+    "secondary": [
+      "Minecraft organic sculpture",
+      "Minecraft Grogu sculpture",
+      "Minecraft character sculpture"
+    ],
+    "longTail": [
+      "Grogu Shrine Minecraft gallery",
+      "lakeshore5 Grogu Shrine build"
+    ],
+    "title": "Grogu Shrine by lakeshore5 | Minecraft Sculpture | Mythos",
+    "description": "Explore Grogu Shrine by lakeshore5: a Minecraft organic sculpture with flowing robes, purple spires and a gold-rimmed spiral. View all three project images.",
+    "h1": "Grogu Shrine",
+    "entities": [
+      "Grogu Shrine",
+      "Mythos Creations",
+      "lakeshore5"
+    ],
+    "verificationNeeded": "Title, builder credit and three-image project grouping confirmed by the owner on December 9, 2026.",
+    "summary": "A Minecraft sculpture of Grogu in flowing robes, surrounded by purple spires beneath a gold-rimmed spiral, with a circular stone shrine base.",
+    "internalLinks": [
+      "portfolio.html",
+      "builders/lakeshore5.html"
+    ],
+    "imageOpportunity": "Original artwork with authored descriptions, responsive images and project-specific social preview.",
+    "cannibalization": "Owns the named project query Grogu Shrine Minecraft sculpture; general team intent stays on the homepage."
   }
 ]

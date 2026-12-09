@@ -1384,5 +1384,23 @@
       "builds/Jetblade3000/JetbladeMountain3.webp"
     ],
     "verificationNeeded": "Project name and grouping confirmed by the owner on December 8, 2026."
+  },
+  "grogu-shrine": {
+    "theme": "Grogu Shrine",
+    "description": "A Minecraft sculpture of Grogu in flowing robes, surrounded by purple spires beneath a gold-rimmed spiral, with a circular stone shrine base.",
+    "keywords": [
+      "Minecraft organic sculpture",
+      "Minecraft Grogu sculpture",
+      "Minecraft character sculpture"
+    ],
+    "builderAssociations": [
+      "lakeshore5"
+    ],
+    "evidence": [
+      "builds/lakeshore5/GroguShrine.webp",
+      "builds/lakeshore5/GroguShrine2.webp",
+      "builds/lakeshore5/GroguShrine3.webp"
+    ],
+    "verificationNeeded": "Title, builder credit and three-image project grouping confirmed by the owner on December 9, 2026."
   }
 }
